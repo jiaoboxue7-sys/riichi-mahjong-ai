@@ -1,0 +1,26 @@
+{
+  "cohort": "main",
+  "parent_preregistration_sha256": "FILL_PARENT_FILE_SHA256",
+  "training_seeds": [],
+  "groups": ["F0G0", "F1G0"],
+  "evaluation_seeds": [],
+  "styles": ["speed", "cautious", "calling", "frozen_neural"],
+  "seats": [0, 1, 2, 3],
+  "models": {},
+  "model_record_example_REMOVE_THIS_KEY": {
+    "training_seed": 0,
+    "group": "F0G0",
+    "checkpoint": "FILL_LAST_PTH",
+    "initial_checkpoint": "FILL_INITIAL_PTH",
+    "training_report": "FILL_TRAINING_REPORT_JSON",
+    "history": "FILL_HISTORY_JSON",
+    "reused_training": false,
+    "preregistered_checkpoint_sha256": null
+  },
+  "include_defensive": true,
+  "bootstrap_repeats": 20000,
+  "bootstrap_seed": 1,
+  "primary": [{"scope": "frozen_neural", "a": "F1G0", "b": "F0G0", "metric": "mean_rank", "favorable_direction": "lower", "confidence": 0.95}],
+  "multiplicity": "FILL_COMPARISON_FAMILY_AND_INTERVAL_LEVELS",
+  "expected_games": 0
+}

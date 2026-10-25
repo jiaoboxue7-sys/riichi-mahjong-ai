@@ -1,0 +1,90 @@
+TY  - JOUR
+TI  - Hierarchical Deep Counterfactual Regret Minimization
+PY  - 2023
+UR  - https://arxiv.org/abs/2305.17327
+ER  - 
+
+TY  - JOUR
+TI  - On Efficient Reinforcement Learning for Full-length Game of StarCraft II
+PY  - 2022
+UR  - https://arxiv.org/abs/2209.11553
+ER  - 
+
+TY  - JOUR
+TI  - On Reinforcement Learning for Full-length Game of StarCraft
+PY  - 2019
+UR  - https://arxiv.org/abs/1809.09095
+ER  - 
+
+TY  - JOUR
+TI  - Learning Diverse Policies in MOBA Games via Macro-Goals
+PY  - 2021
+UR  - https://papers.nips.cc/paper/2021/hash/86dba86754c0ad93997a11fa947d97b2-Abstract.html
+ER  - 
+
+TY  - JOUR
+TI  - Hierarchical Reinforcement Learning for Multi-agent MOBA Game
+PY  - 2019
+UR  - https://arxiv.org/abs/1901.08004
+ER  - 
+
+TY  - JOUR
+TI  - RARSMSDou: Master the Game of DouDiZhu With Deep Reinforcement Learning Algorithms
+PY  - 2024
+UR  - https://ieeexplore.ieee.org/document/10217046
+DO  - 10.1109/TETCI.2023.3303251
+N1  - 公开全文未找到；IEEE页面显示验证要求；未配置IEEE全文API或学校访问路径。SI尚未核实。
+ER  - 
+
+TY  - THES
+TI  - An Improved Hierarchical Deep Reinforcement Learning For Complex Imperfect-Information Card Games
+PY  - 2025
+UR  - https://eprints.usm.my/64044/
+N1  - 机构库文件名为24 Pages，实际PDF共41页：前置页和正文第1-24页；不是完整博士论文，后续方法、实验与附录未包含。
+ER  - 
+
+TY  - JOUR
+TI  - Combining Deep Reinforcement Learning and Search for Imperfect-Information Games
+PY  - 2020
+UR  - https://papers.nips.cc/paper_files/paper/2020/hash/c61f571dbd2fb949d3fe5ae1608dd48b-Abstract.html
+ER  - 
+
+TY  - JOUR
+TI  - Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning
+PY  - 2022
+UR  - https://arxiv.org/abs/2206.15378
+ER  - 
+
+TY  - JOUR
+TI  - Bridge Bidding via Deep Reinforcement Learning and Belief Monte Carlo Search
+PY  - 2024
+UR  - https://www.ieee-jas.net/en/article/id/4ec34e08-5e1d-41de-881f-c05a7723bc51
+DO  - 10.1109/JAS.2024.124488
+N1  - 官方站点出现ERR_CERT_DATE_INVALID，未绕过证书警告；未取得PDF。SI尚未核实。
+ER  - 
+
+TY  - JOUR
+TI  - Suphx: Mastering Mahjong with Deep Reinforcement Learning
+PY  - 2020
+UR  - https://arxiv.org/abs/2003.13590
+ER  - 
+
+TY  - JOUR
+TI  - The Option-Critic Architecture
+PY  - 2017
+UR  - https://ojs.aaai.org/index.php/AAAI/article/view/10916
+ER  - 
+
+TY  - JOUR
+TI  - FeUdal Networks for Hierarchical Reinforcement Learning
+PY  - 2017
+UR  - https://proceedings.mlr.press/v70/vezhnevets17a.html
+ER  - 
+
+TY  - JOUR
+TI  - Tjong: A transformer-based Mahjong AI via hierarchical decision-making and fan backward
+PY  - 2024
+UR  - https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.12298
+DO  - 10.1049/cit2.12298
+N1  - 官方HTML全文可在Edge阅读，未保存完整HTML；PDF请求返回403；浏览器下载也超时。机构库只提供元数据。官方HTML未显示独立SI。
+ER  - 

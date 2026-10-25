@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01_HDCFR",
+    "title": "Hierarchical Deep Counterfactual Regret Minimization",
+    "pdf": "https://arxiv.org/pdf/2305.17327v4",
+    "landing": "https://arxiv.org/abs/2305.17327",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "02_SC2_2022",
+    "title": "On Efficient Reinforcement Learning for Full-length Game of StarCraft II",
+    "pdf": "https://arxiv.org/pdf/2209.11553",
+    "landing": "https://arxiv.org/abs/2209.11553",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "03_SC2_2019",
+    "title": "On Reinforcement Learning for Full-length Game of StarCraft",
+    "pdf": "https://arxiv.org/pdf/1809.09095",
+    "landing": "https://arxiv.org/abs/1809.09095",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "04_MGG",
+    "title": "Learning Diverse Policies in MOBA Games via Macro-Goals",
+    "pdf": "https://proceedings.neurips.cc/paper/2021/file/86dba86754c0ad93997a11fa947d97b2-Paper.pdf",
+    "landing": "https://papers.nips.cc/paper/2021/hash/86dba86754c0ad93997a11fa947d97b2-Abstract.html",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "05_MOBA_HRL",
+    "title": "Hierarchical Reinforcement Learning for Multi-agent MOBA Game",
+    "pdf": "https://arxiv.org/pdf/1901.08004",
+    "landing": "https://arxiv.org/abs/1901.08004",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "06_RARSMSDou",
+    "title": "RARSMSDou: Master the Game of DouDiZhu With Deep Reinforcement Learning Algorithms",
+    "pdf": null,
+    "landing": "https://ieeexplore.ieee.org/document/10217046",
+    "doi": "10.1109/TETCI.2023.3303251",
+    "si_requested": true
+  },
+  {
+    "id": "07_Luo_Thesis_EXCERPT",
+    "title": "An Improved Hierarchical Deep Reinforcement Learning For Complex Imperfect-Information Card Games",
+    "pdf": "https://eprints.usm.my/64044/1/24%20Pages%20from%20LUO%20QIAN.pdf",
+    "landing": "https://eprints.usm.my/64044/",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "08_ReBeL",
+    "title": "Combining Deep Reinforcement Learning and Search for Imperfect-Information Games",
+    "pdf": "https://papers.nips.cc/paper/2020/file/c61f571dbd2fb949d3fe5ae1608dd48b-Paper.pdf",
+    "landing": "https://papers.nips.cc/paper_files/paper/2020/hash/c61f571dbd2fb949d3fe5ae1608dd48b-Abstract.html",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "09_DeepNash",
+    "title": "Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning",
+    "pdf": "https://arxiv.org/pdf/2206.15378",
+    "landing": "https://arxiv.org/abs/2206.15378",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "10_Bridge",
+    "title": "Bridge Bidding via Deep Reinforcement Learning and Belief Monte Carlo Search",
+    "pdf": null,
+    "landing": "https://www.ieee-jas.net/en/article/id/4ec34e08-5e1d-41de-881f-c05a7723bc51",
+    "doi": "10.1109/JAS.2024.124488",
+    "si_requested": true
+  },
+  {
+    "id": "11_Suphx",
+    "title": "Suphx: Mastering Mahjong with Deep Reinforcement Learning",
+    "pdf": "https://arxiv.org/pdf/2003.13590",
+    "landing": "https://arxiv.org/abs/2003.13590",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "12_Option_Critic",
+    "title": "The Option-Critic Architecture",
+    "pdf": "https://arxiv.org/pdf/1609.05140",
+    "landing": "https://ojs.aaai.org/index.php/AAAI/article/view/10916",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "13_FeUdal",
+    "title": "FeUdal Networks for Hierarchical Reinforcement Learning",
+    "pdf": "https://proceedings.mlr.press/v70/vezhnevets17a/vezhnevets17a.pdf",
+    "landing": "https://proceedings.mlr.press/v70/vezhnevets17a.html",
+    "doi": "",
+    "si_requested": true
+  },
+  {
+    "id": "14_Tjong",
+    "title": "Tjong: A transformer-based Mahjong AI via hierarchical decision-making and fan backward",
+    "pdf": "https://ietresearch.onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cit2.12298",
+    "landing": "https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.12298",
+    "doi": "10.1049/cit2.12298",
+    "si_requested": true
+  }
+]

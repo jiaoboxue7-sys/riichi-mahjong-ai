@@ -1,0 +1,15 @@
+{
+  "comparison": "R minus B: rank auxiliary supervision without rank predictions in actor",
+  "training_seeds": [20261023, 20261024, 20261025],
+  "additional_directories": ["ablation_rank_seed20261024", "ablation_rank_seed20261025"],
+  "epochs": 12,
+  "base_frozen": true,
+  "checkpoint": "last.pth",
+  "evaluation_seeds": [71000, 71001, 71002, 71003, 71004, 71005, 71006, 71007],
+  "styles": ["speed", "cautious", "calling", "frozen_neural"],
+  "seats": [0, 1, 2, 3],
+  "registration_context": "After main experiment epoch 3 validation curves; before main final test and all newly generated ablation games",
+  "calibration": false,
+  "reinforcement_learning": false,
+  "claim_scope": "exploratory rank-supervision replication, not independent-seed confirmation or replication of every module"
+}

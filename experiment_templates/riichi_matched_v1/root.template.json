@@ -1,0 +1,20 @@
+{
+  "created_utc": "FILL_BEFORE_ANY_FIT_OR_NEW_GAMES",
+  "research_question": "FILL_PRIMARY_QUESTION_AND_FIXED_STOP_RULE",
+  "training_seeds": [],
+  "groups": ["F0G0", "F1G0"],
+  "epochs": 12,
+  "code_sha256": {},
+  "base_sha256": "FILL_SHA256_DEFENSIVE_CHECKPOINT",
+  "provider_sha256": "FILL_SHA256_FROZEN_B_CHECKPOINT",
+  "dataset_sha256": "FILL_SHA256_DATA_MANIFEST",
+  "expected_initial_parameter_hashes": {},
+  "branch_repository": null,
+  "branch_commit": null,
+  "calibration": false,
+  "reinforcement_learning": false,
+  "change_default_model": false,
+  "test_fit_or_selection": false,
+  "regression_fit_or_selection": false,
+  "stop_rule": "FILL_FIXED_EPOCHS_FIXED_NEW_SEEDS_NO_OPTIONAL_STOPPING"
+}

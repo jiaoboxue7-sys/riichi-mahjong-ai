@@ -1,0 +1,158 @@
+[
+  {
+    "file": "01_HDCFR\\PDFs\\Hierarchical_Deep_Counterfactual_Regret_Minimization.pdf",
+    "valid": true,
+    "pages": 59,
+    "first_page": "Hierarchical Deep Counterfactual Regret\nMinimization\nJiayu Chen 1*, Xudong Wu 1, Zhekai Wang 2, Vaneet Aggarwal 3\n1The University of Hong Kong, Hong Kong SAR.\n2Peking University, Beijing, China, 100871.\n3Purdue University, West Lafayette, IN, 47907, USA.\n*Corresponding author(s). E-mail(s): jiayuc@hku.hk;\nAbstract\nImperfect Information Games (IIGs) are used to model games under uncertainty\nor lack complete information. Counterfactual Regret Minimization (CFR) is one\nof the most successful families of algorithms for IIGs. The integration of skill-\nbased strategy learning with CFR could potentially mirror more human-like\ndecision-making and improve learning on complex IIGs. It enables the learn-\ning of a hierarchical strategy, wherein low-level components represent skills for\nsolving subgames and the high-level component manages the transition between\nskills. In this paper, we introduce th",
+    "appendix_mentions": [
+      " between Equation ( 9) and ( 6) is proved in Appendix D.",
+      "2 is in Appendix A.",
+      "Appendix A Proof of Theorem 2",
+      "Appendix B Proof of Theorem 3",
+      "Appendix C Proof of Proposition 1",
+      "Appendix C for proof.)",
+      "Appendix D Proof of Equivalence between",
+      "Appendix E Proof of Theorem 4",
+      "Appendix F Proof of Theorem 5",
+      "Appendix G Proof of Proposition 2"
+    ]
+  },
+  {
+    "file": "02_SC2_2022\\PDFs\\On_Efficient_Reinforcement_Learning_for_Full-length_Game_of_StarCraft_II.pdf",
+    "valid": true,
+    "pages": 48,
+    "first_page": "Journal of Artiﬁcial Intelligence Research 75 (2022) 213-260 Submitted 02/2022; published 09/2022\nOn Eﬃcient Reinforcement Learning for Full-length\nGame of StarCraft II\nRuo-Ze Liu liuruoze@163.com\nZhen-Jia Pang pangzj@lamda.nju.edu.cn\nZhou-Yu Meng misskanagi@gmail.com\nWenhai Wang wangwenhai362@163.com\nYang Yu yuy@nju.edu.cn\nTong Lu lutong@nju.edu.cn\n(Corresponding author)\nNational Key Laboratory for Novel Software Technology,\nNanjing University, Nanjing 210023, China\nAbstract\nStarCraft II (SC2) poses a grand challenge for reinforcement learning (RL), of which\nthe main diﬃculties include huge state space, varying action space, and a long time horizon.\nIn this work, we investigate a set of RL techniques for the full-length game of StarCraft II.\nWe investigate a hierarchical RL approach, where the hierarchy involves two. One is the\nextracted macro-actions from experts’ demonstration traject",
+    "appendix_mentions": [
+      " of all the hyper-parameters is shown in the Appendix.",
+      "Appendix A. State Space",
+      "Appendix B. Macro Actions",
+      "Appendix C. Network Structure",
+      "Appendix D. PPO Settings",
+      "Appendix E. Reward Functions",
+      "Appendix F. Selection of Building Locations",
+      "he parameters ¯Niz, α, and β are provided in Appendix E. We ﬁnd these",
+      "in Appendix E)."
+    ]
+  },
+  {
+    "file": "03_SC2_2019\\PDFs\\On_Reinforcement_Learning_for_Full-length_Game_of_StarCraft.pdf",
+    "valid": true,
+    "pages": 25,
+    "first_page": "On Reinforcement Learning for Full-length Game of\nStarCraft\nZhen-Jia Pang, Ruo-Ze Liu, Zhou-Yu Meng, Yi Zhang, Yang Yu†, Tong Lu\nNational Key Laboratory for Novel Software Technology,\nNanjing University, Nanjing 210023, China\n†To whom correspondence should be addressed; E-mail: yuy@nju.edu.cn.\nAbstract\nStarCraft II poses a grand challenge for reinforcement learning. The main difﬁculties in-\nclude huge state space, varying action space, long horizon, etc. In this paper, we investigate\na set of techniques of reinforcement learning for the full-length game of StarCraft II. We\ninvestigate a hierarchical approach, where the hierarchy involves two levels of abstrac-\ntion. One is the macro-actions extracted from expert’s demonstration trajectories, which\ncan reduce the action space in an order of magnitude yet remains effective. The other is a\ntwo-layer hierarchical architecture, which is modul",
+    "appendix_mentions": [
+      "A Appendix",
+      "the appendix of our arxiv version 1."
+    ]
+  },
+  {
+    "file": "04_MGG\\PDFs\\Learning_Diverse_Policies_in_MOBA_Games_via_Macro-Goals.pdf",
+    "valid": true,
+    "pages": 12,
+    "first_page": "Learning Diverse Policies in MOBA Games via\nMacro-Goals\nYiming Gao1 Bei Shi1 Xueying Du1 Liang Wang1 Guangwei Chen1\nZhenjie Lian1 Fuhao Qiu1 Guoan Han1 Weixuan Wang1\nDeheng Ye1 Qiang Fu1 Wei Yang1 Lanxiao Huang2\n1Tencent AI Lab, Shenzhen, China\n2Tencent TiMi L1 Studio, Chengdu, China\n{yatminggao,beishi,sherinedu,enginewang,gorvinchen,\nleolian,frankfhqiu,guoanhan,waihinwang,dericye,\nleonfu,willyang,jackiehuang}@tencent.com\nAbstract\nRecently, many researchers have made successful progress in building the AI\nsystems for MOBA-game-playing with deep reinforcement learning, such as on\nDota 2 and Honor of Kings . Even though these AI systems have achieved or\neven exceeded human-level performance, they still suffer from the lack of policy\ndiversity. In this paper, we propose a novelMacro-Goals Guided framework, called\nMGG, to learn diverse policies in MOBA games. MGG abstracts strategies as\nmacr",
+    "appendix_mentions": [
+      "4see Supplementary for more details.",
+      "5see Supplementary for more cases of lineup systems and results of their human-machine test."
+    ]
+  },
+  {
+    "file": "04_MGG\\SupportingInformation\\MGG_Supplemental.pdf",
+    "valid": true,
+    "pages": 7,
+    "first_page": "A Appendix\nA.1 Additional Case\nIn addition to Marksman-Core System and Resource-Grab System mentioned in the paper, we also\nmake a case study on Teleportation System.\nA.1.1 Case of Teleportation System\nTeleportation System is an exceptional strategy. The key is Da Qiao, a support hero with 2 teleport\nskills. The Skill I can send teammates back to the spring, and Skill II can teleport teammates to\nDa Qiao’s vicinity. Players use these teleport skills to achieve regional intent, such as rapid and\nlong-distance support and timely rescue. We use the teleport ratio to evaluate the regional intention’s\nachievement; that is, the number of teammates teleported each time the skill is released. In Table 1,\nboth skills’ teleport rates are much lower than that of human players, indicating that agents basically\nhave no macro intention of long-distance transfer in the common strategy. We observe that ",
+    "appendix_mentions": [
+      "A Appendix"
+    ]
+  },
+  {
+    "file": "05_MOBA_HRL\\PDFs\\Hierarchical_Reinforcement_Learning_for_Multi-agent_MOBA_Game.pdf",
+    "valid": true,
+    "pages": 7,
+    "first_page": "Hierarchical Reinforcement Learning for Multi-agent MOBA Game\nZhijian Zhang , Haozheng Li , Luo Zhang , Tianyin Zheng , Ting Zhang ,\nXiong Hao , Xiaoxin Chen , Min Chen , Fangxu Xiao , Wei Zhou\nvivo AI Lab\n{zhijian.zhang, haozheng.li, luo.zhang, zhengtianyin, haoxiong}@vivo.com\nAbstract\nReal Time Strategy (RTS) games require macro\nstrategies as well as micro strategies to obtain satis-\nfactory performance, since it has large state space,\naction space, and hidden information. This paper\npresents a novel hierarchical reinforcement learn-\ning model for mastering Multiplayer Online Battle\nArena (MOBA) games, a sub-genre of RTS games.\nThe contributions are: (1) proposing a hierarchical\nframework, where agents execute macro strategies\nby imitation learning and carry out micromanipu-\nlations through reinforcement learning, (2) devel-\noping a simple self-learning method to get better\nsample efﬁc",
+    "appendix_mentions": []
+  },
+  {
+    "file": "07_Luo_Thesis_EXCERPT\\PDFs\\An_Improved_Hierarchical_Deep_Reinforcement_Learning_For_Complex_Imperfect-Information_Card_Games.pdf",
+    "valid": true,
+    "pages": 41,
+    "first_page": "AN IMPROVED HIERARCHICAL DEEP\nREINFORCEMENT LEARNING FOR COMPLEX\nIMPERFECT-INFORMATION CARD GAMES\nLUO QIAN\nUNIVERSITI SAINS MALAYSIA\n2025",
+    "appendix_mentions": [
+      "Appendix A Method Design and Implementation",
+      "Appendix B Experiment Results and Discussion"
+    ]
+  },
+  {
+    "file": "08_ReBeL\\PDFs\\Combining_Deep_Reinforcement_Learning_and_Search_for_Imperfect-Information_Games.pdf",
+    "valid": true,
+    "pages": 13,
+    "first_page": "Combining Deep Reinforcement Learning and Search\nfor Imperfect-Information Games\nNoam Brown∗ Anton Bakhtin∗ Adam Lerer Qucheng Gong\nFacebook AI Research\n{noambrown,yolo,alerer,qucheng}@fb.com\nAbstract\nThe combination of deep reinforcement learning and search at both training and test\ntime is a powerful paradigm that has led to a number of successes in single-agent\nsettings and perfect-information games, best exempliﬁed by AlphaZero. However,\nprior algorithms of this form cannot cope with imperfect-information games. This\npaper presents ReBeL, a general framework for self-play reinforcement learning\nand search that provably converges to a Nash equilibrium in any two-player zero-\nsum game. In the simpler setting of perfect-information games, ReBeL reduces to\nan algorithm similar to AlphaZero. Results in two different imperfect-information\ngames show ReBeL converges to an approximate Nash e",
+    "appendix_mentions": [
+      "All proofs are presented in the appendix.",
+      "Appendix I introduces CFR-A VG, a modiﬁcation of CFR-D that sets the value of leaf node z to",
+      "c FP, which is a novel variant we present in Appendix H.",
+      "ce. The rules for both games are provided in Appendix C. We also",
+      "ntropy for the policy network did worse. See Appendix E for the hyperparameters.",
+      "owledge than any prior competitive AI agent. Appendix D discusses the poker",
+      "run in the subgame). Appendix J describes a technique, based on [10], for warm starting equilibrium",
+      "with the PBS atz being the new subgame root. Appendix B shows detailed pseudocode."
+    ]
+  },
+  {
+    "file": "08_ReBeL\\SupportingInformation\\ReBeL_Supplemental.pdf",
+    "valid": true,
+    "pages": 12,
+    "first_page": "A List of contributions\nThis paper makes several contributions, which we summarize here.\n• RL+Search in two-player zero-sum imperfect-information games. Prior work has de-\nveloped RL+Search for two-player zero-sum perfect-information games. There has also\nbeen prior work on learning value functions in fully cooperative imperfect-information\ngames [19] and limited subsets of zero-sum imperfect-information games [29]. However,\nwe are not aware of any prior RL+Search algorithms for two-player zero-sum games in\ngeneral. We view this as the central contribution of this paper.\n• Alternative to safe search techniques. Theorem 3 proves that, when doing search at test\ntime with an accurate PBS value function, one can empirically play according to a Nash\nequilibrium by sampling a random iteration and passing down the beliefs produced by that\niteration’s policy. This result applies regardless of ho",
+    "appendix_mentions": []
+  },
+  {
+    "file": "09_DeepNash\\PDFs\\Mastering_the_Game_of_Stratego_with_Model-Free_Multiagent_Reinforcement_Learning.pdf",
+    "valid": true,
+    "pages": 58,
+    "first_page": "Mastering the Game of Stratego with Model-Free\nMultiagent Reinforcement Learning\nJulien Perolat*,1,‡, Bart de Vylder∗,1,‡, Daniel Hennes1, Eugene Tarassov1,\nFlorian Strub1, Vincent de Boer†1 , Paul Muller1, Jerome T. Connor1,\nNeil Burch1, Thomas Anthony1, Stephen McAleer1, Romuald Elie1,\nSarah H. Cen1, Zhe Wang1, Audrunas Gruslys1, Aleksandra Malysheva1,\nMina Khan1, Sherjil Ozair1, Finbarr Timbers1, Toby Pohlen1, Tom Eccles1,\nMark Rowland1, Marc Lanctot1, Jean-Baptiste Lespiau1, Bilal Piot1,\nShayegan Omidshaﬁei1, Edward Lockhart1, Laurent Sifre1,\nNathalie Beauguerlange1, Remi Munos1, David Silver1, Satinder Singh1,\nDemis Hassabis1, and Karl Tuyls∗,1,‡\n1DeepMind\n‡Shared lead authors\nWe introduce DeepNash, an autonomous agent capable of learning to play the\nimperfect information game Stratego 1 from scratch, up to a human expert\nlevel. Stratego is one of the few iconic board games that Art",
+    "appendix_mentions": [
+      ". For a detailed description we refer to the supplemental",
+      "The supplementary material provides more details on this and also describes a few additional",
+      "d Vincent de Boer, which can be found in the supplemental",
+      "estimator. These parts are detailed in the supplementary material.",
+      "in Figure 3 and details are provided in the supplementary material.",
+      "in the supplementary material.",
+      "ore details to the background section in the supplementary material."
+    ]
+  },
+  {
+    "file": "11_Suphx\\PDFs\\Suphx_Mastering_Mahjong_with_Deep_Reinforcement_Learning.pdf",
+    "valid": true,
+    "pages": 28,
+    "first_page": "Suphx: Mastering Mahjong with Deep\nReinforcement Learning ∗\nJunjie Li, 1 Sotetsu Koyamada,2 Qiwei Ye,1\nGuoqing Liu, 3 Chao Wang,4 Ruihan Yang,5 Li Zhao, 1\nTao Qin,1 Tie-Yan Liu,1 Hsiao-Wuen Hon1\n1Microsoft Research Asia\n2Kyoto University\n3University of Science and Technology of China\n4Tsinghua University\n5Nankai University\nAbstract\nArtiﬁcial Intelligence (AI) has achieved great success in many domains,\nand game AI is widely regarded as its beachhead since the dawn of AI. In\nrecent years, studies on game AI have gradually evolved from relatively\nsimple environments (e.g., perfect-information games such as Go, chess,\nshogi or two-player imperfect-information games such as heads-up Texas\nhold’em) to more complex ones (e.g., multi-player imperfect-information\ngames such as multi-player Texas hold’em and StartCraft II). Mahjong\nis a popular multi-player imperfect-information game worldwide bu",
+    "appendix_mentions": [
+      "10See Appendix C for the deﬁnition of stable rank.",
+      "Appendix A: Rules of Mahjong",
+      "Appendix B, the rank of a player is dynamic and usually changes over time. For example, if",
+      "Appendix B: Tenhou Ranking Rules",
+      "Appendix C). To reduce the variance of stable rank, for each agent, we randomly",
+      "Appendix C: Stable Rank",
+      "As discussed in Appendix B, the record rank sometimes cannot reﬂect the"
+    ]
+  },
+  {
+    "file": "12_Option_Critic\\PDFs\\The_Option-Critic_Architecture.pdf",
+    "valid": true,
+    "pages": 9,
+    "first_page": "The Option-Critic Architecture\nPierre-Luc Bacon and Jean Harb and Doina Precup\nReasoning and Learning Lab, School of Computer Science\nMcGill University\n{pbacon, jharb, dprecup }@cs.mcgill.ca\nAbstract\nTemporal abstraction is key to scaling up learning and plan-\nning in reinforcement learning. While planning with tempo-\nrally extended actions is well understood, creating such ab-\nstractions autonomously from data has remained challenging.\nWe tackle this problem in the framework of options [Sutton,\nPrecup & Singh, 1999; Precup, 2000]. We derive policy gra-\ndient theorems for options and propose a new option-critic\narchitecture capable of learning both the internal policies and\nthe termination conditions of options, in tandem with the pol-\nicy over options, and without the need to provide any addi-\ntional rewards or subgoals. Experimental results in both dis-\ncrete and continuous environment",
+    "appendix_mentions": [
+      "Appendix",
+      "The proof is in the appendix. This gradient describes the",
+      "tional technical details are included in the appendix.",
+      "µΩ (st+1,ωt |st,ωt−1) (details are in the appendix)."
+    ]
+  },
+  {
+    "file": "13_FeUdal\\PDFs\\FeUdal_Networks_for_Hierarchical_Reinforcement_Learning.pdf",
+    "valid": true,
+    "pages": 10,
+    "first_page": "FeUdal Networks for Hierarchical Reinforcement Learning\nAlexander Sasha V ezhnevets1 Simon Osindero 1 Tom Schaul 1 Nicolas Heess 1 Max Jaderberg 1 David Silver 1\nKoray Kavukcuoglu 1\nAbstract\nWe introduce FeUdal Networks (FuNs): a novel\narchitecture for hierarchical reinforcement learn-\ning. Our approach is inspired by the feudal rein-\nforcement learning proposal of Dayan and Hin-\nton, and gains power and efﬁcacy by decou-\npling end-to-end learning across multiple levels\n– allowing it to utilise different resolutions of\ntime. Our framework employs a Manager mod-\nule and a Worker module. The Manager operates\nat a lower temporal resolution and sets abstract\ngoals which are conveyed to and enacted by the\nWorker. The Worker generates primitive actions\nat every tick of the environment. The decoupled\nstructure of FuN conveys several beneﬁts – in ad-\ndition to facilitating very long timescale cr",
+    "appendix_mentions": [
+      "on Asterix (see supplementary material for plots).",
+      "policies learnt on Seaquest in supplementary material."
+    ]
+  }
+]

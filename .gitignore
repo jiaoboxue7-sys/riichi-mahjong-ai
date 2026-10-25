@@ -1,0 +1,145 @@
+# Python environments, caches, and local tool dependencies.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+/.test_deps/
+/.test_tmp/
+/.codex/
+/.agents/
+
+# Local credentials. Keep a sanitised example configuration shareable.
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Official Tenhou records and derived datasets, including future versions.
+tenhou_data*/
+/data/
+/datasets/
+shards/
+sidecars/
+*.npy
+*.npz
+*.parquet
+*.arrow
+*.feather
+*.h5
+*.hdf5
+*.hdf
+*.pkl
+*.pickle
+*.joblib
+*.tfrecord
+*.tfrecords
+*.jsonl
+*.jsonl.gz
+*.mjlog
+*.mjlog.gz
+/context_sampling*/labels/
+/context_sampling*/plan/protocol.json
+
+# Model parameters and exported models, at any depth.
+*.pt
+*.pth
+*.ckpt
+*.pt.*
+*.pth.*
+*.ckpt.*
+*.safetensors
+*.onnx
+*.pb
+*.bin
+*.keras
+*.weights
+*.model
+checkpoints/
+weights/
+
+# This experiment is an independent nested Git repository. Upload it separately;
+# adding it here would create an embedded-repository entry, not ordinary files.
+/experiments/g1_gradient_branch/
+
+# Generated experiment output. Keep source code and reusable templates outside
+# these output-only folders (experiment_templates/ stays visible).
+/*_results/
+/ablation_rank_seed*/
+/tenhou_imitation_v*/
+/frozen_pair*preflight*/
+/frozen_v4_opponents_preflight*/
+/v4_baseline/
+/v5_prep_reproduction/
+/v5_matches_*/
+/v5_validation_*/
+/v5_v4B_cross_*/
+/v5_vs_v4B*/
+/v4_comparison_*.json
+/v4_screening_*.json
+
+# Mixed source/report folders: ignore generated records, retain scripts and MD.
+/tenhou_diag/**/*.json
+/tenhou_diag/**/*.png
+/diagnostics/**/*.json
+/v4_repair/**/*.json
+/v4_repair/*.diff
+/v4_repair/*.txt
+/v4_repair/original_sources/
+/gold_sampling_repair/**/*.json
+/gold_sampling_repair/*.diff
+/gold_sampling_repair/archive_check/
+/gold_sampling_repair/original_sources/
+/gold_sampling_repair/source_before_edit/
+/v5_prep/*.json
+/v5_prep/*.diff
+/v5_prep/backup/
+/v5_training_*/**/*.json
+/v5_training_*/**/*.txt
+/v5_training_*/frozen_sources/
+/web_v5_connection/*.json
+
+# Downloaded literature and institutional-access configuration stay local.
+# Bibliographies, metadata, reading notes, and collection scripts remain visible.
+/literature/**/[0-9][0-9]_*/
+/literature/**/institution_config/
+/literature/**/institution_access.json
+
+# Generated documents/previews. Preserve the actual rulebook and build scripts.
+/output/
+/researchwrite/
+/_doc_figures/
+/_rulebook_build/render/
+/_rulebook_build/*.pdf
+/_rulebook_build/*.json
+
+# Logs, editor state, temporary files, and packaging output.
+*.log
+*.tmp
+*.temp
+*.orig
+*.rej
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.idea/
+.vscode/
+/build/
+/dist/
+*.egg-info/

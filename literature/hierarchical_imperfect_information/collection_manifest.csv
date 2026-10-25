@@ -1,0 +1,15 @@
+﻿编号,论文,年份,正文状态,页数,补充材料状态,来源,备注
+01_HDCFR,Hierarchical Deep Counterfactual Regret Minimization,2023,open_access_downloaded,59,embedded_in_main_pdf,https://arxiv.org/abs/2305.17327,理论证明附录已包含在59页PDF中；下载版本v4（2026-09-14）
+02_SC2_2022,On Efficient Reinforcement Learning for Full-length Game of StarCraft II,2022,open_access_downloaded,48,embedded_in_main_pdf,https://arxiv.org/abs/2209.11553,附录A-F已包含在48页PDF中
+03_SC2_2019,On Reinforcement Learning for Full-length Game of StarCraft,2019,open_access_downloaded,25,embedded_in_main_pdf,https://arxiv.org/abs/1809.09095,附录已包含在25页arXiv版本中
+04_MGG,Learning Diverse Policies in MOBA Games via Macro-Goals,2021,open_access_downloaded,12,downloaded,https://papers.nips.cc/paper/2021/hash/86dba86754c0ad93997a11fa947d97b2-Abstract.html,
+05_MOBA_HRL,Hierarchical Reinforcement Learning for Multi-agent MOBA Game,2019,open_access_downloaded,7,not_found_on_checked_landing,https://arxiv.org/abs/1901.08004,
+06_RARSMSDou,RARSMSDou: Master the Game of DouDiZhu With Deep Reinforcement Learning Algorithms,2024,not_downloaded,,unverified,https://ieeexplore.ieee.org/document/10217046,公开全文未找到；IEEE页面显示验证要求；未配置IEEE全文API或学校访问路径。SI尚未核实。
+07_Luo_Thesis_EXCERPT,An Improved Hierarchical Deep Reinforcement Learning For Complex Imperfect-Information Card Games,2025,excerpt_only,41,unverified,https://eprints.usm.my/64044/,机构库文件名为24 Pages，实际PDF共41页：前置页和正文第1-24页；不是完整博士论文，后续方法、实验与附录未包含。
+08_ReBeL,Combining Deep Reinforcement Learning and Search for Imperfect-Information Games,2020,open_access_downloaded,13,downloaded,https://papers.nips.cc/paper_files/paper/2020/hash/c61f571dbd2fb949d3fe5ae1608dd48b-Abstract.html,
+09_DeepNash,Mastering the Game of Stratego with Model-Free Multiagent Reinforcement Learning,2022,open_access_downloaded,58,embedded_in_main_pdf,https://arxiv.org/abs/2206.15378,58页arXiv版本包含Supplementary Materials
+10_Bridge,Bridge Bidding via Deep Reinforcement Learning and Belief Monte Carlo Search,2024,not_downloaded,,unverified,https://www.ieee-jas.net/en/article/id/4ec34e08-5e1d-41de-881f-c05a7723bc51,官方站点出现ERR_CERT_DATE_INVALID，未绕过证书警告；未取得PDF。SI尚未核实。
+11_Suphx,Suphx: Mastering Mahjong with Deep Reinforcement Learning,2020,open_access_downloaded,28,embedded_in_main_pdf,https://arxiv.org/abs/2003.13590,附录A-C已包含在28页PDF中
+12_Option_Critic,The Option-Critic Architecture,2017,open_access_downloaded,9,embedded_in_main_pdf,https://ojs.aaai.org/index.php/AAAI/article/view/10916,Appendix已包含在9页PDF中
+13_FeUdal,FeUdal Networks for Hierarchical Reinforcement Learning,2017,open_access_downloaded,10,downloaded,https://proceedings.mlr.press/v70/vezhnevets17a.html,
+14_Tjong,Tjong: A transformer-based Mahjong AI via hierarchical decision-making and fan backward,2024,not_downloaded,,unverified,https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.12298,官方HTML全文可在Edge阅读，未保存完整HTML；PDF请求返回403；浏览器下载也超时。机构库只提供元数据。官方HTML未显示独立SI。

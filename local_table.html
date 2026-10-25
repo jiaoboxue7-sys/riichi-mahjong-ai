@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>青雀 · 本地麻将</title><link rel="stylesheet" href="/local_table.css"></head>
+<body><header><div class="brand"><span class="brand-mark">雀</span><div><h1>青雀 <span>LOCAL RIICHI</span></h1><p>四人立直麻将 · 本地 AI 牌桌</p></div></div><span class="header-tag">半庄战 / 赤宝牌</span></header>
+<main><div class="toolbar">
+<label>对局模式<select id="mode"><option value="human">我对阵 3 个 AI</option><option value="watch">观看 4 个 AI</option></select></label>
+<label>对手策略<select id="policy"><option value="defensive">已训练防守模型</option><option value="baseline">规则基线</option></select></label>
+<label id="checkpointLabel">模型存档<select id="checkpoint" aria-label="模型存档"></select></label><button id="refreshModels">刷新模型列表</button>
+<label>初始座位<select id="seat"><option value="0">东 · 1号位</option><option value="1">南 · 2号位</option><option value="2">西 · 3号位</option><option value="3">北 · 4号位</option></select></label>
+<label>牌局种子<input id="seed" type="number" min="0" max="2147483647" value="42"></label>
+<button id="start" class="gold">开始新半庄</button><div class="toolbar-divider"></div><button id="pause" disabled>暂停</button><button id="step" disabled>单步</button>
+<label>播放速度<select id="speed"><option value="1100">慢速</option><option value="450" selected>正常</option><option value="60">快速</option></select></label>
+<label class="reveal" id="revealLabel" hidden><input type="checkbox" id="reveal" checked> 明牌观战</label>
+</div><div class="status-line"><span id="status" role="status">选择模式，开始你的半庄。</span><span id="error" role="alert"></span></div>
+<div class="model-info"><div id="modelPreview">正在读取模型存档…</div><div id="activeModel">当前使用：尚未开始对局</div><small>选择存档后点击“开始新半庄”生效。初始、最佳、最近保存是已有存档；训练中间未保存的轮次无法恢复。</small></div>
+<div class="layout"><section class="play-area"><div id="board-shell"><div id="table" class="table"><div class="table-ring"></div><div class="empty"><span>青 雀</span><p>四家围桌，一局一会</p></div></div></div><div id="actions" class="actions"></div><div class="table-hint">点击手牌弃牌 · 立直、鸣牌和和牌请使用操作按钮 · 每小局结算后点击继续</div></section>
+<aside><section class="panel"><div class="panel-title"><h2>点数 · 顺位</h2><span id="handCount">实时</span></div><div id="ranking"><p class="placeholder">开始对局后显示四家顺位</p></div></section>
+<section class="panel"><div class="panel-title"><h2>每局得失分</h2><span>含立直支出</span></div><div id="history"><p class="placeholder">每小局结束后自动记录</p></div></section>
+<section class="panel log-panel"><div class="panel-title"><h2>牌桌动态</h2><span>PUBLIC EVENTS</span></div><div id="log"></div></section></aside></div>
+<footer>本地运行 · 使用项目现有麻将规则引擎 · 观战与人机模式均支持完整半庄</footer></main>
+<dialog id="settlement" aria-labelledby="settlementTitle"><div class="settlement-header"><span id="settlementRound"></span><span class="settlement-tag">ROUND RESULT</span></div><h2 id="settlementTitle"></h2><p id="settlementSubtitle"></p><div id="winDetails"></div><div id="flow" class="flow"></div><div id="settlementScores"></div><p id="settlementNote" class="settlement-note"></p><button id="continue" class="gold">继续下一局</button></dialog>
+<script>window.TABLE_TOKEN='__TOKEN__';</script><script src="/local_table.js"></script></body></html>
+

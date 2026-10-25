@@ -1,0 +1,2 @@
+# Existing model evaluation also needs the project's already installed torch.
+riichienv==0.4.10
