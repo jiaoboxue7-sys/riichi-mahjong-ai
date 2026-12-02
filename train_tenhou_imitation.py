@@ -101,6 +101,14 @@ def permute_suits(inputs, permutation):
     return tiles[:, order], global_state, changed, mask
 
 
+def indexed_epoch_batches(plan, seed, epoch, arm, cache=None, max_batches=None, identities=False):
+    """The indexed training input path; augmentation is applied exactly once."""
+    for batch, permutation in plan.raw_batches(seed, epoch, arm, cache, max_batches, identities):
+        inputs, labels, kinds, *identity = batch
+        result = (permute_suits(inputs, permutation.tolist()), labels, kinds)
+        yield (*result, *identity) if identities else result
+
+
 def score(model, root, records, weights, device=None, collect=False, batch_fn=None):
     if not records:
         raise ValueError('Cannot score an empty split')
@@ -178,8 +186,11 @@ def main():
                    help='write validation/test predictions for paired comparison')
     p.add_argument('--evaluate-test', action='store_true',
                    help='explicitly opt in to final initial/best test evaluation')
-    p.add_argument('--pipeline', choices=['legacy', 'array'], default='legacy',
+    p.add_argument('--pipeline', choices=['legacy', 'array', 'indexed'], default='legacy',
                    help='array preserves eight-match grouping and shuffle; legacy is fallback')
+    p.add_argument('--index-labels', type=Path, help='v2 training context sidecar directory')
+    p.add_argument('--index-plan', type=Path, help='prepared index plan directory')
+    p.add_argument('--index-arm', choices=['A', 'B'], help='prepared context-sampling arm')
     p.add_argument('--cache-mib', type=int, default=0,
                    help='bounded process-local raw-array cache; 0 disables; no disk cache')
     p.add_argument('--preload', action='store_true',
@@ -191,22 +202,42 @@ def main():
     args = p.parse_args()
     if args.epochs < 1 or args.lr <= 0 or args.threads < 1 or args.patience < 1:
         p.error('epochs, lr, threads and patience must be positive')
-    if args.cache_mib < 0 or (args.cache_mib and args.pipeline != 'array'):
-        p.error('cache-mib must be nonnegative and requires --pipeline array')
+    if args.cache_mib < 0 or (args.cache_mib and args.pipeline not in ('array', 'indexed')):
+        p.error('cache-mib must be nonnegative and requires --pipeline array or indexed')
     if args.preload and args.pipeline != 'array':
         p.error('--preload requires --pipeline array')
     if args.width < 4 or args.layers < 1 or args.heads < 1 or args.width % args.heads:
         p.error('width must be divisible by heads, and all sizes positive')
     if not 0 <= args.warmup_frac < 1:
         p.error('warmup-frac must be in [0, 1)')
+    index_plan = None
+    if args.pipeline == 'indexed':
+        if not all((args.index_labels, args.index_plan, args.index_arm)) or args.evaluate_test:
+            p.error('indexed requires index-labels, index-plan, index-arm; evaluate-test is disabled')
+        from context_index_reader import ContextIndexPlan
+        index_plan = ContextIndexPlan(args.index_labels, args.index_plan, args.data)
+        if args.seed not in index_plan.protocol['seeds'] or args.epochs != index_plan.protocol['epochs']:
+            p.error('indexed seed and epochs must match the prepared plan')
+        args.initialize_from = args.initialize_from or Path(index_plan.protocol['initial_checkpoint'])
+        if hashlib.sha256(args.initialize_from.read_bytes()).hexdigest() != index_plan.protocol['initial_checkpoint_sha256']:
+            p.error('indexed initialization differs from the frozen plan')
+        for epoch in range(1, args.epochs+1):
+            index_plan.schedule(args.seed, epoch)
+        if args.output.exists():
+            p.error('indexed requires a new output directory')
+    elif any((args.index_labels, args.index_plan, args.index_arm)):
+        p.error('index options require --pipeline indexed')
     if (args.output/'best.pth').exists():
         p.error('Choose a new output directory; existing weights will not be overwritten')
     args.output.mkdir(parents=True, exist_ok=True)
     device = resolve_device(args.device)
     torch.set_num_threads(args.threads)
+    manifest = json.loads((args.data/'dataset_manifest.json').read_text(encoding='utf-8'))
+    sets = {split: [r for r in manifest['games'] if r['split'] == split]
+            for split in ('train', 'validation', 'test')}
     batch_fn = batches
     preload_report = None
-    if args.pipeline == 'array':
+    if args.pipeline in ('array', 'indexed'):
         from tenhou_pipeline import ShardCache, array_batches, preload_train_validation
         cache = ShardCache(args.cache_mib * 1024**2)
         if args.preload:
@@ -222,14 +253,11 @@ def main():
     np.random.seed(args.seed)
     random.seed(args.seed)
     rng = np.random.default_rng(args.seed)
-    manifest = json.loads((args.data/'dataset_manifest.json').read_text(encoding='utf-8'))
-    sets = {split: [r for r in manifest['games'] if r['split'] == split]
-            for split in ('train', 'validation', 'test')}
     ids = [r['id'] for r in manifest['games']]
     if len(ids) != len(set(ids)) or any(not rows for rows in sets.values()):
         raise ValueError('Duplicate matches or missing data split')
     # Verify all shard hashes once before any updates.
-    for record in manifest['games']:
+    for record in (sets['train'] if index_plan else manifest['games']):
         path = args.data/'shards'/(record['id']+'.npz')
         if hashlib.sha256(path.read_bytes()).hexdigest() != record['shard_sha256']:
             raise ValueError(f'Shard checksum mismatch: {path}')
@@ -238,6 +266,10 @@ def main():
         counts.update(record['label_counts'])
     maximum = max(counts.values())
     weights = torch.tensor([min(5., (maximum/max(1, counts[k]))**.5) for k in KINDS])
+    if index_plan:
+        expected_weights = torch.tensor([index_plan.protocol['class_weights'][k] for k in KINDS])
+        if not torch.equal(weights, expected_weights):
+            raise ValueError('Computed class weights differ from frozen index plan')
     model = (FullPolicyAgent(checkpoint=args.initialize_from).model if args.initialize_from
              else FullGamePolicy(use_local_patterns=True, width=args.width,
                                 num_layers=args.layers, num_heads=args.heads))
@@ -247,7 +279,7 @@ def main():
                          f'{model.num_heads} heads but --width/--layers/--heads ask for '
                          f'{args.width}/{args.layers}/{args.heads}')
     model = model.to(device)
-    config = {**vars(args), 'data': str(args.data), 'output': str(args.output),
+    config = {**{k: str(v) if isinstance(v, Path) else v for k, v in vars(args).items()}, 'data': str(args.data), 'output': str(args.output),
               'initialize_from': str(args.initialize_from) if args.initialize_from else None,
               'device': str(device), 'params': sum(x.numel() for x in model.parameters()),
               'dataset_manifest_sha256': hashlib.sha256((args.data/'dataset_manifest.json').read_bytes()).hexdigest(),
@@ -256,6 +288,9 @@ def main():
               'objective': 'human full-action weighted cross entropy; no shanten labels/rewards',
               'runtime': {'torch': str(torch.__version__), 'numpy': np.__version__, 'cuda': torch.cuda.is_available()},
               'preload': preload_report}
+    if index_plan:
+        config.update(checkpoint_selection='fixed final update; validation is diagnostic; no early stopping',
+                      index_protocol_sha256=index_plan.protocol_hash, update_budget=index_plan.common_updates)
     (args.output/'config.json').write_text(json.dumps(config, indent=2), encoding='utf-8')
     save_policy(model, args.output/'initial.pth', stage='before_human_imitation')
     # The critic is not fitted by action-only supervision; do not report it as trained.
@@ -267,17 +302,22 @@ def main():
     device_weights = weights.to(device)
     schedule = None
     if args.schedule == 'cosine':
-        total_steps = estimate_steps(sets['train']) * args.epochs
+        total_steps = index_plan.common_updates if index_plan else estimate_steps(sets['train']) * args.epochs
         schedule = WarmupCosine(optimizer, args.lr, total_steps, args.warmup_frac)
         print(f'schedule=cosine total_steps~{total_steps} warmup~{schedule.warmup}', flush=True)
     history, best_loss, best_epoch, stale = [], float('inf'), 0, 0
     start = time.time()
+    updates = 0
     for epoch in range(args.epochs):
         model.train()
         train_loss = torch.zeros((), dtype=torch.float64, device=device)
         denominator = torch.zeros((), dtype=torch.float64, device=device)
-        for inputs, labels, kinds in batch_fn(args.data, sets['train'], rng):
-            inputs = permute_suits(inputs, rng.permutation(3).tolist())
+        train_batches = (indexed_epoch_batches(index_plan, args.seed, epoch+1, args.index_arm, cache,
+                         index_plan.epoch_budget(args.seed, epoch+1)) if index_plan
+                         else batch_fn(args.data, sets['train'], rng))
+        for inputs, labels, kinds in train_batches:
+            if not index_plan:
+                inputs = permute_suits(inputs, rng.permutation(3).tolist())
             inputs = tuple(x.to(device) for x in inputs)
             labels, kinds = labels.to(device), kinds.to(device)
             logits, _ = model(*inputs)
@@ -288,6 +328,7 @@ def main():
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.)
             optimizer.step()
+            updates += 1
             if schedule is not None:
                 schedule.step()
             train_loss += (losses.detach()*sample_weights).sum().to(torch.float64)
@@ -302,7 +343,13 @@ def main():
               f'action_accuracy={validation["action_accuracy"]:.4f} '
               f'lr={optimizer.param_groups[0]["lr"]:.2e} '
               f'elapsed={time.time()-start:.0f}s', flush=True)
-        if validation['weighted_nll'] < best_loss:
+        if index_plan:
+            if updates == index_plan.common_updates:
+                best_epoch = epoch+1
+                save_policy(model, args.output/'best.pth', stage='fixed_update_context_sampling',
+                            epoch=best_epoch, updates=updates, critic_trained=False,
+                            dataset_manifest_sha256=config['dataset_manifest_sha256'])
+        elif validation['weighted_nll'] < best_loss:
             best_loss, best_epoch, stale = validation['weighted_nll'], epoch+1, 0
             save_policy(model, args.output/'best.pth', stage='human_behavior_cloning',
                         epoch=best_epoch, critic_trained=False,
@@ -310,8 +357,12 @@ def main():
         else:
             stale += 1
         (args.output/'history.json').write_text(json.dumps(history, indent=2), encoding='utf-8')
-        if stale >= args.patience:
+        if not index_plan and stale >= args.patience:
             break
+    if index_plan:
+        index_plan.assert_unchanged()
+        if updates != index_plan.common_updates:
+            raise ValueError('Indexed run did not reach the common update budget')
     save_policy(model, args.output/'last.pth', stage='human_behavior_cloning', epoch=len(history))
     best = FullPolicyAgent(checkpoint=args.output/'best.pth').model.to(device)
     initial = FullPolicyAgent(checkpoint=args.output/'initial.pth').model.to(device)

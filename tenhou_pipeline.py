@@ -4,8 +4,10 @@ The cache stores raw arrays, never padded full-dataset tensors. It is bounded,
 process-local, keyed by root/schema/file identity and expected content hash.
 """
 from collections import OrderedDict
+import gc
 import hashlib
 from pathlib import Path
+import warnings
 
 import numpy as np
 import torch
@@ -81,6 +83,65 @@ class ShardCache:
         return data
 
 
+def _with_memory_retry(operation, cache, description):
+    """Retry a non-random, not-yet-emitted operation once without the cache."""
+    try:
+        return operation()
+    except MemoryError:
+        # Leave the except block before retrying so its traceback no longer
+        # retains partially constructed arrays. The active eight shards stay
+        # alive; only optional cached shards can be released here.
+        cache.clear()
+        cache.max_bytes = 0
+    gc.collect()
+    warnings.warn(f'CPU memory allocation failed while {description}; '
+                  'cleared and disabled shard cache, retrying the same data once. '
+                  'Check available system memory and Windows page-file capacity.',
+                  RuntimeWarning, stacklevel=2)
+    try:
+        return operation()
+    except MemoryError as exc:
+        raise MemoryError(f'CPU memory exhausted while {description}, even with shard cache disabled. '
+                          'Free system memory or increase Windows page-file capacity before restarting. '
+                          'No samples were skipped; GPU micro-size does not control this allocation.') from exc
+
+
+def _collate_array_batch(arrays, offsets, indices):
+    """Allocate one CPU batch; no RNG consumption or externally visible mutation."""
+    source = np.searchsorted(offsets[1:], indices, side='right')
+    local = indices-offsets[source]
+    n = len(indices)
+    tiles = np.empty((n, 34, 20), dtype=np.float32)
+    state = np.empty((n, 32), dtype=np.float32)
+    labels = np.empty(n, dtype=np.int64)
+    kinds = np.empty(n, dtype=np.int64)
+    counts = np.empty(n, dtype=np.int64)
+    for sid, data in enumerate(arrays):
+        positions = np.flatnonzero(source == sid)
+        if not len(positions):
+            continue
+        rows = local[positions]
+        tiles[positions] = data['tiles'][rows]
+        state[positions] = data['global_state'][rows]
+        labels[positions] = data['labels'][rows]
+        kinds[positions] = data['kinds'][rows]
+        counts[positions] = np.diff(data['offsets'])[rows]
+    width = int(counts.max())
+    actions = np.zeros((n, width, 85), dtype=np.float32)
+    mask = np.arange(width)[None, :] < counts[:, None]
+    for sid, data in enumerate(arrays):
+        positions = np.flatnonzero(source == sid)
+        if not len(positions):
+            continue
+        rows = local[positions]
+        starts = data['offsets'][rows]
+        valid = mask[positions]
+        dest_rows, dest_cols = np.nonzero(valid)
+        actions[positions[dest_rows], dest_cols] = data['actions'][starts[dest_rows]+dest_cols]
+    inputs = tuple(torch.from_numpy(x) for x in (tiles, state, actions, mask))
+    return (inputs, torch.from_numpy(labels), torch.from_numpy(kinds)), source, local
+
+
 def array_batches(root, records, rng=None, batch_size=256, cache=None, identities=False):
     if batch_size < 1:
         raise ValueError('batch_size must be positive')
@@ -95,7 +156,8 @@ def array_batches(root, records, rng=None, batch_size=256, cache=None, identitie
         rng.shuffle(records)
     for group_start in range(0, len(records), 8):
         group = records[group_start:group_start+8]
-        arrays = [cache.get(root, r) for r in group]
+        arrays = [_with_memory_retry(lambda: cache.get(root, r), cache,
+                                     f'loading shard {r["id"]}') for r in group]
         lengths = np.array([len(d['labels']) for d in arrays])
         if not lengths.sum():
             continue
@@ -106,38 +168,8 @@ def array_batches(root, records, rng=None, batch_size=256, cache=None, identitie
             rng.shuffle(order)
         for start in range(0, len(order), batch_size):
             indices = order[start:start+batch_size]
-            source = np.searchsorted(offsets[1:], indices, side='right')
-            local = indices-offsets[source]
-            n = len(indices)
-            tiles = np.empty((n, 34, 20), dtype=np.float32)
-            state = np.empty((n, 32), dtype=np.float32)
-            labels = np.empty(n, dtype=np.int64)
-            kinds = np.empty(n, dtype=np.int64)
-            counts = np.empty(n, dtype=np.int64)
-            for sid, data in enumerate(arrays):
-                positions = np.flatnonzero(source == sid)
-                if not len(positions):
-                    continue
-                rows = local[positions]
-                tiles[positions] = data['tiles'][rows]
-                state[positions] = data['global_state'][rows]
-                labels[positions] = data['labels'][rows]
-                kinds[positions] = data['kinds'][rows]
-                counts[positions] = np.diff(data['offsets'])[rows]
-            width = int(counts.max())
-            actions = np.zeros((n, width, 85), dtype=np.float32)
-            mask = np.arange(width)[None, :] < counts[:, None]
-            for sid, data in enumerate(arrays):
-                positions = np.flatnonzero(source == sid)
-                if not len(positions):
-                    continue
-                rows = local[positions]
-                starts = data['offsets'][rows]
-                valid = mask[positions]
-                dest_rows, dest_cols = np.nonzero(valid)
-                actions[positions[dest_rows], dest_cols] = data['actions'][starts[dest_rows]+dest_cols]
-            inputs = tuple(torch.from_numpy(x) for x in (tiles, state, actions, mask))
-            result = (inputs, torch.from_numpy(labels), torch.from_numpy(kinds))
+            result, source, local = _with_memory_retry(
+                lambda: _collate_array_batch(arrays, offsets, indices), cache, 'assembling CPU batch')
             emitted = True
             if identities:
                 yield (*result, [(group[s]['id'], int(i)) for s, i in zip(source, local)])

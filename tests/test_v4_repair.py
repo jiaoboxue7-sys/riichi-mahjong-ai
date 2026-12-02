@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 import torch
@@ -134,6 +135,59 @@ class PipelineTests(unittest.TestCase):
         tiny = ShardCache(0)
         tiny.get(self.root, self.records[0])
         self.assertEqual(tiny.bytes, 0)
+
+    def test_memory_retry_keeps_samples_tensors_and_rng(self):
+        reference_rng = np.random.default_rng(17)
+        reference = list(array_batches(self.root, self.records, reference_rng,
+                                       batch_size=13, identities=True))
+        cache = ShardCache(1024**2)
+        actual_rng = np.random.default_rng(17)
+        original_zeros = np.zeros
+        calls = 0
+
+        def fail_third_batch(shape, *args, **kwargs):
+            nonlocal calls
+            if isinstance(shape, tuple) and len(shape) == 3 and shape[-1] == 85:
+                calls += 1
+                if calls == 3:
+                    raise MemoryError('injected padded-action allocation failure')
+            return original_zeros(shape, *args, **kwargs)
+
+        with patch('tenhou_pipeline.np.zeros', side_effect=fail_third_batch), \
+                self.assertWarnsRegex(RuntimeWarning, 'cleared and disabled'):
+            actual = list(array_batches(self.root, self.records, actual_rng,
+                                        batch_size=13, cache=cache, identities=True))
+        self.assertEqual(cache.bytes, 0)
+        self.assertEqual(cache.max_bytes, 0)
+        self.assertEqual(len(reference), len(actual))
+        for expected, recovered in zip(reference, actual, strict=True):
+            self.assertEqual(expected[3], recovered[3])
+            for a, b in zip((*expected[0], *expected[1:3]),
+                            (*recovered[0], *recovered[1:3]), strict=True):
+                self.assertTrue(torch.equal(a, b))
+        np.testing.assert_array_equal(reference_rng.permutation(20), actual_rng.permutation(20))
+
+    def test_memory_retry_without_cache_and_persistent_failure(self):
+        cache = ShardCache(0)
+        original_get = cache.get
+        attempts = 0
+
+        def fail_once(root, record):
+            nonlocal attempts
+            attempts += 1
+            if attempts == 1:
+                raise MemoryError('injected shard decompression failure')
+            return original_get(root, record)
+
+        with patch.object(cache, 'get', side_effect=fail_once), self.assertWarns(RuntimeWarning):
+            recovered = list(array_batches(self.root, self.records[:1], cache=cache))
+        self.assertEqual(attempts, 2)
+        self.assertEqual(len(recovered[0][1]), 7)
+        with patch.object(cache, 'get', side_effect=MemoryError('still exhausted')) as get, \
+                self.assertWarns(RuntimeWarning), \
+                self.assertRaisesRegex(MemoryError, 'even with shard cache disabled'):
+            list(array_batches(self.root, self.records[:1], cache=cache))
+        self.assertEqual(get.call_count, 2)
 
     def test_optimizer_equivalence(self):
         torch.manual_seed(9)

@@ -229,3 +229,12 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 .streamlit/secrets.toml
+
+# Local experiment artifacts and private documents
+/IdentityDocument.pdf
+/rl_runs/
+/external_models/
+/context_ab_20261029/
+/context_reader_verify_*/
+/diagnostics/context_reader_smoke_*/
+/v6_action_prediction_prep_20261030/
