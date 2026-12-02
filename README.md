@@ -1,31 +1,71 @@
-# riichi-mahjong-ai
-Transformer-based Riichi Mahjong AI
+# Riichi Mahjong AI
 
-## v6 行为克隆实现（2026-10-30）
+**基于 PyTorch 的立直麻将决策与强化学习研究项目**
 
-新增独立的 `v6_policy.py`、`v6_losses.py`、`train_v6.py`、`evaluate_v6.py`、
-`v6_common.py` 和 `verify_v6.py`。旧 85 维模型、旧训练器及本地对局默认模型保持原样。
-v6 D 臂复用现有 Transformer，使用 256/8/8、86 维候选、合法动作可用性、立直辅助头和分支损失。
+本项目探索如何让模型从人类牌谱中学习决策，并通过强化学习和完整对局评估改进策略。项目不仅关注模型是否能预测牌谱中的选择，也关注这些决策能否转化为更好的实战顺位和得点。
 
-安装前提、实际验证过的命令、输入输出示例、四臂正式命令及限制见
-[v6 使用说明](v6_20261030/README.md)；完整结果见
-[v6 实施验证报告](v6_20261030/IMPLEMENTATION_REPORT.md)。
-本轮仅完成实现、开发验证基线复核和 100 次 GPU 更新短测，未启动正式训练或四臂实验。
+> 项目仍在研究和开发中。不同实验的训练预算、奖励、对手与评估设置可能不同，比较结果时需要同时检查这些条件。
 
-## v6 Dropout 独立试验（2026-10-31）
+## 项目内容
 
-`train_v6.py --profile dropout010` 固定 D 臂256/8/8、主干及立直辅助头
-Dropout=0.1、AdamW weight_decay=0.01，继续使用原 `tenhou_data_v2`。
-新增最佳主指标和最低普通验证NLL的诊断权重，合格best门槛不变。
-旧默认仍为Dropout=0，既有实验目录和权重不覆盖。
+- **监督学习**：基于天凤牌谱训练模型，从合法候选行动中学习出牌等决策。
+- **Transformer 策略网络**：使用 v6 模型处理麻将状态并对候选行动评分，探索公共信息的利用。
+- **强化学习**：在预训练策略的基础上研究价值网络、最终排名奖励、局间奖励及混合奖励。
+- **对局评估**：支持与规则对手、混合对手以及外部模型 Mortal 对局，统计顺位、得点、和牌与放铳等指标。
+- **实验分析**：保留多随机种子、对照评估和训练过程记录，辅助比较不同策略和检查退步。
 
-PowerShell命令、输出含义和验证记录见
-[Dropout使用说明](v6_20261030/DROPOUT_README.md)。该试验已完成单元测试和20步GPU短测，
-未由编程agent启动正式40轮训练。
+## 项目结构
 
+| 文件 | 用途 |
+| --- | --- |
+| `v6_policy.py`、`v6_public_policy.py` | v6 策略模型与公共信息模型 |
+| `train_v6.py`、`evaluate_v6.py` | 监督学习训练和评估 |
+| `train_v6_external_timed.py` | 限时强化学习，支持不同优势估计方式和续训 |
+| `v6_value_update.py`、`v6_round_reward_update.py` | 价值网络和局间奖励相关更新 |
+| `evaluate_v6_general.py` | 模型对局与奖励方案对照评估 |
+| `evaluate_external_mortal.py`、`mortal_bridge.py` | 与 Mortal 的对局评估及接口 |
+| `run_reward_study.ps1` | 奖励方案实验的 PowerShell 入口 |
+| `tests/` | 模型、训练和评估相关测试 |
 
-## 强化学习与评估
+## 环境准备
 
-项目包含 v6 策略、价值网络、局间奖励、混合对手训练，以及对 Mortal 的对局评估脚本。`train_v6_external_timed.py` 支持限时训练，`evaluate_external_mortal.py` 用于外部对手评估；运行参数请使用相应脚本的 `--help` 查看。
+项目使用 Python 和 PyTorch。部分完整对局功能依赖 `riichienv`；外部对手评估还需要分别准备对应的第三方程序、模型及运行环境。
 
-Mortal 为独立第三方项目，需要单独安装和配置；训练数据、模型权重及对局日志保存在本地，不包含在此仓库中。不同实验结果需要在相同对手、规则和评估条件下比较。
+```powershell
+# 在项目根目录执行
+python -m pip install -r requirements-match.txt
+```
+
+上述依赖文件包含 `riichienv`，**不负责安装 PyTorch**。请根据自己的操作系统和硬件另行安装合适的 PyTorch 版本。部分外部对手还需要 Node.js 或其他依赖，具体取决于所运行的实验。
+
+训练数据、模型权重、对局记录和第三方模型不包含在仓库中。运行具体实验前，请准备相应文件并检查脚本中的路径和默认配置。Mortal 是独立的第三方项目，本仓库只包含连接与评估代码。
+
+## 常用入口
+
+在项目根目录使用以下命令查看各脚本的参数：
+
+```powershell
+# 监督学习
+python train_v6.py --help
+python evaluate_v6.py --help
+
+# 强化学习和对局评估
+python train_v6_external_timed.py --help
+python evaluate_v6_general.py --help
+python evaluate_external_mortal.py --help
+```
+
+强化学习脚本提供 `terminal`、`mixed` 和 `adaptive` 三种优势估计选项；各选项的具体计算方式以代码和实验配置为准。续训时可使用 `--resume`，但必须指向包含对应训练状态的输出目录。
+
+## 评估原则
+
+对比模型时，应尽量固定对手、规则、初始权重和训练预算，并使用独立的评估随机种子。除平均顺位外，也应结合平均得点、各名次分布、和牌和放铳等指标，避免根据少量对局判断模型强弱。牌谱预测准确率与完整对局表现衡量的是不同能力，需要分别报告。
+
+## 更多资料
+
+- [v6 监督学习说明](v6_20261030/README.md) 和 [实现与验证记录](v6_20261030/IMPLEMENTATION_REPORT.md)
+- [v6 Dropout 实验说明](v6_20261030/DROPOUT_README.md)
+- [公共信息模型说明](v6_20261030/PUBLIC_CONTEXT_README.md)
+- [训练数据扩展说明](TRAINING_EXPANSION_README.md)
+
+这些文档记录的是各自实验当时的状态，运行前请结合当前代码及数据检查。
