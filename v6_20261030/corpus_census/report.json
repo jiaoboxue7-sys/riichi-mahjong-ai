@@ -1,0 +1,20 @@
+{
+  "train": {
+    "samples": 1174080,
+    "windows": 38708,
+    "human_riichi": 14761,
+    "human_discard": 23205,
+    "human_other": 742,
+    "response": 239927
+  },
+  "validation": {
+    "samples": 39716,
+    "windows": 1304,
+    "human_riichi": 467,
+    "human_discard": 812,
+    "human_other": 25,
+    "response": 8268
+  },
+  "passed": true,
+  "test_gold_read": false
+}

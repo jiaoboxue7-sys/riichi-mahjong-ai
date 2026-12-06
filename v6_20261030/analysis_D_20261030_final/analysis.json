@@ -1,0 +1,346 @@
+{
+  "status": "completed_D_single_seed_development_validation_not_accepted",
+  "run": "C:\\pytorch_majang\\v6_20261030\\D_20261030",
+  "completed_epochs": 40,
+  "updates": 188163,
+  "epoch_seconds_sum": 27074.920082899742,
+  "training_plus_epoch_validation_hours": 7.5208111341388175,
+  "metrics": {
+    "all_action_exact": {
+      "v5": {
+        "numerator": 30679,
+        "denominator": 39716,
+        "value": 0.7724594621814885
+      },
+      "epoch12": {
+        "numerator": 31056,
+        "denominator": 39716,
+        "value": 0.7819518581931715
+      },
+      "epoch40": {
+        "numerator": 29338,
+        "denominator": 39716,
+        "value": 0.7386947326014704
+      },
+      "epoch12_minus_v5_pp": 0.9492396011682946,
+      "epoch40_minus_v5_pp": -3.3764729580018082
+    },
+    "discard_exact": {
+      "v5": {
+        "numerator": 22089,
+        "denominator": 30446,
+        "value": 0.725514024830848
+      },
+      "epoch12": {
+        "numerator": 22526,
+        "denominator": 30446,
+        "value": 0.7398673060500558
+      },
+      "epoch40": {
+        "numerator": 20885,
+        "denominator": 30446,
+        "value": 0.6859686001445182
+      },
+      "epoch12_minus_v5_pp": 1.4353281219207759,
+      "epoch40_minus_v5_pp": -3.954542468632982
+    },
+    "discard_tile": {
+      "v5": {
+        "numerator": 22195,
+        "denominator": 30446,
+        "value": 0.7289955987650266
+      },
+      "epoch12": {
+        "numerator": 22638,
+        "denominator": 30446,
+        "value": 0.7435459502069237
+      },
+      "epoch40": {
+        "numerator": 21020,
+        "denominator": 30446,
+        "value": 0.6904026801550286
+      },
+      "epoch12_minus_v5_pp": 1.4550351441897091,
+      "epoch40_minus_v5_pp": -3.859291860999803
+    },
+    "pure_discard_tile": {
+      "v5": {
+        "numerator": 21681,
+        "denominator": 29445,
+        "value": 0.7363219561895059
+      },
+      "epoch12": {
+        "numerator": 21953,
+        "denominator": 29445,
+        "value": 0.7455595177449482
+      },
+      "epoch40": {
+        "numerator": 20392,
+        "denominator": 29445,
+        "value": 0.6925454236712515
+      },
+      "epoch12_minus_v5_pp": 0.9237561555442309,
+      "epoch40_minus_v5_pp": -4.377653251825442
+    },
+    "conditional_discard_exact_diagnostic": {
+      "v5": {
+        "numerator": 22345,
+        "denominator": 30446,
+        "value": 0.7339223543322604
+      },
+      "epoch12": {
+        "numerator": 22629,
+        "denominator": 30446,
+        "value": 0.7432503448728897
+      },
+      "epoch40": {
+        "numerator": 20998,
+        "denominator": 30446,
+        "value": 0.689680089338501
+      },
+      "epoch12_minus_v5_pp": 0.9327990540629272,
+      "epoch40_minus_v5_pp": -4.424226499375939
+    }
+  },
+  "minimum_nll_epoch": 11,
+  "minimum_weighted_nll_epoch": 10,
+  "primary_peak_epoch": 12,
+  "passing_epochs": [],
+  "gates": {
+    "discard_exact": {
+      "threshold": 0.7255,
+      "passing_epochs": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "maximum": 0.7398673060500558
+    },
+    "pure_discard_tile": {
+      "threshold": 0.7463,
+      "passing_epochs": [],
+      "maximum": 0.7455595177449482
+    },
+    "riichi_recall": {
+      "threshold": 0.9,
+      "passing_epochs": [],
+      "maximum": 0.8972162740899358
+    },
+    "riichi_precision": {
+      "threshold": 0.65,
+      "passing_epochs": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "maximum": 0.7601078167115903
+    },
+    "decline_recall": {
+      "threshold": 0.7,
+      "passing_epochs": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "maximum": 0.8903940886699507
+    }
+  },
+  "paired_epoch40_minus_v5_game_cluster": {
+    "discard_tile": {
+      "a": 0.7289955987650266,
+      "b": 0.6904026801550286,
+      "difference": -0.03859291860999803,
+      "ci95": [
+        -0.04374343109071133,
+        -0.0335915606102917
+      ],
+      "clusters": 63,
+      "repeats": 5000,
+      "valid_repeats": 5000,
+      "seed": 20261030,
+      "zero_denominator": "exclude replicate and report valid_repeats",
+      "warning": null
+    },
+    "all_action_exact": {
+      "a": 0.7724594621814885,
+      "b": 0.7386947326014704,
+      "difference": -0.03376472958001808,
+      "ci95": [
+        -0.03807241313017644,
+        -0.029572852950771396
+      ],
+      "clusters": 63,
+      "repeats": 5000,
+      "valid_repeats": 5000,
+      "seed": 20261030,
+      "zero_denominator": "exclude replicate and report valid_repeats",
+      "warning": null
+    },
+    "pure_discard_tile": {
+      "a": 0.7363219561895059,
+      "b": 0.6925454236712515,
+      "difference": -0.04377653251825442,
+      "ci95": [
+        -0.048936751279370604,
+        -0.03881813027522128
+      ],
+      "clusters": 63,
+      "repeats": 5000,
+      "valid_repeats": 5000,
+      "seed": 20261030,
+      "zero_denominator": "exclude replicate and report valid_repeats",
+      "warning": null
+    }
+  },
+  "error_loss": {
+    "v5": {
+      "wrong_count": 9037,
+      "correct_count": 30679,
+      "wrong_mean_nll": 1.9510460740897102,
+      "wrong_median_nll": 1.626234508038002,
+      "correct_mean_nll": 0.20842376976492707,
+      "mean_true_probability": 0.6917200220040993,
+      "wrong_median_true_probability": 0.19666873614434255
+    },
+    "epoch40": {
+      "wrong_count": 10378,
+      "correct_count": 29338,
+      "wrong_mean_nll": 14.617486651697162,
+      "wrong_median_nll": 11.052895126328412,
+      "correct_mean_nll": 0.017214769075451674,
+      "mean_true_probability": 0.7380600146332302,
+      "wrong_median_true_probability": 1.584131335855914e-05
+    }
+  },
+  "auxiliary": {
+    "validation_bce_numerator": 4621.736988473218,
+    "validation_bce_denominator": 1279,
+    "validation_bce": 3.613555112176089,
+    "r_quantiles_supervised": {
+      "min": -81.70503234863281,
+      "q05": -58.08954277038574,
+      "q25": -39.882484436035156,
+      "median": -16.674545288085938,
+      "q75": 18.305782318115234,
+      "q95": 42.792840957641594,
+      "max": 61.008731842041016
+    }
+  },
+  "source_checks": {
+    "v6_policy.py": true,
+    "v6_losses.py": true,
+    "v6_common.py": true,
+    "train_v6.py": true,
+    "evaluate_v6.py": true,
+    "verify_v6.py": true,
+    "tests/test_v6_policy.py": true,
+    "tests/test_v6_evaluation.py": true,
+    "README.md": true
+  },
+  "audit": {
+    "complete_budget": true,
+    "finite_logged_losses": true,
+    "checkpoint_hash": true,
+    "manifest_hash": true,
+    "identified_predictions_aligned": true,
+    "samples": 39716,
+    "games": 63,
+    "dates": [
+      "20261001"
+    ],
+    "recomputed_metrics_match": true
+  },
+  "saved_weights": [
+    "last.pth"
+  ],
+  "best_epoch12_weights_saved": false,
+  "formal_A_comparison": "unavailable; no A report, v5 is historical reference only",
+  "caveats": [
+    "single training seed; CIs resample 63 games, not training seeds or dates",
+    "validation repeatedly used for development and model selection",
+    "epoch12 aggregate metrics only; no epoch12 prediction dump/weights for paired CI",
+    "cause of overfitting cannot be isolated without capacity/recipe controls",
+    "no test/gold reads, no model inference, no training, no gameplay"
+  ]
+}

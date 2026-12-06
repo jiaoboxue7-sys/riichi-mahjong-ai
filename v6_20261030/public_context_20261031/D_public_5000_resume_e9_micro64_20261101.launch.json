@@ -1,0 +1,27 @@
+{
+  "pid": 171928,
+  "started": "2026-11-01T03:52:46.6763478+01:00",
+  "output": "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\D_public_5000_resume_e9_micro64_20261101",
+  "stdout": "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\D_public_5000_resume_e9_micro64_20261101.stdout.log",
+  "stderr": "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\D_public_5000_resume_e9_micro64_20261101.stderr.log",
+  "arguments": [
+    "-u",
+    "train_v6_public.py",
+    "--data",
+    "C:\\pytorch_majang\\tenhou_data_5000",
+    "--features",
+    "public",
+    "--seed",
+    "20261030",
+    "--device",
+    "cuda",
+    "--micro-size",
+    "64",
+    "--cache-mib",
+    "128",
+    "--resume-from",
+    "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\D_public_5000_20261030_20261031_222525\\last.pth",
+    "--output",
+    "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\D_public_5000_resume_e9_micro64_20261101"
+  ]
+}

@@ -1,0 +1,512 @@
+{
+  "checkpoint": "C:\\pytorch_majang\\v6_20261030\\regularization_20261031\\D_dropout010_20261030_restart\\best_diagnostic_primary.pth",
+  "checkpoint_sha256": "b56d78bf2712093c859a1c42ebcb1287d759b4186981951667876ea738b0a50d",
+  "epoch": 21,
+  "formal_training_started": false,
+  "optimizer_updates": 0,
+  "data": "tenhou_data_v2",
+  "split": "development_validation",
+  "games": 63,
+  "decisions": 39716,
+  "reports": {
+    "single": {
+      "discard_tile": {
+        "numerator": 22848,
+        "denominator": 30446,
+        "value": 0.750443408001051
+      },
+      "discard_exact": {
+        "numerator": 22745,
+        "denominator": 30446,
+        "value": 0.7470603691782172
+      },
+      "all_action_exact": {
+        "numerator": 31300,
+        "denominator": 39716,
+        "value": 0.7880954778930406
+      },
+      "pure_discard_tile": {
+        "numerator": 22148,
+        "denominator": 29445,
+        "value": 0.7521820343012396
+      },
+      "riichi_recall": {
+        "numerator": 368,
+        "denominator": 467,
+        "value": 0.7880085653104925
+      },
+      "riichi_precision": {
+        "numerator": 368,
+        "denominator": 493,
+        "value": 0.7464503042596349
+      },
+      "decline_recall": {
+        "numerator": 686,
+        "denominator": 812,
+        "value": 0.8448275862068966
+      },
+      "nll": 0.5789101316578183,
+      "groups": {
+        "all_discards": {
+          "tile": {
+            "numerator": 22848,
+            "denominator": 30446,
+            "value": 0.750443408001051
+          },
+          "errors": 7598,
+          "conditional_tile_top1": {
+            "numerator": 22943,
+            "denominator": 30446,
+            "value": 0.7535636865269658
+          },
+          "conditional_tile_top2": {
+            "numerator": 27991,
+            "denominator": 30446,
+            "value": 0.9193654338829403
+          },
+          "conditional_tile_top3": {
+            "numerator": 29491,
+            "denominator": 30446,
+            "value": 0.9686329895552782
+          }
+        },
+        "tegiri": {
+          "tile": {
+            "numerator": 13622,
+            "denominator": 20071,
+            "value": 0.6786906481988939
+          },
+          "errors": 6449,
+          "conditional_tile_top1": {
+            "numerator": 13699,
+            "denominator": 20071,
+            "value": 0.6825270290468836
+          },
+          "conditional_tile_top2": {
+            "numerator": 17912,
+            "denominator": 20071,
+            "value": 0.8924318668726022
+          },
+          "conditional_tile_top3": {
+            "numerator": 19229,
+            "denominator": 20071,
+            "value": 0.9580489263115939
+          }
+        },
+        "tsumogiri": {
+          "tile": {
+            "numerator": 9226,
+            "denominator": 10375,
+            "value": 0.8892530120481927
+          },
+          "errors": 1149,
+          "conditional_tile_top1": {
+            "numerator": 9244,
+            "denominator": 10375,
+            "value": 0.8909879518072289
+          },
+          "conditional_tile_top2": {
+            "numerator": 10079,
+            "denominator": 10375,
+            "value": 0.9714698795180723
+          },
+          "conditional_tile_top3": {
+            "numerator": 10262,
+            "denominator": 10375,
+            "value": 0.9891084337349397
+          }
+        },
+        "own_riichi": {
+          "tile": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "errors": 0,
+          "conditional_tile_top1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "conditional_tile_top2": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "conditional_tile_top3": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "not_own_riichi": {
+          "tile": {
+            "numerator": 22848,
+            "denominator": 30446,
+            "value": 0.750443408001051
+          },
+          "errors": 7598,
+          "conditional_tile_top1": {
+            "numerator": 22943,
+            "denominator": 30446,
+            "value": 0.7535636865269658
+          },
+          "conditional_tile_top2": {
+            "numerator": 27991,
+            "denominator": 30446,
+            "value": 0.9193654338829403
+          },
+          "conditional_tile_top3": {
+            "numerator": 29491,
+            "denominator": 30446,
+            "value": 0.9686329895552782
+          }
+        },
+        "opponent_riichi": {
+          "tile": {
+            "numerator": 3961,
+            "denominator": 5373,
+            "value": 0.7372045412246417
+          },
+          "errors": 1412,
+          "conditional_tile_top1": {
+            "numerator": 3977,
+            "denominator": 5373,
+            "value": 0.7401823934487252
+          },
+          "conditional_tile_top2": {
+            "numerator": 4879,
+            "denominator": 5373,
+            "value": 0.9080588125814256
+          },
+          "conditional_tile_top3": {
+            "numerator": 5181,
+            "denominator": 5373,
+            "value": 0.9642657733109995
+          }
+        },
+        "no_opponent_riichi": {
+          "tile": {
+            "numerator": 18887,
+            "denominator": 25073,
+            "value": 0.753280421170183
+          },
+          "errors": 6186,
+          "conditional_tile_top1": {
+            "numerator": 18966,
+            "denominator": 25073,
+            "value": 0.7564312208351613
+          },
+          "conditional_tile_top2": {
+            "numerator": 23112,
+            "denominator": 25073,
+            "value": 0.9217883779364257
+          },
+          "conditional_tile_top3": {
+            "numerator": 24310,
+            "denominator": 25073,
+            "value": 0.9695688589319188
+          }
+        },
+        "multi_tile_choice": {
+          "tile": {
+            "numerator": 22835,
+            "denominator": 30433,
+            "value": 0.7503368054414615
+          },
+          "errors": 7598,
+          "conditional_tile_top1": {
+            "numerator": 22930,
+            "denominator": 30433,
+            "value": 0.7534584168501298
+          },
+          "conditional_tile_top2": {
+            "numerator": 27978,
+            "denominator": 30433,
+            "value": 0.9193309893865212
+          },
+          "conditional_tile_top3": {
+            "numerator": 29478,
+            "denominator": 30433,
+            "value": 0.9686195905760194
+          }
+        }
+      }
+    },
+    "suit_average": {
+      "discard_tile": {
+        "numerator": 22877,
+        "denominator": 30446,
+        "value": 0.7513959140773829
+      },
+      "discard_exact": {
+        "numerator": 22771,
+        "denominator": 30446,
+        "value": 0.7479143401432043
+      },
+      "all_action_exact": {
+        "numerator": 31333,
+        "denominator": 39716,
+        "value": 0.7889263772786786
+      },
+      "pure_discard_tile": {
+        "numerator": 22178,
+        "denominator": 29445,
+        "value": 0.7532008830022076
+      },
+      "riichi_recall": {
+        "numerator": 367,
+        "denominator": 467,
+        "value": 0.7858672376873662
+      },
+      "riichi_precision": {
+        "numerator": 367,
+        "denominator": 493,
+        "value": 0.744421906693712
+      },
+      "decline_recall": {
+        "numerator": 685,
+        "denominator": 812,
+        "value": 0.8435960591133005
+      },
+      "nll": 0.5739671363051465,
+      "groups": {
+        "all_discards": {
+          "tile": {
+            "numerator": 22877,
+            "denominator": 30446,
+            "value": 0.7513959140773829
+          },
+          "errors": 7569,
+          "conditional_tile_top1": {
+            "numerator": 22974,
+            "denominator": 30446,
+            "value": 0.7545818826775275
+          },
+          "conditional_tile_top2": {
+            "numerator": 28024,
+            "denominator": 30446,
+            "value": 0.9204493201077317
+          },
+          "conditional_tile_top3": {
+            "numerator": 29491,
+            "denominator": 30446,
+            "value": 0.9686329895552782
+          }
+        },
+        "tegiri": {
+          "tile": {
+            "numerator": 13634,
+            "denominator": 20071,
+            "value": 0.6792885257336455
+          },
+          "errors": 6437,
+          "conditional_tile_top1": {
+            "numerator": 13712,
+            "denominator": 20071,
+            "value": 0.6831747297095312
+          },
+          "conditional_tile_top2": {
+            "numerator": 17945,
+            "denominator": 20071,
+            "value": 0.8940760300931693
+          },
+          "conditional_tile_top3": {
+            "numerator": 19225,
+            "denominator": 20071,
+            "value": 0.95784963380001
+          }
+        },
+        "tsumogiri": {
+          "tile": {
+            "numerator": 9243,
+            "denominator": 10375,
+            "value": 0.8908915662650603
+          },
+          "errors": 1132,
+          "conditional_tile_top1": {
+            "numerator": 9262,
+            "denominator": 10375,
+            "value": 0.892722891566265
+          },
+          "conditional_tile_top2": {
+            "numerator": 10079,
+            "denominator": 10375,
+            "value": 0.9714698795180723
+          },
+          "conditional_tile_top3": {
+            "numerator": 10266,
+            "denominator": 10375,
+            "value": 0.9894939759036144
+          }
+        },
+        "own_riichi": {
+          "tile": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "errors": 0,
+          "conditional_tile_top1": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "conditional_tile_top2": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          },
+          "conditional_tile_top3": {
+            "numerator": 0,
+            "denominator": 0,
+            "value": null
+          }
+        },
+        "not_own_riichi": {
+          "tile": {
+            "numerator": 22877,
+            "denominator": 30446,
+            "value": 0.7513959140773829
+          },
+          "errors": 7569,
+          "conditional_tile_top1": {
+            "numerator": 22974,
+            "denominator": 30446,
+            "value": 0.7545818826775275
+          },
+          "conditional_tile_top2": {
+            "numerator": 28024,
+            "denominator": 30446,
+            "value": 0.9204493201077317
+          },
+          "conditional_tile_top3": {
+            "numerator": 29491,
+            "denominator": 30446,
+            "value": 0.9686329895552782
+          }
+        },
+        "opponent_riichi": {
+          "tile": {
+            "numerator": 3976,
+            "denominator": 5373,
+            "value": 0.7399962776847199
+          },
+          "errors": 1397,
+          "conditional_tile_top1": {
+            "numerator": 3996,
+            "denominator": 5373,
+            "value": 0.7437185929648241
+          },
+          "conditional_tile_top2": {
+            "numerator": 4891,
+            "denominator": 5373,
+            "value": 0.9102922017494882
+          },
+          "conditional_tile_top3": {
+            "numerator": 5181,
+            "denominator": 5373,
+            "value": 0.9642657733109995
+          }
+        },
+        "no_opponent_riichi": {
+          "tile": {
+            "numerator": 18901,
+            "denominator": 25073,
+            "value": 0.7538387907310653
+          },
+          "errors": 6172,
+          "conditional_tile_top1": {
+            "numerator": 18978,
+            "denominator": 25073,
+            "value": 0.7569098233159175
+          },
+          "conditional_tile_top2": {
+            "numerator": 23133,
+            "denominator": 25073,
+            "value": 0.922625932277749
+          },
+          "conditional_tile_top3": {
+            "numerator": 24310,
+            "denominator": 25073,
+            "value": 0.9695688589319188
+          }
+        },
+        "multi_tile_choice": {
+          "tile": {
+            "numerator": 22864,
+            "denominator": 30433,
+            "value": 0.7512897183977919
+          },
+          "errors": 7569,
+          "conditional_tile_top1": {
+            "numerator": 22961,
+            "denominator": 30433,
+            "value": 0.7544770479413794
+          },
+          "conditional_tile_top2": {
+            "numerator": 28011,
+            "denominator": 30433,
+            "value": 0.9204153386126902
+          },
+          "conditional_tile_top3": {
+            "numerator": 29478,
+            "denominator": 30433,
+            "value": 0.9686195905760194
+          }
+        }
+      }
+    }
+  },
+  "suit_averaging": {
+    "permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "operation": "uniform mean of six legal-candidate softmax distributions; candidate order preserved",
+    "inference_forward_multiplier": 6,
+    "delta": 0.0009525060763318663,
+    "paired_game_bootstrap_95ci": [
+      -0.0007397729201176046,
+      0.002599356931652462
+    ],
+    "bootstrap_replicates": 5000,
+    "seed": 20261031,
+    "limits": "development data, single seed and date; not a blind-test or playing-strength result"
+  },
+  "checks": {
+    "primary_metrics_exactly_reproduced": true,
+    "checkpoint_unchanged": true,
+    "no_gradients": true
+  },
+  "device": "cuda",
+  "seconds": 31.86925119999796
+}

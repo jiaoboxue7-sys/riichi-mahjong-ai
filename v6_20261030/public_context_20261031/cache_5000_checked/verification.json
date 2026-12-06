@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "completed": true,
+  "games": 5063,
+  "decisions": 3129138,
+  "dataset_manifest_sha256": "5f51388656d0a5b252e6dec323d7e3256996f07bdf39a536a9a1a44846d2a446",
+  "context_manifest_sha256": "7252502758d228df260bcc64532ad22b058028038c3b81a589a36eea5ad760d5",
+  "kyoku_source": "public Observation.kyoku_index + 1, checked against every replayed XML INIT",
+  "live_wall_source": "70 - (total river length + quad count - open meld count + own extra tile)",
+  "all_retained_decisions_checked_against_referee": true,
+  "training_started": false,
+  "features_never_receive_environment": true,
+  "test_or_gold_opened": false
+}

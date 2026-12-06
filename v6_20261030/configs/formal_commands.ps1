@@ -1,0 +1,12 @@
+python train_v6.py --arm A --seed 20261030 --recipe old --width 128 --layers 4 --heads 4 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm A --seed 20261031 --recipe old --width 128 --layers 4 --heads 4 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm A --seed 20261101 --recipe old --width 128 --layers 4 --heads 4 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm B --seed 20261030 --recipe new --width 128 --layers 4 --heads 4 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm B --seed 20261031 --recipe new --width 128 --layers 4 --heads 4 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm B --seed 20261101 --recipe new --width 128 --layers 4 --heads 4 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm C --seed 20261030 --recipe old --width 256 --layers 8 --heads 8 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm C --seed 20261031 --recipe old --width 256 --layers 8 --heads 8 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm C --seed 20261101 --recipe old --width 256 --layers 8 --heads 8 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm D --seed 20261030 --recipe new --width 256 --layers 8 --heads 8 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm D --seed 20261031 --recipe new --width 256 --layers 8 --heads 8 --data tenhou_data_v2 --device cuda
+python train_v6.py --arm D --seed 20261101 --recipe new --width 256 --layers 8 --heads 8 --data tenhou_data_v2 --device cuda

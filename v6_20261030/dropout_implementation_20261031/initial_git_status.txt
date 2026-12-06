@@ -1,0 +1,25 @@
+ M README.md
+ M train_tenhou_imitation.py
+?? IdentityDocument.pdf
+?? TRAINING_EXPANSION_README.md
+?? context_ab_20261029/
+?? context_ab_experiment.py
+?? context_index_reader.py
+?? context_reader_verify_20261028_014655_988/
+?? diagnostics/context_reader_smoke_20261027_095455_030/
+?? evaluate_v6.py
+?? expand_tenhou_training.py
+?? finalize_tenhou_expansion.py
+?? tests/test_context_ab_experiment.py
+?? tests/test_context_index_reader.py
+?? tests/test_training_expansion.py
+?? tests/test_v6_evaluation.py
+?? tests/test_v6_policy.py
+?? train_v6.py
+?? v6_20261030/
+?? v6_action_prediction_prep_20261030/
+?? v6_common.py
+?? v6_losses.py
+?? v6_policy.py
+?? verify_context_reader.py
+?? verify_v6.py

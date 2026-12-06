@@ -1,0 +1,151 @@
+{
+  "status": "implemented_and_verified_no_formal_training",
+  "date": "2026-10-30",
+  "implemented": [
+    "v6_policy.py",
+    "v6_losses.py",
+    "v6_common.py",
+    "train_v6.py",
+    "evaluate_v6.py",
+    "verify_v6.py",
+    "tests/test_v6_policy.py",
+    "tests/test_v6_evaluation.py",
+    "README.md"
+  ],
+  "source_sha256": {
+    "v6_policy.py": "50bc6fa459d9818b677894c06f11df007e755c790cf7e0e695090c313f0c3c00",
+    "v6_losses.py": "96fdaf279ba57f1b47dbba9c47ff506df6d372465956224a6441d758174538f3",
+    "v6_common.py": "d444178c3a413b10479f55b3f806da3197871ccb68ea7d192ee92ef5f3164a50",
+    "train_v6.py": "783e0eebe8cedca6704f7e9e33592c6016e82d91f5351df7aa9c095c962dd386",
+    "evaluate_v6.py": "906c9c007572b2c55a4eb89905d5b631a460e28816b262805d51a269a49ddbc6",
+    "verify_v6.py": "e5fd340d9e428e6bc25c794a505814915fff79623ab83df2a39e8fe74367360d",
+    "tests/test_v6_policy.py": "9aba5a6aaeddfea0312c95b5b8ab2ba93c9548ffdaed7fa2fc9d85b2ab8d83fc",
+    "tests/test_v6_evaluation.py": "5bd65455b1801057af2b031b9cf25e8408f1389094e3d90391ac2b55c686d6d5",
+    "README.md": "97838e120f52852e3fc7f736057bb2892a906a40c8587cf610ba0337cd3c73eb"
+  },
+  "parameters": {
+    "A": {
+      "total": 669058,
+      "optimizer": 636033,
+      "critic": "frozen, excluded from optimizer/loss/decision"
+    },
+    "B": {
+      "total": 670850,
+      "optimizer": 670850,
+      "critic": "absent"
+    },
+    "C": {
+      "total": 4724482,
+      "optimizer": 4592897,
+      "critic": "frozen, excluded from optimizer/loss/decision"
+    },
+    "D": {
+      "total": 4728066,
+      "optimizer": 4728066,
+      "critic": "absent"
+    }
+  },
+  "tests": {
+    "distinct_passed": 57,
+    "old_passed": 39,
+    "new_passed": 18,
+    "skipped": 0,
+    "evidence": [
+      "tests_initial/unittest.log (full_policy + tenhou only)",
+      "tests_passed/unittest.log (context)",
+      "tests_v6_acceptance/unittest.log"
+    ]
+  },
+  "baseline": {
+    "passed": true,
+    "differences": {},
+    "nll_tolerance": 1e-06
+  },
+  "baseline_report": "baseline_final/report.json",
+  "census": {
+    "train": {
+      "samples": 1174080,
+      "windows": 38708,
+      "human_riichi": 14761,
+      "human_discard": 23205,
+      "human_other": 742,
+      "response": 239927
+    },
+    "validation": {
+      "samples": 39716,
+      "windows": 1304,
+      "human_riichi": 467,
+      "human_discard": 812,
+      "human_other": 25,
+      "response": 8268
+    },
+    "passed": true,
+    "test_gold_read": false
+  },
+  "short_test": {
+    "status": "bounded_short_test_only_no_accuracy_claim",
+    "updates": 100,
+    "width": 256,
+    "layers": 8,
+    "heads": 8,
+    "parameters": {
+      "total": 4728066,
+      "optimizer": 4728066,
+      "critic": "absent"
+    },
+    "effective_batch": 256,
+    "micro_size": 128,
+    "accumulation_steps": 2,
+    "dtype": "float32",
+    "loss_reduction_dtype": "float64",
+    "warmup_updates": 5,
+    "measured_updates": 95,
+    "gpu_synchronized": true,
+    "timing_scope": "GPU-ready input -> all micro forwards/backwards + finite gradient clip + AdamW step; excludes loading/transfer/evaluation/save",
+    "mean_update_ms": 115.18084841633313,
+    "median_update_ms": 114.11769990809262,
+    "p95_update_ms": 127.14739001821727,
+    "peak_allocated_bytes": 656776192,
+    "peak_reserved_bytes": 754974720,
+    "candidate_max_range": [
+      14,
+      16
+    ],
+    "valid_candidates_per_sample": 9.1329296875,
+    "r_mean": -0.36065690227267827,
+    "r_std": 0.45195047387494264,
+    "predicted_riichi": {
+      "numerator": 414,
+      "denominator": 817,
+      "value": 0.5067319461444308
+    },
+    "r_scope": "all opportunity windows in short-test training inputs, including human kan/win without BCE",
+    "checkpoint_reload_exact": true,
+    "checkpoint_sha256": "c5b4bcc323d55084bacbef6ccd12ff196856e5a78540c92bc29a6d03c2877880",
+    "runtime": {
+      "torch": "2.14.1+cu130",
+      "numpy": "2.5.3",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+    },
+    "training_split_only": true,
+    "hyperparameter_tuning": false
+  },
+  "protected_sources_unchanged": true,
+  "formal_training_executed": false,
+  "formal_arms_trained": 0,
+  "formal_configs": 12,
+  "explicitly_authorized_old_regression_matches": 1,
+  "v6_engine_matches": 0,
+  "limitations": [
+    "Development validation, not blind test",
+    "No accuracy or game strength improvement established",
+    "Optimizer/model FP32; loss computations/reductions FP64 for finite extreme logits",
+    "No real OOM occurred; fallback not GPU stress-tested",
+    "Historical validate_manifest_coverage assumes FP32 weight identity; use aligned/cluster_ratio with regenerated matching FP64 dumps",
+    "Best selection passing/failing logic tested on artificial metrics; no real 40-epoch run"
+  ],
+  "numerical_clarifications": [
+    "13*r/2 is a sum of discard logit offsets, not a softmax probability/log-odds change",
+    "TP=467, FP=243, decline TP=569 is a feasible joint riichi-target counterexample; thresholds unchanged"
+  ]
+}

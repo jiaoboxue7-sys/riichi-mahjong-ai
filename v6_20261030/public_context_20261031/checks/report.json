@@ -1,0 +1,63 @@
+{
+  "passed": true,
+  "formal_training_started": false,
+  "real_data_optimizer_updates": 0,
+  "source_verification": {
+    "passed": true,
+    "completed": true,
+    "games": 5063,
+    "decisions": 3129138,
+    "dataset_manifest_sha256": "5f51388656d0a5b252e6dec323d7e3256996f07bdf39a536a9a1a44846d2a446",
+    "context_manifest_sha256": "7252502758d228df260bcc64532ad22b058028038c3b81a589a36eea5ad760d5",
+    "kyoku_source": "public Observation.kyoku_index + 1, checked against every replayed XML INIT",
+    "live_wall_source": "70 - (total river length + quad count - open meld count + own extra tile)",
+    "all_retained_decisions_checked_against_referee": true,
+    "training_started": false,
+    "features_never_receive_environment": true,
+    "test_or_gold_opened": false
+  },
+  "plans_have_identical_update_budget": true,
+  "update_budget": 495230,
+  "parameters": {
+    "total": 4731906,
+    "optimizer": 4731906,
+    "critic": "absent"
+  },
+  "input_shapes": [
+    [
+      128,
+      34,
+      21
+    ],
+    [
+      128,
+      46
+    ],
+    [
+      128,
+      14,
+      85
+    ],
+    [
+      128,
+      14
+    ]
+  ],
+  "device": "cuda",
+  "forward_and_reload_seconds": 0.4922042000107467,
+  "peak_cuda_bytes": {
+    "allocated": 118939136,
+    "reserved": 134217728
+  },
+  "eval_deterministic": true,
+  "reload_exact": true,
+  "finite_valid_logits": true,
+  "invalid_candidates_masked": true,
+  "no_real_data_gradients": true,
+  "legacy_full_validation_metrics_reproduced": true,
+  "legacy_checkpoint_sha256": "b56d78bf2712093c859a1c42ebcb1287d759b4186981951667876ea738b0a50d",
+  "legacy_nll_difference": 0.0,
+  "source_decisions_after_kan": 95604,
+  "source_rounds": 53541,
+  "scope": "forward-only smoke on 128 real validation rows; legacy evaluation on original 39716 decisions; not new model accuracy"
+}

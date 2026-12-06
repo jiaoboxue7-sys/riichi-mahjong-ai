@@ -1,0 +1,29 @@
+{
+  "schema": "v6-public-context-v1",
+  "completed": false,
+  "dataset_manifest_sha256": "5f51388656d0a5b252e6dec323d7e3256996f07bdf39a536a9a1a44846d2a446",
+  "data": "C:\\pytorch_majang\\tenhou_data_5000",
+  "raw_names": [
+    "kyoku",
+    "live_wall",
+    "menzen",
+    "open_0",
+    "open_1",
+    "open_2",
+    "open_3",
+    "ankan_0",
+    "ankan_1",
+    "ankan_2",
+    "ankan_3"
+  ],
+  "source_files_sha256": {
+    "v6_public_context.py": "6ec4a707ac6ae68a3dd9dc1eb7eefc33ddc9f8248dea51cb24ec326b362ae938",
+    "build_v6_public_context.py": "38e0948919552d3cb58f018dc6fa511b95aabb83a6f2696c08f714829f9c35fc",
+    "env_adapter.py": "6b07c545656f809396ea5cf45a116d36f7c150de9b4490d86072778cf07ed612",
+    "full_policy.py": "a74d38e5af4e9c095ed88d17fdfae14f38266374427852924c44e2cb8bbf6f27",
+    "tenhou_replay.py": "9a89a10ab110501705041484466f9b85024de735a3ce389f69527cf2d05f77a4"
+  },
+  "training_started": false,
+  "test_or_gold_opened": false,
+  "games": []
+}

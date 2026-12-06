@@ -1,0 +1,335 @@
+{
+  "epoch": 12,
+  "guardrails": {
+    "passed": false,
+    "failed": [
+      "pure_discard_tile",
+      "riichi_recall"
+    ],
+    "primary_target_met": false,
+    "primary_target": 0.744
+  },
+  "evaluation": {
+    "schema": "v6-evaluation-v1",
+    "split": "development_validation",
+    "zero_denominator": "ratio value=null; undefined class F1 contributes 0 to macro; no sample deletion",
+    "all_action_exact": {
+      "numerator": 31056,
+      "denominator": 39716,
+      "value": 0.7819518581931715
+    },
+    "discard_exact": {
+      "numerator": 22526,
+      "denominator": 30446,
+      "value": 0.7398673060500558
+    },
+    "discard_tile": {
+      "numerator": 22638,
+      "denominator": 30446,
+      "value": 0.7435459502069237
+    },
+    "pure_discard_tile": {
+      "numerator": 21953,
+      "denominator": 29445,
+      "value": 0.7455595177449482
+    },
+    "conditional_discard_exact_diagnostic": {
+      "numerator": 22629,
+      "denominator": 30446,
+      "value": 0.7432503448728897
+    },
+    "discard_nll": 0.693822131265576,
+    "nll": 0.5889328331583278,
+    "weighted_nll": 0.5079892345928256,
+    "nll_terms": {
+      "ordinary": {
+        "numerator": 23390.056401716145,
+        "denominator": 39716
+      },
+      "weighted": {
+        "numerator": 28898.545951849137,
+        "denominator": 56888.107038355876
+      },
+      "discard": {
+        "numerator": 21124.108608511728,
+        "denominator": 30446
+      }
+    },
+    "riichi": {
+      "rows": [
+        "riichi",
+        "decline"
+      ],
+      "columns": [
+        "riichi",
+        "decline",
+        "other"
+      ],
+      "matrix": [
+        [
+          350,
+          117,
+          0
+        ],
+        [
+          131,
+          680,
+          1
+        ]
+      ],
+      "support": 1279,
+      "recall": {
+        "numerator": 350,
+        "denominator": 467,
+        "value": 0.7494646680942184
+      },
+      "precision": {
+        "numerator": 350,
+        "denominator": 481,
+        "value": 0.7276507276507277
+      },
+      "decline_recall": {
+        "numerator": 680,
+        "denominator": 812,
+        "value": 0.8374384236453202
+      },
+      "other_human_count": 25,
+      "other_human_predictions": [
+        0,
+        0,
+        25
+      ]
+    },
+    "response": {
+      "rows": [
+        "chi",
+        "pon",
+        "pass"
+      ],
+      "columns": [
+        "chi",
+        "pon",
+        "pass",
+        "other"
+      ],
+      "matrix": [
+        [
+          317,
+          2,
+          195,
+          0
+        ],
+        [
+          1,
+          644,
+          96,
+          0
+        ],
+        [
+          130,
+          156,
+          6638,
+          5
+        ]
+      ],
+      "window_count": 8268,
+      "included_count": 8184,
+      "human_other_count": 84,
+      "human_other_predictions": [
+        0,
+        0,
+        0,
+        1,
+        79,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0
+      ],
+      "by_class": {
+        "chi": {
+          "precision": {
+            "numerator": 317,
+            "denominator": 448,
+            "value": 0.7075892857142857
+          },
+          "recall": {
+            "numerator": 317,
+            "denominator": 514,
+            "value": 0.6167315175097277
+          },
+          "f1": {
+            "numerator": 634,
+            "denominator": 962,
+            "value": 0.659043659043659
+          }
+        },
+        "pon": {
+          "precision": {
+            "numerator": 644,
+            "denominator": 802,
+            "value": 0.8029925187032418
+          },
+          "recall": {
+            "numerator": 644,
+            "denominator": 741,
+            "value": 0.8690958164642375
+          },
+          "f1": {
+            "numerator": 1288,
+            "denominator": 1543,
+            "value": 0.8347375243033053
+          }
+        },
+        "pass": {
+          "precision": {
+            "numerator": 6638,
+            "denominator": 6929,
+            "value": 0.9580025977774571
+          },
+          "recall": {
+            "numerator": 6638,
+            "denominator": 6929,
+            "value": 0.9580025977774571
+          },
+          "f1": {
+            "numerator": 13276,
+            "denominator": 13858,
+            "value": 0.9580025977774571
+          }
+        }
+      },
+      "macro_f1": 0.8172612603748072
+    },
+    "action_counts": {
+      "discard": {
+        "human": 30446,
+        "predicted": 30420,
+        "exact": 22526
+      },
+      "chi": {
+        "human": 514,
+        "predicted": 448,
+        "exact": 302
+      },
+      "pon": {
+        "human": 741,
+        "predicted": 802,
+        "exact": 644
+      },
+      "daiminkan": {
+        "human": 5,
+        "predicted": 2,
+        "exact": 1
+      },
+      "ron": {
+        "human": 329,
+        "predicted": 337,
+        "exact": 329
+      },
+      "riichi": {
+        "human": 467,
+        "predicted": 481,
+        "exact": 350
+      },
+      "tsumo": {
+        "human": 226,
+        "predicted": 227,
+        "exact": 226
+      },
+      "pass": {
+        "human": 6933,
+        "predicted": 6933,
+        "exact": 6638
+      },
+      "ankan": {
+        "human": 22,
+        "predicted": 35,
+        "exact": 17
+      },
+      "kakan": {
+        "human": 24,
+        "predicted": 21,
+        "exact": 14
+      },
+      "kyushu_kyuhai": {
+        "human": 9,
+        "predicted": 10,
+        "exact": 9
+      },
+      "kita": {
+        "human": 0,
+        "predicted": 0,
+        "exact": 0
+      }
+    },
+    "discard_variants": {
+      "red": {
+        "exact": {
+          "numerator": 101,
+          "denominator": 155,
+          "value": 0.6516129032258065
+        },
+        "tile": {
+          "numerator": 104,
+          "denominator": 155,
+          "value": 0.6709677419354839
+        }
+      },
+      "ordinary": {
+        "exact": {
+          "numerator": 22425,
+          "denominator": 30291,
+          "value": 0.7403189066059226
+        },
+        "tile": {
+          "numerator": 22534,
+          "denominator": 30291,
+          "value": 0.7439173351820673
+        }
+      },
+      "tsumogiri": {
+        "exact": {
+          "numerator": 9278,
+          "denominator": 10375,
+          "value": 0.8942650602409639
+        },
+        "tile": {
+          "numerator": 9278,
+          "denominator": 10375,
+          "value": 0.8942650602409639
+        }
+      },
+      "tegiri": {
+        "exact": {
+          "numerator": 13248,
+          "denominator": 20071,
+          "value": 0.6600567983658014
+        },
+        "tile": {
+          "numerator": 13360,
+          "denominator": 20071,
+          "value": 0.66563698869015
+        }
+      }
+    },
+    "opportunity": {
+      "windows": 1304,
+      "human_riichi": 467,
+      "human_discard": 812,
+      "human_other": 25,
+      "final_softmax_riichi_mean": 0.35295213033030826,
+      "predicted_riichi": {
+        "numerator": 481,
+        "denominator": 1304,
+        "value": 0.3688650306748466
+      },
+      "r_mean": -1.7670316696166992,
+      "r_std": 3.93928599357605,
+      "auxiliary_sigmoid_mean": 0.3591157793998718
+    }
+  }
+}

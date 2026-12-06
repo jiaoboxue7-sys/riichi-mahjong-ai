@@ -1,0 +1,193 @@
+{
+  "date": "2026-10-31",
+  "status": "proposal_only",
+  "training_started": false,
+  "optimizer_updates": 0,
+  "new_model_features_implemented": false,
+  "matches_started": false,
+  "dataset_rebuilt": false,
+  "dataset": "tenhou_data_v2",
+  "manifest_sha256": "7742b579c83b0599e108901189d8682e27900cfc065e317e01ae0fa33569b582",
+  "current_model": {
+    "tiles": [
+      34,
+      20
+    ],
+    "global": 32,
+    "candidate": 86,
+    "width": 256,
+    "layers": 8,
+    "heads": 8,
+    "ffn": [
+      256,
+      512,
+      256
+    ],
+    "parameters": 4728066,
+    "dropout": 0.1,
+    "weight_decay": 0.01,
+    "critic": false
+  },
+  "proposed_small_context": {
+    "tiles": [
+      34,
+      21
+    ],
+    "global": 46,
+    "candidate": 86,
+    "new_parameters_formula": 3840,
+    "total_parameters_formula": 4731906,
+    "implemented": false
+  },
+  "proposed_afterstate": {
+    "mlp": [
+      546,
+      64,
+      1
+    ],
+    "new_parameters_formula": 35073,
+    "implemented": false
+  },
+  "sources": {
+    "full_policy.py": {
+      "sha256": "a74d38e5af4e9c095ed88d17fdfae14f38266374427852924c44e2cb8bbf6f27",
+      "definitions": {
+        "Encoded": 24,
+        "action_features": 31,
+        "encode": 45,
+        "collate": 89,
+        "local_patterns": 104,
+        "FullGamePolicy": 121,
+        "FullPolicyAgent": 165,
+        "save_policy": 187
+      }
+    },
+    "transformer.py": {
+      "sha256": "76898930885a843c984c766c35afd5917c2662dcec715b2b3d778e611f29d14f",
+      "definitions": {
+        "TileEmbedding": 15,
+        "MultiHeadSelfAttention": 26,
+        "TransformerBlock": 49,
+        "MahjongTransformer": 66,
+        "mask_illegal_discards": 95
+      }
+    },
+    "v6_policy.py": {
+      "sha256": "cbff4364190c6bd8be0c6d9d8b0406e8f50f905690b8d9563f22d6c2fd4a8733",
+      "definitions": {
+        "dropout_probability": 21,
+        "validate_actions": 27,
+        "windows": 42,
+        "derive_actions": 48,
+        "merge_logits": 58,
+        "V6Policy": 73,
+        "make_model": 119,
+        "forward_policy": 132,
+        "parameter_counts": 146,
+        "save_checkpoint": 152,
+        "load_checkpoint": 170,
+        "V6Agent": 214
+      }
+    },
+    "v6_losses.py": {
+      "sha256": "96fdaf279ba57f1b47dbba9c47ff506df6d372465956224a6441d758174538f3",
+      "definitions": {
+        "supervision": 14,
+        "denominators": 28,
+        "numerators": 37,
+        "normalized_loss": 61,
+        "_backward_batch": 67,
+        "optimizer_update": 87
+      }
+    },
+    "train_v6.py": {
+      "sha256": "5527c2fbb4e8d9053e96f6cb77bc06bfb15f6c93ca4c8e8fd2d500b57785eb71",
+      "definitions": {
+        "CheckpointSelection": 22,
+        "fit": 53,
+        "main": 151
+      }
+    },
+    "v6_common.py": {
+      "sha256": "eb92e396f256a418d38f351e91bc39f3b09481aab3405b5d0206d7089f4693a8",
+      "definitions": {
+        "write_json": 24,
+        "new_output": 28,
+        "corpus": 36,
+        "epoch_rng": 71,
+        "training_batches": 75,
+        "epoch_updates": 81,
+        "run_config": 88,
+        "training_output": 109
+      }
+    },
+    "env_adapter.py": {
+      "sha256": "6b07c545656f809396ea5cf45a116d36f7c150de9b4490d86072778cf07ed612",
+      "definitions": {
+        "tenhou_rule": 44,
+        "digest": 52,
+        "Candidate": 57,
+        "DecisionView": 72,
+        "public_history": 94,
+        "public_kyoku_number": 111,
+        "player_view": 123,
+        "validate_state": 154,
+        "MatchAdapter": 179
+      }
+    },
+    "tenhou_replay.py": {
+      "sha256": "9a89a10ab110501705041484466f9b85024de735a3ce389f69527cf2d05f77a4",
+      "definitions": {
+        "ints": 19,
+        "Move": 24,
+        "decode_meld": 31,
+        "split_rounds": 58,
+        "prepare_round": 80,
+        "matches": 165,
+        "expected_scores": 175,
+        "replay_round": 188,
+        "replay_game": 276
+      }
+    },
+    "prepare_context_sampling.py": {
+      "sha256": "f0c52a1c976ed55ea8ee40c9296950a46d61ef49dfa419d4d9ca657900848bed",
+      "definitions": {
+        "require": 26,
+        "sha": 31,
+        "write_json": 35,
+        "read_json": 42,
+        "new_output": 46,
+        "training_records": 53,
+        "mark_view": 67,
+        "decision_signature": 95,
+        "label_game": 104,
+        "describe_counts": 188,
+        "build": 203,
+        "load_index": 283,
+        "base_epoch": 318,
+        "capped_quotas": 337,
+        "index_groups": 356,
+        "balanced_indices": 363,
+        "schedule_audit": 408,
+        "plan": 419,
+        "verify": 489,
+        "main": 498
+      }
+    },
+    "defensive_policy.py": {
+      "sha256": "b9d1fe056e85c155df0bed125bf4968840479314529a8542ab69a5021f05dfe4",
+      "definitions": {
+        "native_melds": 30,
+        "dora_type": 42,
+        "encode_defensive": 48,
+        "DefensivePolicy": 129,
+        "DefensiveAgent": 145,
+        "save_defensive": 169,
+        "ranking_pairs": 175,
+        "ranking_loss": 206
+      }
+    }
+  },
+  "paper": "https://arxiv.org/html/2003.13590v2",
+  "new_file": "SUPHX_COMPARISON_AND_NEXT_STEPS.md"
+}

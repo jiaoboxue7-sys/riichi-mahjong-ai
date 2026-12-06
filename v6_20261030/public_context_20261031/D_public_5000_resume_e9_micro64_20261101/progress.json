@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "epoch": 40,
+  "updates": 495230,
+  "target_epochs": 40,
+  "update_budget": 495230,
+  "micro_size": 64,
+  "timestamp": 1793579059.960445
+}

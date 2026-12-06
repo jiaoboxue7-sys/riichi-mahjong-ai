@@ -1,0 +1,9 @@
+{
+  "run": 54,
+  "failures": 2,
+  "errors": 8,
+  "skipped": [],
+  "passed": false,
+  "old_regression_engine_match_authorized": true,
+  "temporary_write_redirect": "tempfile.TemporaryDirectory -> v6_20261030/tmp only; no dependency stubs"
+}

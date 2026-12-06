@@ -1,0 +1,14 @@
+{
+  "run": 38,
+  "failures": 0,
+  "errors": 4,
+  "skipped": [],
+  "passed": false,
+  "suite": [
+    "tests.test_context_sampling",
+    "tests.test_v6_policy",
+    "tests.test_v6_evaluation"
+  ],
+  "old_regression_engine_match_authorized": true,
+  "temporary_write_redirect": "legacy temp dir + context prep ROOT -> v6_20261030/tmp; assertions/engines unchanged"
+}

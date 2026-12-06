@@ -1,0 +1,2050 @@
+{
+  "status": "bounded_short_test_only_no_accuracy_claim",
+  "updates": 100,
+  "width": 256,
+  "layers": 8,
+  "heads": 8,
+  "parameters": {
+    "total": 4728066,
+    "optimizer": 4728066,
+    "critic": "absent"
+  },
+  "effective_batch": 256,
+  "micro_size": 128,
+  "accumulation_steps": 2,
+  "dtype": "float32",
+  "loss_reduction_dtype": "float64",
+  "warmup_updates": 5,
+  "measured_updates": 95,
+  "gpu_synchronized": true,
+  "timing_scope": "GPU-ready input -> all micro forwards/backwards + finite gradient clip + AdamW step; excludes loading/transfer/evaluation/save",
+  "mean_update_ms": 115.18084841633313,
+  "median_update_ms": 114.11769990809262,
+  "p95_update_ms": 127.14739001821727,
+  "peak_allocated_bytes": 656776192,
+  "peak_reserved_bytes": 754974720,
+  "candidate_max_range": [
+    14,
+    16
+  ],
+  "valid_candidates_per_sample": 9.1329296875,
+  "r_mean": -0.36065690227267827,
+  "r_std": 0.45195047387494264,
+  "predicted_riichi": {
+    "numerator": 414,
+    "denominator": 817,
+    "value": 0.5067319461444308
+  },
+  "r_scope": "all opportunity windows in short-test training inputs, including human kan/win without BCE",
+  "checkpoint_reload_exact": true,
+  "checkpoint_sha256": "c5b4bcc323d55084bacbef6ccd12ff196856e5a78540c92bc29a6d03c2877880",
+  "runtime": {
+    "torch": "2.14.1+cu130",
+    "numpy": "2.5.3",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+  },
+  "rows": [
+    {
+      "update": 1,
+      "seconds": 0.8809852001722902,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2206,
+      "grad_norm": 1.5250093936920166,
+      "numerators": {
+        "all": 503.4463620816905,
+        "discard": 451.45458694020874,
+        "riichi": 5.3592911429676455,
+        "call": 45.67816984605367
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 193.0,
+        "riichi": 8.0,
+        "call": 60.0
+      }
+    },
+    {
+      "update": 2,
+      "seconds": 0.12028029980137944,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2372,
+      "grad_norm": 1.1063002347946167,
+      "numerators": {
+        "all": 511.0720007373448,
+        "discard": 470.0851501377391,
+        "riichi": 4.845705345536528,
+        "call": 26.822409719479595
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 7.0,
+        "call": 46.0
+      }
+    },
+    {
+      "update": 3,
+      "seconds": 0.12141539994627237,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2407,
+      "grad_norm": 1.1515114307403564,
+      "numerators": {
+        "all": 496.3654791789769,
+        "discard": 457.9960043652544,
+        "riichi": 5.935862889960438,
+        "call": 22.05819529347859
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 202.0,
+        "riichi": 9.0,
+        "call": 44.0
+      }
+    },
+    {
+      "update": 4,
+      "seconds": 0.11621239990927279,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2240,
+      "grad_norm": 1.1592183113098145,
+      "numerators": {
+        "all": 454.94998266791026,
+        "discard": 408.5014539039596,
+        "riichi": 5.772124560936266,
+        "call": 29.719932581921892
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 189.0,
+        "riichi": 9.0,
+        "call": 57.0
+      }
+    },
+    {
+      "update": 5,
+      "seconds": 0.11063380003906786,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2414,
+      "grad_norm": 1.0464409589767456,
+      "numerators": {
+        "all": 462.9785690422136,
+        "discard": 428.9438129682792,
+        "riichi": 6.551592851148266,
+        "call": 20.292513701662795
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 203.0,
+        "riichi": 9.0,
+        "call": 46.0
+      }
+    },
+    {
+      "update": 6,
+      "seconds": 0.11473100003786385,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2451,
+      "grad_norm": 1.019732117652893,
+      "numerators": {
+        "all": 451.1387219633683,
+        "discard": 414.14226987094946,
+        "riichi": 6.751212851379227,
+        "call": 26.155747492791185
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 209.0,
+        "riichi": 10.0,
+        "call": 42.0
+      }
+    },
+    {
+      "update": 7,
+      "seconds": 0.11325840000063181,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2300,
+      "grad_norm": 1.0554780960083008,
+      "numerators": {
+        "all": 433.96758012386124,
+        "discard": 392.0222954597673,
+        "riichi": 3.654715794256922,
+        "call": 22.86157486216881
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 197.0,
+        "riichi": 5.0,
+        "call": 48.0
+      }
+    },
+    {
+      "update": 8,
+      "seconds": 0.10663819988258183,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2359,
+      "grad_norm": 1.3085603713989258,
+      "numerators": {
+        "all": 420.61530216049516,
+        "discard": 393.3661102938037,
+        "riichi": 3.952069361632697,
+        "call": 22.343616658399505
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 198.0,
+        "riichi": 5.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 9,
+      "seconds": 0.10587380011565983,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2233,
+      "grad_norm": 1.5833721160888672,
+      "numerators": {
+        "all": 416.1499026413945,
+        "discard": 389.16999325713186,
+        "riichi": 3.4475441717511797,
+        "call": 19.803954461099124
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 196.0,
+        "riichi": 5.0,
+        "call": 54.0
+      }
+    },
+    {
+      "update": 10,
+      "seconds": 0.10734470002353191,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2276,
+      "grad_norm": 1.518742322921753,
+      "numerators": {
+        "all": 410.405312516893,
+        "discard": 379.36967289119667,
+        "riichi": 6.09790434532351,
+        "call": 21.178972555527196
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 9.0,
+        "call": 56.0
+      }
+    },
+    {
+      "update": 11,
+      "seconds": 0.11515589989721775,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2270,
+      "grad_norm": 1.1009458303451538,
+      "numerators": {
+        "all": 399.76434745410637,
+        "discard": 372.452957221067,
+        "riichi": 2.8590928325373506,
+        "call": 21.692698385549427
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 201.0,
+        "riichi": 4.0,
+        "call": 52.0
+      }
+    },
+    {
+      "update": 12,
+      "seconds": 0.11367270001210272,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2292,
+      "grad_norm": 1.1555649042129517,
+      "numerators": {
+        "all": 420.03541299029996,
+        "discard": 397.27598760563455,
+        "riichi": 2.0888874806381716,
+        "call": 15.967610118715893
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 195.0,
+        "riichi": 3.0,
+        "call": 56.0
+      }
+    },
+    {
+      "update": 13,
+      "seconds": 0.10723870014771819,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2338,
+      "grad_norm": 0.8894727230072021,
+      "numerators": {
+        "all": 437.1193801227103,
+        "discard": 397.08480541884296,
+        "riichi": 2.0615048159092213,
+        "call": 32.05652035067262
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 199.0,
+        "riichi": 3.0,
+        "call": 51.0
+      }
+    },
+    {
+      "update": 14,
+      "seconds": 0.10911910003051162,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2315,
+      "grad_norm": 1.7200822830200195,
+      "numerators": {
+        "all": 402.38260051382315,
+        "discard": 375.30988184491105,
+        "riichi": 1.7569751839916568,
+        "call": 20.967303788321466
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 3.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 15,
+      "seconds": 0.11588219995610416,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2259,
+      "grad_norm": 1.2884896993637085,
+      "numerators": {
+        "all": 391.5702775849768,
+        "discard": 348.96491191261003,
+        "riichi": 5.797515806251926,
+        "call": 27.848062822107458
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 192.0,
+        "riichi": 8.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 16,
+      "seconds": 0.11180579988285899,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2418,
+      "grad_norm": 1.0318663120269775,
+      "numerators": {
+        "all": 411.6517332249708,
+        "discard": 378.7835096017739,
+        "riichi": 6.566316201647972,
+        "call": 19.187842103554797
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 11.0,
+        "call": 44.0
+      }
+    },
+    {
+      "update": 17,
+      "seconds": 0.1118824000004679,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2370,
+      "grad_norm": 1.7856520414352417,
+      "numerators": {
+        "all": 437.69590560675715,
+        "discard": 386.3790956637131,
+        "riichi": 3.940967923909149,
+        "call": 44.70728433977662
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 198.0,
+        "riichi": 7.0,
+        "call": 54.0
+      }
+    },
+    {
+      "update": 18,
+      "seconds": 0.11348489997908473,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2373,
+      "grad_norm": 1.1922484636306763,
+      "numerators": {
+        "all": 382.897482888028,
+        "discard": 345.87964418825857,
+        "riichi": 6.0241681088373555,
+        "call": 23.581244783002955
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 196.0,
+        "riichi": 9.0,
+        "call": 52.0
+      }
+    },
+    {
+      "update": 19,
+      "seconds": 0.11387959984131157,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2300,
+      "grad_norm": 1.2963143587112427,
+      "numerators": {
+        "all": 378.32960696293253,
+        "discard": 329.3593497134957,
+        "riichi": 8.807454211819723,
+        "call": 35.02397769483177
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 192.0,
+        "riichi": 12.0,
+        "call": 57.0
+      }
+    },
+    {
+      "update": 20,
+      "seconds": 0.11268309992738068,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2465,
+      "grad_norm": 1.7399901151657104,
+      "numerators": {
+        "all": 414.4859774524067,
+        "discard": 383.5739214626486,
+        "riichi": 6.590097748937663,
+        "call": 20.832353742270527
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 212.0,
+        "riichi": 8.0,
+        "call": 39.0
+      }
+    },
+    {
+      "update": 21,
+      "seconds": 0.10676399990916252,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2291,
+      "grad_norm": 1.8343274593353271,
+      "numerators": {
+        "all": 401.9519494929211,
+        "discard": 355.96674330186835,
+        "riichi": 5.3485574689166295,
+        "call": 33.41063055048062
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 185.0,
+        "riichi": 8.0,
+        "call": 62.0
+      }
+    },
+    {
+      "update": 22,
+      "seconds": 0.11598540004342794,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2373,
+      "grad_norm": 1.6702735424041748,
+      "numerators": {
+        "all": 369.3118078004346,
+        "discard": 336.50208200654373,
+        "riichi": 4.967975730270265,
+        "call": 21.93662209435508
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 197.0,
+        "riichi": 7.0,
+        "call": 53.0
+      }
+    },
+    {
+      "update": 23,
+      "seconds": 0.11531489994376898,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2385,
+      "grad_norm": 1.2876396179199219,
+      "numerators": {
+        "all": 401.7201929107322,
+        "discard": 369.1233426863446,
+        "riichi": 6.309011066041732,
+        "call": 22.49314226016592
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 199.0,
+        "riichi": 9.0,
+        "call": 50.0
+      }
+    },
+    {
+      "update": 24,
+      "seconds": 0.10981200006790459,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2300,
+      "grad_norm": 1.2900680303573608,
+      "numerators": {
+        "all": 368.30191657433306,
+        "discard": 319.23766481668065,
+        "riichi": 7.807494841224731,
+        "call": 37.50711993277457
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 193.0,
+        "riichi": 12.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 25,
+      "seconds": 0.11136330012232065,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2310,
+      "grad_norm": 1.7447550296783447,
+      "numerators": {
+        "all": 363.38262599558095,
+        "discard": 332.65038329799467,
+        "riichi": 6.655731938784573,
+        "call": 23.60551471285474
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 11.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 26,
+      "seconds": 0.11220169998705387,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2388,
+      "grad_norm": 1.8907651901245117,
+      "numerators": {
+        "all": 419.9345077192754,
+        "discard": 391.6748670788316,
+        "riichi": 4.176393711070379,
+        "call": 21.345924648684466
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 206.0,
+        "riichi": 7.0,
+        "call": 45.0
+      }
+    },
+    {
+      "update": 27,
+      "seconds": 0.11461700010113418,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2344,
+      "grad_norm": 2.0349035263061523,
+      "numerators": {
+        "all": 394.0224572263736,
+        "discard": 364.2726717974816,
+        "riichi": 1.3453432716797118,
+        "call": 27.3278292362952
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 203.0,
+        "riichi": 2.0,
+        "call": 51.0
+      }
+    },
+    {
+      "update": 28,
+      "seconds": 0.11196150002069771,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2419,
+      "grad_norm": 2.0414350032806396,
+      "numerators": {
+        "all": 427.0568941521535,
+        "discard": 398.29291467392113,
+        "riichi": 4.7335590130580485,
+        "call": 19.666452640652686
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 7.0,
+        "call": 47.0
+      }
+    },
+    {
+      "update": 29,
+      "seconds": 0.11307139997370541,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2329,
+      "grad_norm": 1.3420079946517944,
+      "numerators": {
+        "all": 380.0296319339559,
+        "discard": 336.8039517069226,
+        "riichi": 6.278231545529653,
+        "call": 22.513001382894487
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 10.0,
+        "call": 52.0
+      }
+    },
+    {
+      "update": 30,
+      "seconds": 0.1131126000545919,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2394,
+      "grad_norm": 1.4132601022720337,
+      "numerators": {
+        "all": 392.62729712216304,
+        "discard": 363.913078342953,
+        "riichi": 3.8836059692033063,
+        "call": 20.992659471597417
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 203.0,
+        "riichi": 7.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 31,
+      "seconds": 0.10846849996596575,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2252,
+      "grad_norm": 1.2727316617965698,
+      "numerators": {
+        "all": 370.7107107482481,
+        "discard": 327.3485868719605,
+        "riichi": 6.221448009582156,
+        "call": 30.75503990691904
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 185.0,
+        "riichi": 8.0,
+        "call": 61.0
+      }
+    },
+    {
+      "update": 32,
+      "seconds": 0.1155999000184238,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2273,
+      "grad_norm": 1.1742479801177979,
+      "numerators": {
+        "all": 358.5919804388126,
+        "discard": 332.53042471559684,
+        "riichi": 3.8802705812152603,
+        "call": 23.177661234604244
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 195.0,
+        "riichi": 10.0,
+        "call": 60.0
+      }
+    },
+    {
+      "update": 33,
+      "seconds": 0.12717989995144308,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2338,
+      "grad_norm": 1.137258529663086,
+      "numerators": {
+        "all": 373.89889272144706,
+        "discard": 338.9414075940431,
+        "riichi": 5.962365491282787,
+        "call": 18.496172591559912
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 8.0,
+        "call": 53.0
+      }
+    },
+    {
+      "update": 34,
+      "seconds": 0.11803849996067584,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2383,
+      "grad_norm": 1.1828469038009644,
+      "numerators": {
+        "all": 373.37364092613257,
+        "discard": 346.3524014905149,
+        "riichi": 5.3890267177595454,
+        "call": 19.798171394809945
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 7.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 35,
+      "seconds": 0.11847310001030564,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2356,
+      "grad_norm": 1.6823527812957764,
+      "numerators": {
+        "all": 367.0608643548044,
+        "discard": 339.43325571988487,
+        "riichi": 7.005476159498187,
+        "call": 14.948869212214362
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 201.0,
+        "riichi": 11.0,
+        "call": 46.0
+      }
+    },
+    {
+      "update": 36,
+      "seconds": 0.1173037001863122,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2305,
+      "grad_norm": 1.8690829277038574,
+      "numerators": {
+        "all": 389.34980812087827,
+        "discard": 358.50755765064855,
+        "riichi": 4.3464492285743805,
+        "call": 23.834929869607343
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 191.0,
+        "riichi": 8.0,
+        "call": 60.0
+      }
+    },
+    {
+      "update": 37,
+      "seconds": 0.11323139979504049,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2418,
+      "grad_norm": 1.6486252546310425,
+      "numerators": {
+        "all": 390.6946702007383,
+        "discard": 357.65436238151926,
+        "riichi": 4.269455940462963,
+        "call": 18.377253698259754
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 200.0,
+        "riichi": 8.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 38,
+      "seconds": 0.11831849999725819,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2427,
+      "grad_norm": 1.6871376037597656,
+      "numerators": {
+        "all": 399.2310620496581,
+        "discard": 355.84676648317287,
+        "riichi": 10.786839506659737,
+        "call": 19.312493452633028
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 202.0,
+        "riichi": 12.0,
+        "call": 42.0
+      }
+    },
+    {
+      "update": 39,
+      "seconds": 0.11803289991803467,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2262,
+      "grad_norm": 0.9693956971168518,
+      "numerators": {
+        "all": 350.11283485520755,
+        "discard": 320.51934452657133,
+        "riichi": 1.997019657383723,
+        "call": 22.530709614382964
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 193.0,
+        "riichi": 4.0,
+        "call": 56.0
+      }
+    },
+    {
+      "update": 40,
+      "seconds": 0.10790110006928444,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2366,
+      "grad_norm": 1.4751583337783813,
+      "numerators": {
+        "all": 365.10254130138475,
+        "discard": 330.58396791250016,
+        "riichi": 7.593222523536454,
+        "call": 16.946382086102155
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 8.0,
+        "call": 50.0
+      }
+    },
+    {
+      "update": 41,
+      "seconds": 0.11790290009230375,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2303,
+      "grad_norm": 1.1944867372512817,
+      "numerators": {
+        "all": 327.7818635813714,
+        "discard": 303.7174031319862,
+        "riichi": 4.0771655729104275,
+        "call": 18.06675540420535
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 192.0,
+        "riichi": 6.0,
+        "call": 59.0
+      }
+    },
+    {
+      "update": 42,
+      "seconds": 0.11230079992674291,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2366,
+      "grad_norm": 1.0175596475601196,
+      "numerators": {
+        "all": 374.3790142423833,
+        "discard": 342.9023722467881,
+        "riichi": 3.941522129444386,
+        "call": 20.07860229119633
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 202.0,
+        "riichi": 6.0,
+        "call": 51.0
+      }
+    },
+    {
+      "update": 43,
+      "seconds": 0.11314769997261465,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2279,
+      "grad_norm": 1.3093655109405518,
+      "numerators": {
+        "all": 340.87192538103454,
+        "discard": 295.6611493694362,
+        "riichi": 6.02663699472264,
+        "call": 33.024564492700094
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 189.0,
+        "riichi": 9.0,
+        "call": 58.0
+      }
+    },
+    {
+      "update": 44,
+      "seconds": 0.11810760013759136,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2396,
+      "grad_norm": 1.3140459060668945,
+      "numerators": {
+        "all": 383.2742620596781,
+        "discard": 355.6718923105478,
+        "riichi": 4.398765931394368,
+        "call": 18.728852230608044
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 207.0,
+        "riichi": 6.0,
+        "call": 43.0
+      }
+    },
+    {
+      "update": 45,
+      "seconds": 0.12890319991856813,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2309,
+      "grad_norm": 1.1723014116287231,
+      "numerators": {
+        "all": 332.92553367545986,
+        "discard": 301.79542021688553,
+        "riichi": 7.228015672405266,
+        "call": 22.724455814626342
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 189.0,
+        "riichi": 12.0,
+        "call": 61.0
+      }
+    },
+    {
+      "update": 46,
+      "seconds": 0.1244123000651598,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2308,
+      "grad_norm": 1.478850245475769,
+      "numerators": {
+        "all": 376.1038859508304,
+        "discard": 336.865823418787,
+        "riichi": 6.607315277681453,
+        "call": 29.41977965044827
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 198.0,
+        "riichi": 10.0,
+        "call": 53.0
+      }
+    },
+    {
+      "update": 47,
+      "seconds": 0.11572130001150072,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2268,
+      "grad_norm": 1.310463547706604,
+      "numerators": {
+        "all": 369.18396998871583,
+        "discard": 333.1805037566455,
+        "riichi": 4.537106385139236,
+        "call": 25.366920715299806
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 188.0,
+        "riichi": 8.0,
+        "call": 59.0
+      }
+    },
+    {
+      "update": 48,
+      "seconds": 0.10617729998193681,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2448,
+      "grad_norm": 1.5226590633392334,
+      "numerators": {
+        "all": 368.0451303434413,
+        "discard": 337.9704626370789,
+        "riichi": 7.521508169667747,
+        "call": 15.689712113567108
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 212.0,
+        "riichi": 12.0,
+        "call": 38.0
+      }
+    },
+    {
+      "update": 49,
+      "seconds": 0.1155850999057293,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2279,
+      "grad_norm": 2.0487489700317383,
+      "numerators": {
+        "all": 350.87839300105077,
+        "discard": 318.9578736455368,
+        "riichi": 0.8517488098391761,
+        "call": 26.22687823261597
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 193.0,
+        "riichi": 2.0,
+        "call": 58.0
+      }
+    },
+    {
+      "update": 50,
+      "seconds": 0.12127599981613457,
+      "micro": 128,
+      "max_candidates": 16,
+      "valid_candidates": 2300,
+      "grad_norm": 1.4008944034576416,
+      "numerators": {
+        "all": 355.8372357302859,
+        "discard": 321.0434742945299,
+        "riichi": 3.7275337679732377,
+        "call": 23.253589579291674
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 191.0,
+        "riichi": 7.0,
+        "call": 59.0
+      }
+    },
+    {
+      "update": 51,
+      "seconds": 0.11229349998757243,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2244,
+      "grad_norm": 1.0604037046432495,
+      "numerators": {
+        "all": 340.77518122880167,
+        "discard": 301.970801476039,
+        "riichi": 5.881600325560713,
+        "call": 21.910059447426537
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 184.0,
+        "riichi": 10.0,
+        "call": 64.0
+      }
+    },
+    {
+      "update": 52,
+      "seconds": 0.12454289989545941,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2283,
+      "grad_norm": 1.3363372087478638,
+      "numerators": {
+        "all": 343.84168430578137,
+        "discard": 308.2394922193171,
+        "riichi": 9.239746035468333,
+        "call": 21.43575029120924
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 192.0,
+        "riichi": 10.0,
+        "call": 51.0
+      }
+    },
+    {
+      "update": 53,
+      "seconds": 0.12144139991141856,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2320,
+      "grad_norm": 1.739328145980835,
+      "numerators": {
+        "all": 339.0001849311766,
+        "discard": 303.353049067752,
+        "riichi": 3.1189144501384853,
+        "call": 29.883051612696406
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 202.0,
+        "riichi": 5.0,
+        "call": 50.0
+      }
+    },
+    {
+      "update": 54,
+      "seconds": 0.10927870008163154,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2383,
+      "grad_norm": 1.150833010673523,
+      "numerators": {
+        "all": 364.26810020714845,
+        "discard": 335.2410323870597,
+        "riichi": 5.9876101646699125,
+        "call": 21.73321084137357
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 206.0,
+        "riichi": 9.0,
+        "call": 45.0
+      }
+    },
+    {
+      "update": 55,
+      "seconds": 0.10629169992171228,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2357,
+      "grad_norm": 1.685186505317688,
+      "numerators": {
+        "all": 402.77920287196196,
+        "discard": 364.5683953040657,
+        "riichi": 8.144394722093908,
+        "call": 21.3720021117273
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 198.0,
+        "riichi": 14.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 56,
+      "seconds": 0.11019039992243052,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2354,
+      "grad_norm": 1.0599147081375122,
+      "numerators": {
+        "all": 332.34299088794575,
+        "discard": 303.1513612996749,
+        "riichi": 10.495700553642532,
+        "call": 15.624688545777504
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 192.0,
+        "riichi": 18.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 57,
+      "seconds": 0.11493989988230169,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2329,
+      "grad_norm": 1.3139115571975708,
+      "numerators": {
+        "all": 324.1934647014498,
+        "discard": 292.6264779865369,
+        "riichi": 5.68296088068286,
+        "call": 26.3978191005775
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 200.0,
+        "riichi": 11.0,
+        "call": 53.0
+      }
+    },
+    {
+      "update": 58,
+      "seconds": 0.12264640000648797,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2473,
+      "grad_norm": 1.5169256925582886,
+      "numerators": {
+        "all": 374.12467852069904,
+        "discard": 345.48312445238514,
+        "riichi": 10.698863177484924,
+        "call": 13.509048445367192
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 201.0,
+        "riichi": 16.0,
+        "call": 44.0
+      }
+    },
+    {
+      "update": 59,
+      "seconds": 0.12881719996221364,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2418,
+      "grad_norm": 1.74186372756958,
+      "numerators": {
+        "all": 376.38329381151624,
+        "discard": 349.0343137282323,
+        "riichi": 7.046845872736314,
+        "call": 15.78804496801256
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 208.0,
+        "riichi": 12.0,
+        "call": 42.0
+      }
+    },
+    {
+      "update": 60,
+      "seconds": 0.11221709987148643,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2257,
+      "grad_norm": 1.0682363510131836,
+      "numerators": {
+        "all": 350.39152958969623,
+        "discard": 313.07972000273253,
+        "riichi": 5.79599625764007,
+        "call": 24.895795737944894
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 185.0,
+        "riichi": 9.0,
+        "call": 62.0
+      }
+    },
+    {
+      "update": 61,
+      "seconds": 0.10386929986998439,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2345,
+      "grad_norm": 0.9349607229232788,
+      "numerators": {
+        "all": 368.7023392553277,
+        "discard": 331.59008888769284,
+        "riichi": 3.275480877469016,
+        "call": 25.618736884216013
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 199.0,
+        "riichi": 8.0,
+        "call": 47.0
+      }
+    },
+    {
+      "update": 62,
+      "seconds": 0.10886020003817976,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2295,
+      "grad_norm": 1.3742432594299316,
+      "numerators": {
+        "all": 335.2484165747202,
+        "discard": 301.5817876998128,
+        "riichi": 3.754522812436927,
+        "call": 27.870893388730334
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 8.0,
+        "call": 58.0
+      }
+    },
+    {
+      "update": 63,
+      "seconds": 0.10625279997475445,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2238,
+      "grad_norm": 1.3061232566833496,
+      "numerators": {
+        "all": 347.298006738764,
+        "discard": 300.55876263784955,
+        "riichi": 8.285572001028918,
+        "call": 31.222447163843807
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 182.0,
+        "riichi": 12.0,
+        "call": 65.0
+      }
+    },
+    {
+      "update": 64,
+      "seconds": 0.10628599999472499,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2364,
+      "grad_norm": 1.3485875129699707,
+      "numerators": {
+        "all": 363.01463312981286,
+        "discard": 338.5547797332506,
+        "riichi": 4.80248040986694,
+        "call": 17.323738604438404
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 201.0,
+        "riichi": 8.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 65,
+      "seconds": 0.11897760001011193,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2381,
+      "grad_norm": 1.0480436086654663,
+      "numerators": {
+        "all": 360.4399054211649,
+        "discard": 329.1742880614658,
+        "riichi": 5.3743835352578575,
+        "call": 23.236203568424365
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 200.0,
+        "riichi": 9.0,
+        "call": 50.0
+      }
+    },
+    {
+      "update": 66,
+      "seconds": 0.1163164998870343,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2463,
+      "grad_norm": 1.146078109741211,
+      "numerators": {
+        "all": 390.3416664257128,
+        "discard": 355.2330512423899,
+        "riichi": 5.652333604367875,
+        "call": 19.73922218674048
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 210.0,
+        "riichi": 7.0,
+        "call": 37.0
+      }
+    },
+    {
+      "update": 67,
+      "seconds": 0.12222280004061759,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2347,
+      "grad_norm": 0.9340190291404724,
+      "numerators": {
+        "all": 328.297354725407,
+        "discard": 300.67277665561153,
+        "riichi": 3.585521344733928,
+        "call": 16.73673259289445
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 205.0,
+        "riichi": 5.0,
+        "call": 46.0
+      }
+    },
+    {
+      "update": 68,
+      "seconds": 0.12086440017446876,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2403,
+      "grad_norm": 1.217690110206604,
+      "numerators": {
+        "all": 364.12109869796836,
+        "discard": 330.6914247266151,
+        "riichi": 6.589555021012327,
+        "call": 22.08090809078385
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 9.0,
+        "call": 45.0
+      }
+    },
+    {
+      "update": 69,
+      "seconds": 0.11198999988846481,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2263,
+      "grad_norm": 1.765277624130249,
+      "numerators": {
+        "all": 314.9057438152013,
+        "discard": 284.4551950499599,
+        "riichi": 1.2231466734639427,
+        "call": 23.967342817069866
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 191.0,
+        "riichi": 1.0,
+        "call": 61.0
+      }
+    },
+    {
+      "update": 70,
+      "seconds": 0.11134420009329915,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2361,
+      "grad_norm": 1.2283995151519775,
+      "numerators": {
+        "all": 372.80179822329796,
+        "discard": 344.83447470476165,
+        "riichi": 6.269528357169533,
+        "call": 22.093132033442693
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 202.0,
+        "riichi": 10.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 71,
+      "seconds": 0.12141110002994537,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2296,
+      "grad_norm": 0.8962337374687195,
+      "numerators": {
+        "all": 350.8424509196367,
+        "discard": 329.3001964104487,
+        "riichi": 4.607865816613301,
+        "call": 13.340731107352093
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 196.0,
+        "riichi": 7.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 72,
+      "seconds": 0.12717350013554096,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2226,
+      "grad_norm": 1.057500958442688,
+      "numerators": {
+        "all": 346.7680940947131,
+        "discard": 311.1042879691926,
+        "riichi": 4.468717447322647,
+        "call": 24.55243391471543
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 7.0,
+        "call": 58.0
+      }
+    },
+    {
+      "update": 73,
+      "seconds": 0.11843269993551075,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2378,
+      "grad_norm": 1.2921841144561768,
+      "numerators": {
+        "all": 367.04926549976926,
+        "discard": 331.85257359363925,
+        "riichi": 4.435301215943077,
+        "call": 26.021091388775886
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 6.0,
+        "call": 45.0
+      }
+    },
+    {
+      "update": 74,
+      "seconds": 0.11713999998755753,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2290,
+      "grad_norm": 1.2406529188156128,
+      "numerators": {
+        "all": 337.8936646514856,
+        "discard": 300.3845124575071,
+        "riichi": 8.448957480108596,
+        "call": 25.919020132520146
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 193.0,
+        "riichi": 12.0,
+        "call": 56.0
+      }
+    },
+    {
+      "update": 75,
+      "seconds": 0.1217380000744015,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2310,
+      "grad_norm": 1.5835769176483154,
+      "numerators": {
+        "all": 321.9149860410879,
+        "discard": 288.2367033151749,
+        "riichi": 2.5207509174797926,
+        "call": 30.40021108385468
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 194.0,
+        "riichi": 4.0,
+        "call": 60.0
+      }
+    },
+    {
+      "update": 76,
+      "seconds": 0.10894080018624663,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2288,
+      "grad_norm": 1.081103801727295,
+      "numerators": {
+        "all": 337.7826171631001,
+        "discard": 301.7720631753639,
+        "riichi": 4.78823226019457,
+        "call": 24.04562774463488
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 189.0,
+        "riichi": 7.0,
+        "call": 59.0
+      }
+    },
+    {
+      "update": 77,
+      "seconds": 0.1127721001394093,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2312,
+      "grad_norm": 1.0808849334716797,
+      "numerators": {
+        "all": 348.14978936886973,
+        "discard": 326.8962713023327,
+        "riichi": 1.9470443983575456,
+        "call": 16.69382267401757
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 204.0,
+        "riichi": 3.0,
+        "call": 49.0
+      }
+    },
+    {
+      "update": 78,
+      "seconds": 0.12385430000722408,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2427,
+      "grad_norm": 1.2633055448532104,
+      "numerators": {
+        "all": 347.4524071280126,
+        "discard": 313.09520168574306,
+        "riichi": 3.93863987238878,
+        "call": 21.381124524145214
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 208.0,
+        "riichi": 5.0,
+        "call": 44.0
+      }
+    },
+    {
+      "update": 79,
+      "seconds": 0.12313110008835793,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2438,
+      "grad_norm": 1.4950249195098877,
+      "numerators": {
+        "all": 357.91299714384627,
+        "discard": 329.26331665280884,
+        "riichi": 5.3622569756047636,
+        "call": 24.419235564551826
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 210.0,
+        "riichi": 10.0,
+        "call": 45.0
+      }
+    },
+    {
+      "update": 80,
+      "seconds": 0.1103913001716137,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2285,
+      "grad_norm": 1.4031168222427368,
+      "numerators": {
+        "all": 317.81766797297166,
+        "discard": 292.056031168262,
+        "riichi": 7.978834935033909,
+        "call": 13.703708462233301
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 190.0,
+        "riichi": 12.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 81,
+      "seconds": 0.10430919984355569,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2402,
+      "grad_norm": 1.2743134498596191,
+      "numerators": {
+        "all": 349.9329216813,
+        "discard": 316.1750789398131,
+        "riichi": 5.665857995848111,
+        "call": 14.793321853692984
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 199.0,
+        "riichi": 7.0,
+        "call": 47.0
+      }
+    },
+    {
+      "update": 82,
+      "seconds": 0.11151729989796877,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2277,
+      "grad_norm": 0.9781641960144043,
+      "numerators": {
+        "all": 347.0590402332972,
+        "discard": 315.26077528692053,
+        "riichi": 5.561817552474572,
+        "call": 22.762643191413332
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 192.0,
+        "riichi": 10.0,
+        "call": 58.0
+      }
+    },
+    {
+      "update": 83,
+      "seconds": 0.11521720001474023,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2251,
+      "grad_norm": 1.234521508216858,
+      "numerators": {
+        "all": 346.9744545853386,
+        "discard": 309.83959578875056,
+        "riichi": 3.3543730634326967,
+        "call": 23.674532750451615
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 188.0,
+        "riichi": 5.0,
+        "call": 59.0
+      }
+    },
+    {
+      "update": 84,
+      "seconds": 0.11411769990809262,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2375,
+      "grad_norm": 1.6706631183624268,
+      "numerators": {
+        "all": 337.5388427402586,
+        "discard": 317.7802773907671,
+        "riichi": 2.20907105511687,
+        "call": 13.20150240919751
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 200.0,
+        "riichi": 4.0,
+        "call": 50.0
+      }
+    },
+    {
+      "update": 85,
+      "seconds": 0.11532499990426004,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2424,
+      "grad_norm": 1.6952587366104126,
+      "numerators": {
+        "all": 360.5043632784003,
+        "discard": 323.4898511130974,
+        "riichi": 3.9316615878286383,
+        "call": 24.5161368439329
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 207.0,
+        "riichi": 6.0,
+        "call": 39.0
+      }
+    },
+    {
+      "update": 86,
+      "seconds": 0.10612460016272962,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2432,
+      "grad_norm": 1.3079439401626587,
+      "numerators": {
+        "all": 334.47220607393837,
+        "discard": 301.01125431183937,
+        "riichi": 4.667304954884496,
+        "call": 27.12201118047537
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 201.0,
+        "riichi": 7.0,
+        "call": 50.0
+      }
+    },
+    {
+      "update": 87,
+      "seconds": 0.11183650000020862,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2380,
+      "grad_norm": 1.7114393711090088,
+      "numerators": {
+        "all": 344.0086387176655,
+        "discard": 312.10130661085384,
+        "riichi": 3.7039624206943556,
+        "call": 22.449070343824705
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 197.0,
+        "riichi": 5.0,
+        "call": 52.0
+      }
+    },
+    {
+      "update": 88,
+      "seconds": 0.12352630007080734,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2322,
+      "grad_norm": 1.0604077577590942,
+      "numerators": {
+        "all": 317.46350156925655,
+        "discard": 289.657388342295,
+        "riichi": 3.5471846724822167,
+        "call": 23.431744624673108
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 195.0,
+        "riichi": 6.0,
+        "call": 55.0
+      }
+    },
+    {
+      "update": 89,
+      "seconds": 0.1236984001006931,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2322,
+      "grad_norm": 2.1023337841033936,
+      "numerators": {
+        "all": 387.2692523229319,
+        "discard": 346.9681740760934,
+        "riichi": 5.570166973927947,
+        "call": 26.820679553465204
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 196.0,
+        "riichi": 9.0,
+        "call": 54.0
+      }
+    },
+    {
+      "update": 90,
+      "seconds": 0.11152090015821159,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2313,
+      "grad_norm": 1.801534652709961,
+      "numerators": {
+        "all": 304.65189531656006,
+        "discard": 266.34457813902367,
+        "riichi": 10.903324157031907,
+        "call": 21.091498555476228
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 186.0,
+        "riichi": 16.0,
+        "call": 57.0
+      }
+    },
+    {
+      "update": 91,
+      "seconds": 0.12034689984284341,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2401,
+      "grad_norm": 1.216389536857605,
+      "numerators": {
+        "all": 338.5917316373544,
+        "discard": 307.42199091976624,
+        "riichi": 4.38373756885595,
+        "call": 22.758959216745822
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 202.0,
+        "riichi": 7.0,
+        "call": 48.0
+      }
+    },
+    {
+      "update": 92,
+      "seconds": 0.1138086998835206,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2274,
+      "grad_norm": 1.8801825046539307,
+      "numerators": {
+        "all": 277.9312920106097,
+        "discard": 245.48731117046086,
+        "riichi": 6.57479482555728,
+        "call": 24.833883969235202
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 179.0,
+        "riichi": 10.0,
+        "call": 69.0
+      }
+    },
+    {
+      "update": 93,
+      "seconds": 0.11361599992960691,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2299,
+      "grad_norm": 0.8984007239341736,
+      "numerators": {
+        "all": 339.46100219605455,
+        "discard": 311.94307710089765,
+        "riichi": 1.3974166512355335,
+        "call": 20.018237774886394
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 196.0,
+        "riichi": 3.0,
+        "call": 53.0
+      }
+    },
+    {
+      "update": 94,
+      "seconds": 0.12761710002087057,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2254,
+      "grad_norm": 1.2969746589660645,
+      "numerators": {
+        "all": 313.829607295878,
+        "discard": 281.07540755599683,
+        "riichi": 6.803996978251437,
+        "call": 19.841620437538506
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 188.0,
+        "riichi": 9.0,
+        "call": 59.0
+      }
+    },
+    {
+      "update": 95,
+      "seconds": 0.11974160000681877,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2336,
+      "grad_norm": 1.3541055917739868,
+      "numerators": {
+        "all": 354.7822862071684,
+        "discard": 322.52618720370276,
+        "riichi": 2.769008272144216,
+        "call": 25.082594152165555
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 199.0,
+        "riichi": 4.0,
+        "call": 53.0
+      }
+    },
+    {
+      "update": 96,
+      "seconds": 0.1198536001611501,
+      "micro": 128,
+      "max_candidates": 15,
+      "valid_candidates": 2343,
+      "grad_norm": 2.0098254680633545,
+      "numerators": {
+        "all": 360.4935814131676,
+        "discard": 308.0423042259107,
+        "riichi": 4.871880340551595,
+        "call": 40.63707697608345
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 196.0,
+        "riichi": 7.0,
+        "call": 54.0
+      }
+    },
+    {
+      "update": 97,
+      "seconds": 0.11222340003587306,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2297,
+      "grad_norm": 1.444075584411621,
+      "numerators": {
+        "all": 308.3818191621375,
+        "discard": 272.1071106394264,
+        "riichi": 7.818297197238447,
+        "call": 26.22769928470558
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 186.0,
+        "riichi": 13.0,
+        "call": 58.0
+      }
+    },
+    {
+      "update": 98,
+      "seconds": 0.12112249992787838,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2418,
+      "grad_norm": 1.3469294309616089,
+      "numerators": {
+        "all": 346.0591012595886,
+        "discard": 314.1597678467798,
+        "riichi": 8.169914656178946,
+        "call": 18.3338118802534
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 198.0,
+        "riichi": 11.0,
+        "call": 46.0
+      }
+    },
+    {
+      "update": 99,
+      "seconds": 0.12195759988389909,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2349,
+      "grad_norm": 1.112202525138855,
+      "numerators": {
+        "all": 346.811588396045,
+        "discard": 328.4998082852063,
+        "riichi": 4.508444853797528,
+        "call": 14.13247163283059
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 200.0,
+        "riichi": 8.0,
+        "call": 48.0
+      }
+    },
+    {
+      "update": 100,
+      "seconds": 0.12713619996793568,
+      "micro": 128,
+      "max_candidates": 14,
+      "valid_candidates": 2379,
+      "grad_norm": 1.259153962135315,
+      "numerators": {
+        "all": 334.18857333826315,
+        "discard": 308.89495889220643,
+        "riichi": 4.860755682656442,
+        "call": 21.513850117412247
+      },
+      "counts": {
+        "all": 256.0,
+        "discard": 199.0,
+        "riichi": 8.0,
+        "call": 54.0
+      }
+    }
+  ],
+  "training_split_only": true,
+  "hyperparameter_tuning": false
+}

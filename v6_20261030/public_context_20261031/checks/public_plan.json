@@ -1,0 +1,59 @@
+{
+  "arm": "D",
+  "seed": 20261030,
+  "recipe": "new",
+  "width": 256,
+  "layers": 8,
+  "heads": 8,
+  "epochs": 40,
+  "effective_batch": 256,
+  "micro_size": 128,
+  "oom_fallback_micro": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "betas": [
+    0.9,
+    0.999
+  ],
+  "eps": 1e-08,
+  "warmup_fraction": 0.05,
+  "clip": 1.0,
+  "dtype": "float32",
+  "dropout": 0.1,
+  "initialization": "from scratch",
+  "sampling": "natural array pipeline",
+  "suit_plan": "SeedSequence([seed, epoch, 1]); one permutation per effective batch",
+  "shuffle_plan": "SeedSequence([seed, epoch, 0]); eight-match array grouping",
+  "dataset_manifest_sha256": "5f51388656d0a5b252e6dec323d7e3256996f07bdf39a536a9a1a44846d2a446",
+  "class_weights_sha256": "93fba8b1999a977d323a7df400e46f5060b988c5beaad5f20a0942ac495d1477",
+  "feature_schema": "ordered-actions-86-decline-v2",
+  "profile": "public-5000",
+  "protocol": "v6-public-input-5000-v1",
+  "block_dropout": 0.1,
+  "riichi_head_dropout": 0.1,
+  "early_stopping": false,
+  "features": "public",
+  "diagnostic_weight_source": "frozen original-v2 class weights; new recipe training remains unweighted",
+  "data": "C:\\pytorch_majang\\tenhou_data_5000",
+  "context": "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\cache_5000_checked",
+  "context_manifest_sha256": "7252502758d228df260bcc64532ad22b058028038c3b81a589a36eea5ad760d5",
+  "public_context_schema": "v6-public-context-v1",
+  "tile_channels": 21,
+  "global_size": 46,
+  "cache_mib": 128,
+  "output": "C:\\pytorch_majang\\v6_20261030\\public_context_20261031\\checks\\never_started_public",
+  "comparison": "Use a paired baseline with the same 5000-game corpus to attribute feature effects; old 1890-game peak is contextual only",
+  "update_budget": 495230,
+  "output_exists": false,
+  "training_started": false,
+  "data_counts": {
+    "train": {
+      "games": 5000,
+      "decisions": 3089422
+    },
+    "validation": {
+      "games": 63,
+      "decisions": 39716
+    }
+  }
+}

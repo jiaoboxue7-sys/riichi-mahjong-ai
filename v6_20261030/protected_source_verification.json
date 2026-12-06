@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "before": {
+    "train_tenhou_imitation.py": "857d276baa51afebb2acee2d5e46fe9ff4516d14531d653914a8d2578062a9c2",
+    "full_policy.py": "a74d38e5af4e9c095ed88d17fdfae14f38266374427852924c44e2cb8bbf6f27",
+    "transformer.py": "76898930885a843c984c766c35afd5917c2662dcec715b2b3d778e611f29d14f",
+    "tenhou_pipeline.py": "7353b4d8121b298a07abe7bdde2e437429af8277b1affea77b8e273567bdefea",
+    "tenhou_replay.py": "9a89a10ab110501705041484466f9b85024de735a3ce389f69527cf2d05f77a4",
+    "env_adapter.py": "6b07c545656f809396ea5cf45a116d36f7c150de9b4490d86072778cf07ed612",
+    "local_game.py": "d3d0e15085d50e39f810b689d85f5cbd625fe9da29c746ecfaea386a4a73498e"
+  },
+  "after": {
+    "train_tenhou_imitation.py": "857d276baa51afebb2acee2d5e46fe9ff4516d14531d653914a8d2578062a9c2",
+    "full_policy.py": "a74d38e5af4e9c095ed88d17fdfae14f38266374427852924c44e2cb8bbf6f27",
+    "transformer.py": "76898930885a843c984c766c35afd5917c2662dcec715b2b3d778e611f29d14f",
+    "tenhou_pipeline.py": "7353b4d8121b298a07abe7bdde2e437429af8277b1affea77b8e273567bdefea",
+    "tenhou_replay.py": "9a89a10ab110501705041484466f9b85024de735a3ce389f69527cf2d05f77a4",
+    "env_adapter.py": "6b07c545656f809396ea5cf45a116d36f7c150de9b4490d86072778cf07ed612",
+    "local_game.py": "d3d0e15085d50e39f810b689d85f5cbd625fe9da29c746ecfaea386a4a73498e"
+  }
+}

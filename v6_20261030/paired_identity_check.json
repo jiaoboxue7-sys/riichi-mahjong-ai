@@ -1,0 +1,15 @@
+{
+  "a": 0.7724594621814885,
+  "b": 0.7724594621814885,
+  "difference": 0.0,
+  "ci95": [
+    0.0,
+    0.0
+  ],
+  "clusters": 63,
+  "repeats": 50,
+  "valid_repeats": 50,
+  "seed": 20261022,
+  "zero_denominator": "exclude replicate and report valid_repeats",
+  "warning": null
+}
