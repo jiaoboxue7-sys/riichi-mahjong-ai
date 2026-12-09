@@ -1,0 +1,969 @@
+{
+  "repeats": [
+    1,
+    2,
+    3
+  ],
+  "total_games": 1536,
+  "bootstrap_design": "stratified_by_table_and_repeat_disjoint_walls",
+  "n_boot": 20000,
+  "clusters_per_table": {
+    "cautious_calling": 96,
+    "kobalab_manue": 96,
+    "phoenix_mortal": 96,
+    "two_mortal": 96
+  },
+  "total_clusters": 384,
+  "overall_candidate_minus_parent": {
+    "mean_rank": {
+      "delta": -0.0032552083333333335,
+      "ci95": [
+        -0.009114583333333334,
+        0.0026041666666666665
+      ]
+    },
+    "mean_score": {
+      "delta": 43.098958333333336,
+      "ci95": [
+        -17.254231770833332,
+        109.6370442708332
+      ]
+    },
+    "first_rate": {
+      "delta": 0.001953125,
+      "ci95": [
+        -0.0026041666666666665,
+        0.006510416666666667
+      ]
+    },
+    "last_rate": {
+      "delta": -0.001953125,
+      "ci95": [
+        -0.005208333333333333,
+        0.0006510416666666666
+      ]
+    },
+    "win_rate_per_round": {
+      "delta": 0.00038545547989204954,
+      "ci95": [
+        -0.00018895882921730471,
+        0.0009724520549586276
+      ]
+    },
+    "deal_in_rate_per_round": {
+      "delta": -0.00012848515996402576,
+      "ci95": [
+        -0.000697930795529601,
+        0.00044591738747785616
+      ]
+    }
+  },
+  "by_table_candidate_minus_parent": {
+    "cautious_calling": {
+      "mean_rank": {
+        "delta": -0.0078125,
+        "ci95": [
+          -0.020833333333333332,
+          0.0
+        ]
+      },
+      "mean_score": {
+        "delta": 89.58333333333333,
+        "ci95": [
+          -2.6041666666666665,
+          226.04166666666666
+        ]
+      },
+      "first_rate": {
+        "delta": 0.0026041666666666665,
+        "ci95": [
+          -0.0078125,
+          0.015625
+        ]
+      },
+      "last_rate": {
+        "delta": -0.005208333333333333,
+        "ci95": [
+          -0.013020833333333334,
+          0.0
+        ]
+      },
+      "win_rate_per_round": {
+        "delta": 0.0002565418163160693,
+        "ci95": [
+          -0.0012706480304955359,
+          0.0018111254851229108
+        ]
+      },
+      "deal_in_rate_per_round": {
+        "delta": -0.0007696254489481802,
+        "ci95": [
+          -0.0017739483020780544,
+          0.0
+        ]
+      }
+    },
+    "kobalab_manue": {
+      "mean_rank": {
+        "delta": 0.005208333333333333,
+        "ci95": [
+          -0.0078125,
+          0.0234375
+        ]
+      },
+      "mean_score": {
+        "delta": -42.447916666666664,
+        "ci95": [
+          -206.25651041666666,
+          103.38541666666667
+        ]
+      },
+      "first_rate": {
+        "delta": 0.0,
+        "ci95": [
+          -0.013020833333333334,
+          0.010416666666666666
+        ]
+      },
+      "last_rate": {
+        "delta": 0.0026041666666666665,
+        "ci95": [
+          0.0,
+          0.0078125
+        ]
+      },
+      "win_rate_per_round": {
+        "delta": 0.0004900759617740558,
+        "ci95": [
+          -0.0007483162883512029,
+          0.002143380232662764
+        ]
+      },
+      "deal_in_rate_per_round": {
+        "delta": 0.001225189904435181,
+        "ci95": [
+          -0.00024301484248138994,
+          0.0029462312791554146
+        ]
+      }
+    },
+    "phoenix_mortal": {
+      "mean_rank": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "mean_score": {
+        "delta": 12.5,
+        "ci95": [
+          0.0,
+          37.5
+        ]
+      },
+      "first_rate": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "last_rate": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "win_rate_per_round": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "deal_in_rate_per_round": {
+        "delta": -0.00028026905829596493,
+        "ci95": [
+          -0.0008630609896432689,
+          0.0
+        ]
+      }
+    },
+    "two_mortal": {
+      "mean_rank": {
+        "delta": -0.010416666666666666,
+        "ci95": [
+          -0.0234375,
+          0.0
+        ]
+      },
+      "mean_score": {
+        "delta": 112.76041666666667,
+        "ci95": [
+          -22.65625,
+          303.6458333333333
+        ]
+      },
+      "first_rate": {
+        "delta": 0.005208333333333333,
+        "ci95": [
+          0.0,
+          0.013020833333333334
+        ]
+      },
+      "last_rate": {
+        "delta": -0.005208333333333333,
+        "ci95": [
+          -0.013020833333333334,
+          0.0
+        ]
+      },
+      "win_rate_per_round": {
+        "delta": 0.0007464543418760905,
+        "ci95": [
+          0.0,
+          0.0017027694426844204
+        ]
+      },
+      "deal_in_rate_per_round": {
+        "delta": -0.0007464543418760905,
+        "ci95": [
+          -0.0019920318725099584,
+          0.0
+        ]
+      }
+    }
+  },
+  "per_repeat": {
+    "r1": {
+      "overall": {
+        "candidate": {
+          "matches": 512,
+          "mean_rank": 2.115234375,
+          "mean_score": 31114.84375,
+          "rounds": 5199,
+          "wins": 1418,
+          "deal_ins": 587,
+          "rank_counts": {
+            "1": 186,
+            "2": 148,
+            "3": 111,
+            "4": 67
+          },
+          "first_rate": 0.36328125,
+          "last_rate": 0.130859375,
+          "win_rate_per_round": 0.27274475860742453,
+          "deal_in_rate_per_round": 0.11290632814002693
+        },
+        "parent": {
+          "matches": 512,
+          "mean_rank": 2.1171875,
+          "mean_score": 31112.109375,
+          "rounds": 5199,
+          "wins": 1418,
+          "deal_ins": 585,
+          "rank_counts": {
+            "1": 185,
+            "2": 149,
+            "3": 111,
+            "4": 67
+          },
+          "first_rate": 0.361328125,
+          "last_rate": 0.130859375,
+          "win_rate_per_round": 0.27274475860742453,
+          "deal_in_rate_per_round": 0.11252163877668782
+        }
+      },
+      "by_table": {
+        "kobalab_manue": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 2.3125,
+            "mean_score": 27536.71875,
+            "rounds": 1347,
+            "wins": 323,
+            "deal_ins": 180,
+            "rank_counts": {
+              "1": 38,
+              "2": 38,
+              "3": 26,
+              "4": 26
+            },
+            "first_rate": 0.296875,
+            "last_rate": 0.203125,
+            "win_rate_per_round": 0.23979213066072755,
+            "deal_in_rate_per_round": 0.133630289532294
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 2.3125,
+            "mean_score": 27577.34375,
+            "rounds": 1347,
+            "wins": 324,
+            "deal_ins": 177,
+            "rank_counts": {
+              "1": 37,
+              "2": 39,
+              "3": 27,
+              "4": 25
+            },
+            "first_rate": 0.2890625,
+            "last_rate": 0.1953125,
+            "win_rate_per_round": 0.24053452115812918,
+            "deal_in_rate_per_round": 0.13140311804008908
+          }
+        },
+        "phoenix_mortal": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 1.9765625,
+            "mean_score": 33252.34375,
+            "rounds": 1242,
+            "wins": 350,
+            "deal_ins": 117,
+            "rank_counts": {
+              "1": 46,
+              "2": 43,
+              "3": 35,
+              "4": 4
+            },
+            "first_rate": 0.359375,
+            "last_rate": 0.03125,
+            "win_rate_per_round": 0.28180354267310787,
+            "deal_in_rate_per_round": 0.09420289855072464
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 1.9765625,
+            "mean_score": 33214.84375,
+            "rounds": 1242,
+            "wins": 350,
+            "deal_ins": 118,
+            "rank_counts": {
+              "1": 46,
+              "2": 43,
+              "3": 35,
+              "4": 4
+            },
+            "first_rate": 0.359375,
+            "last_rate": 0.03125,
+            "win_rate_per_round": 0.28180354267310787,
+            "deal_in_rate_per_round": 0.09500805152979067
+          }
+        },
+        "two_mortal": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 2.3203125,
+            "mean_score": 27582.03125,
+            "rounds": 1312,
+            "wins": 311,
+            "deal_ins": 165,
+            "rank_counts": {
+              "1": 42,
+              "2": 29,
+              "3": 31,
+              "4": 26
+            },
+            "first_rate": 0.328125,
+            "last_rate": 0.203125,
+            "win_rate_per_round": 0.23704268292682926,
+            "deal_in_rate_per_round": 0.12576219512195122
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 2.3203125,
+            "mean_score": 27582.03125,
+            "rounds": 1312,
+            "wins": 311,
+            "deal_ins": 165,
+            "rank_counts": {
+              "1": 42,
+              "2": 29,
+              "3": 31,
+              "4": 26
+            },
+            "first_rate": 0.328125,
+            "last_rate": 0.203125,
+            "win_rate_per_round": 0.23704268292682926,
+            "deal_in_rate_per_round": 0.12576219512195122
+          }
+        },
+        "cautious_calling": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 1.8515625,
+            "mean_score": 36088.28125,
+            "rounds": 1298,
+            "wins": 434,
+            "deal_ins": 125,
+            "rank_counts": {
+              "1": 60,
+              "2": 38,
+              "3": 19,
+              "4": 11
+            },
+            "first_rate": 0.46875,
+            "last_rate": 0.0859375,
+            "win_rate_per_round": 0.33436055469953774,
+            "deal_in_rate_per_round": 0.0963020030816641
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 1.859375,
+            "mean_score": 36074.21875,
+            "rounds": 1298,
+            "wins": 433,
+            "deal_ins": 125,
+            "rank_counts": {
+              "1": 60,
+              "2": 38,
+              "3": 18,
+              "4": 12
+            },
+            "first_rate": 0.46875,
+            "last_rate": 0.09375,
+            "win_rate_per_round": 0.33359013867488446,
+            "deal_in_rate_per_round": 0.0963020030816641
+          }
+        }
+      },
+      "candidate_minus_parent": {
+        "mean_rank": {
+          "delta": -0.001953125,
+          "ci95": [
+            -0.005859375,
+            0.0
+          ]
+        },
+        "mean_score": {
+          "delta": 2.734375,
+          "ci95": [
+            -86.9140625,
+            79.6875
+          ]
+        },
+        "first_rate": {
+          "delta": 0.001953125,
+          "ci95": [
+            0.0,
+            0.005859375
+          ]
+        },
+        "last_rate": {
+          "delta": 0.0,
+          "ci95": [
+            -0.005859375,
+            0.005859375
+          ]
+        }
+      },
+      "decision_audit": {
+        "all": {
+          "states": 8713,
+          "changed": 3,
+          "type_changed": 1,
+          "discard->discard": 2,
+          "pon->pass": 1
+        },
+        "south_chasing": {
+          "states": 2061,
+          "changed": 1,
+          "type_changed": 0,
+          "discard->discard": 1
+        },
+        "south_leading": {
+          "states": 1107,
+          "changed": 0,
+          "type_changed": 0
+        }
+      }
+    },
+    "r2": {
+      "overall": {
+        "candidate": {
+          "matches": 512,
+          "mean_rank": 2.1328125,
+          "mean_score": 30610.15625,
+          "rounds": 5158,
+          "wins": 1432,
+          "deal_ins": 621,
+          "rank_counts": {
+            "1": 179,
+            "2": 155,
+            "3": 109,
+            "4": 69
+          },
+          "first_rate": 0.349609375,
+          "last_rate": 0.134765625,
+          "win_rate_per_round": 0.27762698720434276,
+          "deal_in_rate_per_round": 0.12039550213260954
+        },
+        "parent": {
+          "matches": 512,
+          "mean_rank": 2.126953125,
+          "mean_score": 30657.8125,
+          "rounds": 5158,
+          "wins": 1433,
+          "deal_ins": 620,
+          "rank_counts": {
+            "1": 182,
+            "2": 153,
+            "3": 107,
+            "4": 70
+          },
+          "first_rate": 0.35546875,
+          "last_rate": 0.13671875,
+          "win_rate_per_round": 0.27782086079875923,
+          "deal_in_rate_per_round": 0.12020162853819309
+        }
+      },
+      "by_table": {
+        "kobalab_manue": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 2.328125,
+            "mean_score": 27389.84375,
+            "rounds": 1367,
+            "wins": 333,
+            "deal_ins": 188,
+            "rank_counts": {
+              "1": 37,
+              "2": 38,
+              "3": 27,
+              "4": 26
+            },
+            "first_rate": 0.2890625,
+            "last_rate": 0.203125,
+            "win_rate_per_round": 0.24359912216532553,
+            "deal_in_rate_per_round": 0.13752743233357717
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 2.3046875,
+            "mean_score": 27512.5,
+            "rounds": 1367,
+            "wins": 334,
+            "deal_ins": 186,
+            "rank_counts": {
+              "1": 39,
+              "2": 37,
+              "3": 26,
+              "4": 26
+            },
+            "first_rate": 0.3046875,
+            "last_rate": 0.203125,
+            "win_rate_per_round": 0.24433065106071689,
+            "deal_in_rate_per_round": 0.13606437454279444
+          }
+        },
+        "phoenix_mortal": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 1.9765625,
+            "mean_score": 33339.84375,
+            "rounds": 1138,
+            "wins": 352,
+            "deal_ins": 118,
+            "rank_counts": {
+              "1": 49,
+              "2": 39,
+              "3": 34,
+              "4": 6
+            },
+            "first_rate": 0.3828125,
+            "last_rate": 0.046875,
+            "win_rate_per_round": 0.3093145869947276,
+            "deal_in_rate_per_round": 0.10369068541300527
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 1.9765625,
+            "mean_score": 33339.84375,
+            "rounds": 1138,
+            "wins": 352,
+            "deal_ins": 118,
+            "rank_counts": {
+              "1": 49,
+              "2": 39,
+              "3": 34,
+              "4": 6
+            },
+            "first_rate": 0.3828125,
+            "last_rate": 0.046875,
+            "win_rate_per_round": 0.3093145869947276,
+            "deal_in_rate_per_round": 0.10369068541300527
+          }
+        },
+        "two_mortal": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 2.3828125,
+            "mean_score": 26060.15625,
+            "rounds": 1399,
+            "wins": 337,
+            "deal_ins": 200,
+            "rank_counts": {
+              "1": 37,
+              "2": 34,
+              "3": 28,
+              "4": 29
+            },
+            "first_rate": 0.2890625,
+            "last_rate": 0.2265625,
+            "win_rate_per_round": 0.24088634739099357,
+            "deal_in_rate_per_round": 0.14295925661186562
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 2.3828125,
+            "mean_score": 26128.125,
+            "rounds": 1399,
+            "wins": 337,
+            "deal_ins": 200,
+            "rank_counts": {
+              "1": 37,
+              "2": 34,
+              "3": 28,
+              "4": 29
+            },
+            "first_rate": 0.2890625,
+            "last_rate": 0.2265625,
+            "win_rate_per_round": 0.24088634739099357,
+            "deal_in_rate_per_round": 0.14295925661186562
+          }
+        },
+        "cautious_calling": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 1.84375,
+            "mean_score": 35650.78125,
+            "rounds": 1254,
+            "wins": 410,
+            "deal_ins": 115,
+            "rank_counts": {
+              "1": 56,
+              "2": 44,
+              "3": 20,
+              "4": 8
+            },
+            "first_rate": 0.4375,
+            "last_rate": 0.0625,
+            "win_rate_per_round": 0.3269537480063796,
+            "deal_in_rate_per_round": 0.09170653907496013
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 1.84375,
+            "mean_score": 35650.78125,
+            "rounds": 1254,
+            "wins": 410,
+            "deal_ins": 116,
+            "rank_counts": {
+              "1": 57,
+              "2": 43,
+              "3": 19,
+              "4": 9
+            },
+            "first_rate": 0.4453125,
+            "last_rate": 0.0703125,
+            "win_rate_per_round": 0.3269537480063796,
+            "deal_in_rate_per_round": 0.09250398724082935
+          }
+        }
+      },
+      "candidate_minus_parent": {
+        "mean_rank": {
+          "delta": 0.005859375,
+          "ci95": [
+            0.0,
+            0.017578125
+          ]
+        },
+        "mean_score": {
+          "delta": -47.65625,
+          "ci95": [
+            -125.9765625,
+            0.0
+          ]
+        },
+        "first_rate": {
+          "delta": -0.005859375,
+          "ci95": [
+            -0.015625,
+            0.0
+          ]
+        },
+        "last_rate": {
+          "delta": -0.001953125,
+          "ci95": [
+            -0.005859375,
+            0.0
+          ]
+        }
+      },
+      "decision_audit": {
+        "all": {
+          "states": 9912,
+          "changed": 0,
+          "type_changed": 0
+        },
+        "south_chasing": {
+          "states": 2393,
+          "changed": 0,
+          "type_changed": 0
+        },
+        "south_leading": {
+          "states": 1779,
+          "changed": 0,
+          "type_changed": 0
+        }
+      }
+    },
+    "r3": {
+      "overall": {
+        "candidate": {
+          "matches": 512,
+          "mean_rank": 2.181640625,
+          "mean_score": 29950.5859375,
+          "rounds": 5209,
+          "wins": 1417,
+          "deal_ins": 615,
+          "rank_counts": {
+            "1": 177,
+            "2": 145,
+            "3": 110,
+            "4": 80
+          },
+          "first_rate": 0.345703125,
+          "last_rate": 0.15625,
+          "win_rate_per_round": 0.27202918026492606,
+          "deal_in_rate_per_round": 0.11806488769437512
+        },
+        "parent": {
+          "matches": 512,
+          "mean_rank": 2.1953125,
+          "mean_score": 29776.3671875,
+          "rounds": 5209,
+          "wins": 1410,
+          "deal_ins": 620,
+          "rank_counts": {
+            "1": 172,
+            "2": 150,
+            "3": 108,
+            "4": 82
+          },
+          "first_rate": 0.3359375,
+          "last_rate": 0.16015625,
+          "win_rate_per_round": 0.2706853522749088,
+          "deal_in_rate_per_round": 0.11902476483010174
+        }
+      },
+      "by_table": {
+        "kobalab_manue": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 2.4140625,
+            "mean_score": 26506.25,
+            "rounds": 1367,
+            "wins": 329,
+            "deal_ins": 195,
+            "rank_counts": {
+              "1": 37,
+              "2": 32,
+              "3": 28,
+              "4": 31
+            },
+            "first_rate": 0.2890625,
+            "last_rate": 0.2421875,
+            "win_rate_per_round": 0.24067300658376006,
+            "deal_in_rate_per_round": 0.14264813460131676
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 2.421875,
+            "mean_score": 26470.3125,
+            "rounds": 1367,
+            "wins": 325,
+            "deal_ins": 195,
+            "rank_counts": {
+              "1": 36,
+              "2": 33,
+              "3": 28,
+              "4": 31
+            },
+            "first_rate": 0.28125,
+            "last_rate": 0.2421875,
+            "win_rate_per_round": 0.2377468910021946,
+            "deal_in_rate_per_round": 0.14264813460131676
+          }
+        },
+        "phoenix_mortal": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 1.9921875,
+            "mean_score": 32261.71875,
+            "rounds": 1188,
+            "wins": 355,
+            "deal_ins": 123,
+            "rank_counts": {
+              "1": 50,
+              "2": 37,
+              "3": 33,
+              "4": 8
+            },
+            "first_rate": 0.390625,
+            "last_rate": 0.0625,
+            "win_rate_per_round": 0.2988215488215488,
+            "deal_in_rate_per_round": 0.10353535353535354
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 1.9921875,
+            "mean_score": 32261.71875,
+            "rounds": 1188,
+            "wins": 355,
+            "deal_ins": 123,
+            "rank_counts": {
+              "1": 50,
+              "2": 37,
+              "3": 33,
+              "4": 8
+            },
+            "first_rate": 0.390625,
+            "last_rate": 0.0625,
+            "win_rate_per_round": 0.2988215488215488,
+            "deal_in_rate_per_round": 0.10353535353535354
+          }
+        },
+        "two_mortal": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 2.4765625,
+            "mean_score": 25691.40625,
+            "rounds": 1308,
+            "wins": 312,
+            "deal_ins": 170,
+            "rank_counts": {
+              "1": 34,
+              "2": 31,
+              "3": 31,
+              "4": 32
+            },
+            "first_rate": 0.265625,
+            "last_rate": 0.25,
+            "win_rate_per_round": 0.23853211009174313,
+            "deal_in_rate_per_round": 0.12996941896024464
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 2.5078125,
+            "mean_score": 25285.15625,
+            "rounds": 1308,
+            "wins": 309,
+            "deal_ins": 173,
+            "rank_counts": {
+              "1": 32,
+              "2": 33,
+              "3": 29,
+              "4": 34
+            },
+            "first_rate": 0.25,
+            "last_rate": 0.265625,
+            "win_rate_per_round": 0.23623853211009174,
+            "deal_in_rate_per_round": 0.13226299694189603
+          }
+        },
+        "cautious_calling": {
+          "candidate": {
+            "matches": 128,
+            "mean_rank": 1.84375,
+            "mean_score": 35342.96875,
+            "rounds": 1346,
+            "wins": 421,
+            "deal_ins": 127,
+            "rank_counts": {
+              "1": 56,
+              "2": 45,
+              "3": 18,
+              "4": 9
+            },
+            "first_rate": 0.4375,
+            "last_rate": 0.0703125,
+            "win_rate_per_round": 0.312778603268945,
+            "deal_in_rate_per_round": 0.09435364041604755
+          },
+          "parent": {
+            "matches": 128,
+            "mean_rank": 1.859375,
+            "mean_score": 35088.28125,
+            "rounds": 1346,
+            "wins": 421,
+            "deal_ins": 129,
+            "rank_counts": {
+              "1": 54,
+              "2": 47,
+              "3": 18,
+              "4": 9
+            },
+            "first_rate": 0.421875,
+            "last_rate": 0.0703125,
+            "win_rate_per_round": 0.312778603268945,
+            "deal_in_rate_per_round": 0.09583952451708767
+          }
+        }
+      },
+      "candidate_minus_parent": {
+        "mean_rank": {
+          "delta": -0.013671875,
+          "ci95": [
+            -0.02734375,
+            -0.00390625
+          ]
+        },
+        "mean_score": {
+          "delta": 174.21875,
+          "ci95": [
+            34.375,
+            350.20507812499915
+          ]
+        },
+        "first_rate": {
+          "delta": 0.009765625,
+          "ci95": [
+            0.001953125,
+            0.021484375
+          ]
+        },
+        "last_rate": {
+          "delta": -0.00390625,
+          "ci95": [
+            -0.009765625,
+            0.0
+          ]
+        }
+      },
+      "decision_audit": {
+        "all": {
+          "states": 9347,
+          "changed": 1,
+          "type_changed": 0,
+          "discard->discard": 1
+        },
+        "south_chasing": {
+          "states": 2649,
+          "changed": 1,
+          "type_changed": 0,
+          "discard->discard": 1
+        },
+        "south_leading": {
+          "states": 1282,
+          "changed": 0,
+          "type_changed": 0
+        }
+      }
+    }
+  }
+}

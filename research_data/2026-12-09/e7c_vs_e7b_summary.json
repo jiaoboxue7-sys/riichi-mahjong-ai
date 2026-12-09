@@ -1,0 +1,2949 @@
+{
+  "script": "c79a2813ae3d7498d23f69575441714a82008d7dcfc778aa74349273d302857e",
+  "tournament": {
+    "repeats": [
+      1,
+      2,
+      3
+    ],
+    "total_games": 1536,
+    "bootstrap_design": "stratified_by_table_shared_wall_clusters",
+    "n_boot": 20000,
+    "clusters_per_table": {
+      "cautious_calling": 32,
+      "kobalab_manue": 32,
+      "phoenix_mortal": 32,
+      "two_mortal": 32
+    },
+    "total_clusters": 128,
+    "overall_candidate_minus_parent": {
+      "mean_rank": {
+        "delta": 0.008463541666666666,
+        "ci95": [
+          -0.06770833333333333,
+          0.0859375
+        ]
+      },
+      "mean_score": {
+        "delta": 98.4375,
+        "ci95": [
+          -942.7766927083334,
+          1125.0716145833328
+        ]
+      },
+      "first_rate": {
+        "delta": 0.006510416666666667,
+        "ci95": [
+          -0.028645833333333332,
+          0.042317708333333336
+        ]
+      },
+      "last_rate": {
+        "delta": 0.009114583333333334,
+        "ci95": [
+          -0.013671875,
+          0.033203125
+        ]
+      },
+      "win_rate_per_round": {
+        "delta": 0.0029576287532951384,
+        "ci95": [
+          -0.006419005445818334,
+          0.01193931502591019
+        ]
+      },
+      "deal_in_rate_per_round": {
+        "delta": 0.0067511091107824855,
+        "ci95": [
+          0.00038781173527275317,
+          0.013046381889955038
+        ]
+      }
+    },
+    "by_table_candidate_minus_parent": {
+      "cautious_calling": {
+        "mean_rank": {
+          "delta": 0.0234375,
+          "ci95": [
+            -0.125,
+            0.1796875
+          ]
+        },
+        "mean_score": {
+          "delta": -262.7604166666667,
+          "ci95": [
+            -2395.065104166667,
+            1945.0716145833317
+          ]
+        },
+        "first_rate": {
+          "delta": 0.015625,
+          "ci95": [
+            -0.06770833333333333,
+            0.1015625
+          ]
+        },
+        "last_rate": {
+          "delta": 0.03125,
+          "ci95": [
+            -0.0078125,
+            0.07552083333333333
+          ]
+        },
+        "win_rate_per_round": {
+          "delta": 0.0,
+          "ci95": [
+            -0.019944117885259096,
+            0.02008280753072581
+          ]
+        },
+        "deal_in_rate_per_round": {
+          "delta": 0.01677588466579291,
+          "ci95": [
+            0.006062203479177644,
+            0.02776398086828546
+          ]
+        }
+      },
+      "kobalab_manue": {
+        "mean_rank": {
+          "delta": 0.0078125,
+          "ci95": [
+            -0.13020833333333334,
+            0.14322916666666666
+          ]
+        },
+        "mean_score": {
+          "delta": 541.1458333333334,
+          "ci95": [
+            -1567.4544270833335,
+            2716.1458333333335
+          ]
+        },
+        "first_rate": {
+          "delta": 0.018229166666666668,
+          "ci95": [
+            -0.0390625,
+            0.078125
+          ]
+        },
+        "last_rate": {
+          "delta": 0.010416666666666666,
+          "ci95": [
+            -0.044270833333333336,
+            0.06770833333333333
+          ]
+        },
+        "win_rate_per_round": {
+          "delta": 0.0034670629024269317,
+          "ci95": [
+            -0.014040424137593382,
+            0.02035313061166235
+          ]
+        },
+        "deal_in_rate_per_round": {
+          "delta": 0.004457652303120355,
+          "ci95": [
+            -0.01234892824566739,
+            0.020244164448777812
+          ]
+        }
+      },
+      "phoenix_mortal": {
+        "mean_rank": {
+          "delta": -0.078125,
+          "ci95": [
+            -0.2265625,
+            0.06510416666666667
+          ]
+        },
+        "mean_score": {
+          "delta": 1496.09375,
+          "ci95": [
+            -47.135416666666664,
+            3115.9114583333308
+          ]
+        },
+        "first_rate": {
+          "delta": 0.033854166666666664,
+          "ci95": [
+            -0.0390625,
+            0.109375
+          ]
+        },
+        "last_rate": {
+          "delta": 0.010416666666666666,
+          "ci95": [
+            -0.018229166666666668,
+            0.036523437499994316
+          ]
+        },
+        "win_rate_per_round": {
+          "delta": 0.009274413529732684,
+          "ci95": [
+            -0.007040419168330589,
+            0.02521477070506168
+          ]
+        },
+        "deal_in_rate_per_round": {
+          "delta": -0.010911074740861962,
+          "ci95": [
+            -0.019719088294886545,
+            -0.0020280618351801736
+          ]
+        }
+      },
+      "two_mortal": {
+        "mean_rank": {
+          "delta": 0.08072916666666667,
+          "ci95": [
+            -0.08854166666666667,
+            0.2578125
+          ]
+        },
+        "mean_score": {
+          "delta": -1380.7291666666667,
+          "ci95": [
+            -3859.6549479166665,
+            744.2968749999977
+          ]
+        },
+        "first_rate": {
+          "delta": -0.041666666666666664,
+          "ci95": [
+            -0.10677083333333333,
+            0.018229166666666668
+          ]
+        },
+        "last_rate": {
+          "delta": -0.015625,
+          "ci95": [
+            -0.07291666666666667,
+            0.044270833333333336
+          ]
+        },
+        "win_rate_per_round": {
+          "delta": -0.000495785820525535,
+          "ci95": [
+            -0.021668135783536262,
+            0.01778922945215159
+          ]
+        },
+        "deal_in_rate_per_round": {
+          "delta": 0.015617253346554283,
+          "ci95": [
+            0.002740870177387982,
+            0.02802608338896305
+          ]
+        }
+      }
+    },
+    "per_repeat": {
+      "r1": {
+        "overall": {
+          "candidate": {
+            "matches": 512,
+            "mean_rank": 2.1328125,
+            "mean_score": 30742.1875,
+            "rounds": 5184,
+            "wins": 1433,
+            "deal_ins": 554,
+            "rank_counts": {
+              "1": 178,
+              "2": 153,
+              "3": 116,
+              "4": 65
+            },
+            "first_rate": 0.34765625,
+            "last_rate": 0.126953125,
+            "win_rate_per_round": 0.27642746913580246,
+            "deal_in_rate_per_round": 0.10686728395061729
+          },
+          "parent": {
+            "matches": 512,
+            "mean_rank": 2.197265625,
+            "mean_score": 29825.390625,
+            "rounds": 5184,
+            "wins": 1392,
+            "deal_ins": 575,
+            "rank_counts": {
+              "1": 166,
+              "2": 153,
+              "3": 119,
+              "4": 74
+            },
+            "first_rate": 0.32421875,
+            "last_rate": 0.14453125,
+            "win_rate_per_round": 0.26851851851851855,
+            "deal_in_rate_per_round": 0.11091820987654322
+          }
+        },
+        "by_table": {
+          "kobalab_manue": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 2.3046875,
+              "mean_score": 27863.28125,
+              "rounds": 1358,
+              "wins": 314,
+              "deal_ins": 161,
+              "rank_counts": {
+                "1": 41,
+                "2": 32,
+                "3": 30,
+                "4": 25
+              },
+              "first_rate": 0.3203125,
+              "last_rate": 0.1953125,
+              "win_rate_per_round": 0.23122238586156113,
+              "deal_in_rate_per_round": 0.11855670103092783
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.484375,
+              "mean_score": 25654.6875,
+              "rounds": 1358,
+              "wins": 308,
+              "deal_ins": 170,
+              "rank_counts": {
+                "1": 31,
+                "2": 36,
+                "3": 29,
+                "4": 32
+              },
+              "first_rate": 0.2421875,
+              "last_rate": 0.25,
+              "win_rate_per_round": 0.2268041237113402,
+              "deal_in_rate_per_round": 0.1251840942562592
+            }
+          },
+          "phoenix_mortal": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 1.9609375,
+              "mean_score": 34003.90625,
+              "rounds": 1213,
+              "wins": 391,
+              "deal_ins": 106,
+              "rank_counts": {
+                "1": 45,
+                "2": 49,
+                "3": 28,
+                "4": 6
+              },
+              "first_rate": 0.3515625,
+              "last_rate": 0.046875,
+              "win_rate_per_round": 0.32234130255564714,
+              "deal_in_rate_per_round": 0.08738664468260511
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 1.96875,
+              "mean_score": 32885.15625,
+              "rounds": 1213,
+              "wins": 376,
+              "deal_ins": 134,
+              "rank_counts": {
+                "1": 51,
+                "2": 35,
+                "3": 37,
+                "4": 5
+              },
+              "first_rate": 0.3984375,
+              "last_rate": 0.0390625,
+              "win_rate_per_round": 0.3099752679307502,
+              "deal_in_rate_per_round": 0.11046990931574609
+            }
+          },
+          "two_mortal": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 2.40625,
+              "mean_score": 25850.0,
+              "rounds": 1335,
+              "wins": 324,
+              "deal_ins": 178,
+              "rank_counts": {
+                "1": 37,
+                "2": 29,
+                "3": 35,
+                "4": 27
+              },
+              "first_rate": 0.2890625,
+              "last_rate": 0.2109375,
+              "win_rate_per_round": 0.24269662921348314,
+              "deal_in_rate_per_round": 0.13333333333333333
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.453125,
+              "mean_score": 25917.1875,
+              "rounds": 1335,
+              "wins": 306,
+              "deal_ins": 168,
+              "rank_counts": {
+                "1": 31,
+                "2": 38,
+                "3": 29,
+                "4": 30
+              },
+              "first_rate": 0.2421875,
+              "last_rate": 0.234375,
+              "win_rate_per_round": 0.2292134831460674,
+              "deal_in_rate_per_round": 0.1258426966292135
+            }
+          },
+          "cautious_calling": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 1.859375,
+              "mean_score": 35251.5625,
+              "rounds": 1278,
+              "wins": 404,
+              "deal_ins": 109,
+              "rank_counts": {
+                "1": 55,
+                "2": 43,
+                "3": 23,
+                "4": 7
+              },
+              "first_rate": 0.4296875,
+              "last_rate": 0.0546875,
+              "win_rate_per_round": 0.3161189358372457,
+              "deal_in_rate_per_round": 0.08528951486697965
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 1.8828125,
+              "mean_score": 34844.53125,
+              "rounds": 1278,
+              "wins": 402,
+              "deal_ins": 103,
+              "rank_counts": {
+                "1": 53,
+                "2": 44,
+                "3": 24,
+                "4": 7
+              },
+              "first_rate": 0.4140625,
+              "last_rate": 0.0546875,
+              "win_rate_per_round": 0.3145539906103286,
+              "deal_in_rate_per_round": 0.08059467918622848
+            }
+          }
+        },
+        "candidate_minus_parent": {
+          "mean_rank": {
+            "delta": -0.064453125,
+            "ci95": [
+              -0.166015625,
+              0.037109375
+            ]
+          },
+          "mean_score": {
+            "delta": 916.796875,
+            "ci95": [
+              -581.6552734375,
+              2444.980468749995
+            ]
+          },
+          "first_rate": {
+            "delta": 0.0234375,
+            "ci95": [
+              -0.029296875,
+              0.076171875
+            ]
+          },
+          "last_rate": {
+            "delta": -0.017578125,
+            "ci95": [
+              -0.05078125,
+              0.015625
+            ]
+          }
+        },
+        "decision_audit": {
+          "all": {
+            "states": 10092,
+            "changed": 260,
+            "type_changed": 30,
+            "discard->discard": 230,
+            "pass->chi": 6,
+            "pon->pass": 6,
+            "pass->pon": 7,
+            "pon->daiminkan": 1,
+            "chi->pass": 3,
+            "ankan->discard": 2,
+            "riichi->discard": 4,
+            "kakan->discard": 1
+          },
+          "south_chasing": {
+            "states": 2492,
+            "changed": 66,
+            "type_changed": 7,
+            "discard->discard": 59,
+            "pass->chi": 2,
+            "pass->pon": 1,
+            "pon->daiminkan": 1,
+            "ankan->discard": 1,
+            "chi->pass": 1,
+            "pon->pass": 1
+          },
+          "south_leading": {
+            "states": 1982,
+            "changed": 46,
+            "type_changed": 10,
+            "discard->discard": 36,
+            "chi->pass": 1,
+            "riichi->discard": 3,
+            "pass->pon": 4,
+            "pon->pass": 1,
+            "pass->chi": 1
+          }
+        }
+      },
+      "r2": {
+        "overall": {
+          "candidate": {
+            "matches": 512,
+            "mean_rank": 2.16796875,
+            "mean_score": 30185.3515625,
+            "rounds": 5163,
+            "wins": 1371,
+            "deal_ins": 589,
+            "rank_counts": {
+              "1": 175,
+              "2": 150,
+              "3": 113,
+              "4": 74
+            },
+            "first_rate": 0.341796875,
+            "last_rate": 0.14453125,
+            "win_rate_per_round": 0.26554328878558975,
+            "deal_in_rate_per_round": 0.11408096068177416
+          },
+          "parent": {
+            "matches": 512,
+            "mean_rank": 2.1796875,
+            "mean_score": 29961.5234375,
+            "rounds": 5163,
+            "wins": 1372,
+            "deal_ins": 536,
+            "rank_counts": {
+              "1": 174,
+              "2": 145,
+              "3": 120,
+              "4": 73
+            },
+            "first_rate": 0.33984375,
+            "last_rate": 0.142578125,
+            "win_rate_per_round": 0.26573697462715473,
+            "deal_in_rate_per_round": 0.10381561107883014
+          }
+        },
+        "by_table": {
+          "kobalab_manue": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 2.3828125,
+              "mean_score": 27300.0,
+              "rounds": 1355,
+              "wins": 311,
+              "deal_ins": 163,
+              "rank_counts": {
+                "1": 35,
+                "2": 33,
+                "3": 36,
+                "4": 24
+              },
+              "first_rate": 0.2734375,
+              "last_rate": 0.1875,
+              "win_rate_per_round": 0.22952029520295203,
+              "deal_in_rate_per_round": 0.12029520295202951
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.4375,
+              "mean_score": 25887.5,
+              "rounds": 1355,
+              "wins": 293,
+              "deal_ins": 165,
+              "rank_counts": {
+                "1": 34,
+                "2": 33,
+                "3": 32,
+                "4": 29
+              },
+              "first_rate": 0.265625,
+              "last_rate": 0.2265625,
+              "win_rate_per_round": 0.21623616236162363,
+              "deal_in_rate_per_round": 0.12177121771217712
+            }
+          },
+          "phoenix_mortal": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 1.921875,
+              "mean_score": 33684.375,
+              "rounds": 1235,
+              "wins": 371,
+              "deal_ins": 120,
+              "rank_counts": {
+                "1": 51,
+                "2": 43,
+                "3": 27,
+                "4": 7
+              },
+              "first_rate": 0.3984375,
+              "last_rate": 0.0546875,
+              "win_rate_per_round": 0.3004048582995951,
+              "deal_in_rate_per_round": 0.09716599190283401
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.0234375,
+              "mean_score": 32588.28125,
+              "rounds": 1235,
+              "wins": 372,
+              "deal_ins": 123,
+              "rank_counts": {
+                "1": 44,
+                "2": 41,
+                "3": 39,
+                "4": 4
+              },
+              "first_rate": 0.34375,
+              "last_rate": 0.03125,
+              "win_rate_per_round": 0.30121457489878545,
+              "deal_in_rate_per_round": 0.09959514170040486
+            }
+          },
+          "two_mortal": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 2.4765625,
+              "mean_score": 25155.46875,
+              "rounds": 1302,
+              "wins": 291,
+              "deal_ins": 182,
+              "rank_counts": {
+                "1": 34,
+                "2": 31,
+                "3": 31,
+                "4": 32
+              },
+              "first_rate": 0.265625,
+              "last_rate": 0.25,
+              "win_rate_per_round": 0.22350230414746544,
+              "deal_in_rate_per_round": 0.13978494623655913
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.359375,
+              "mean_score": 26995.3125,
+              "rounds": 1302,
+              "wins": 315,
+              "deal_ins": 146,
+              "rank_counts": {
+                "1": 45,
+                "2": 26,
+                "3": 23,
+                "4": 34
+              },
+              "first_rate": 0.3515625,
+              "last_rate": 0.265625,
+              "win_rate_per_round": 0.24193548387096775,
+              "deal_in_rate_per_round": 0.11213517665130568
+            }
+          },
+          "cautious_calling": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 1.890625,
+              "mean_score": 34601.5625,
+              "rounds": 1271,
+              "wins": 398,
+              "deal_ins": 124,
+              "rank_counts": {
+                "1": 55,
+                "2": 43,
+                "3": 19,
+                "4": 11
+              },
+              "first_rate": 0.4296875,
+              "last_rate": 0.0859375,
+              "win_rate_per_round": 0.3131392604248623,
+              "deal_in_rate_per_round": 0.0975609756097561
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 1.8984375,
+              "mean_score": 34375.0,
+              "rounds": 1271,
+              "wins": 392,
+              "deal_ins": 102,
+              "rank_counts": {
+                "1": 51,
+                "2": 45,
+                "3": 26,
+                "4": 6
+              },
+              "first_rate": 0.3984375,
+              "last_rate": 0.046875,
+              "win_rate_per_round": 0.3084185680566483,
+              "deal_in_rate_per_round": 0.08025177025963807
+            }
+          }
+        },
+        "candidate_minus_parent": {
+          "mean_rank": {
+            "delta": -0.01171875,
+            "ci95": [
+              -0.1328125,
+              0.107421875
+            ]
+          },
+          "mean_score": {
+            "delta": 223.828125,
+            "ci95": [
+              -1506.07421875,
+              1978.9111328124995
+            ]
+          },
+          "first_rate": {
+            "delta": 0.001953125,
+            "ci95": [
+              -0.060546875,
+              0.064453125
+            ]
+          },
+          "last_rate": {
+            "delta": 0.001953125,
+            "ci95": [
+              -0.03515625,
+              0.037109375
+            ]
+          }
+        },
+        "decision_audit": {
+          "all": {
+            "states": 9588,
+            "changed": 499,
+            "type_changed": 69,
+            "discard->discard": 430,
+            "pass->chi": 11,
+            "pass->pon": 33,
+            "discard->riichi": 9,
+            "discard->kakan": 3,
+            "pon->pass": 4,
+            "chi->pass": 8,
+            "riichi->discard": 1
+          },
+          "south_chasing": {
+            "states": 2600,
+            "changed": 152,
+            "type_changed": 19,
+            "pass->chi": 1,
+            "pass->pon": 11,
+            "discard->discard": 133,
+            "discard->riichi": 1,
+            "discard->kakan": 2,
+            "chi->pass": 3,
+            "riichi->discard": 1
+          },
+          "south_leading": {
+            "states": 1504,
+            "changed": 64,
+            "type_changed": 8,
+            "discard->discard": 56,
+            "pass->chi": 3,
+            "discard->riichi": 2,
+            "pon->pass": 2,
+            "chi->pass": 1
+          }
+        }
+      },
+      "r3": {
+        "overall": {
+          "candidate": {
+            "matches": 512,
+            "mean_rank": 2.205078125,
+            "mean_score": 29996.6796875,
+            "rounds": 5206,
+            "wins": 1399,
+            "deal_ins": 584,
+            "rank_counts": {
+              "1": 172,
+              "2": 147,
+              "3": 109,
+              "4": 84
+            },
+            "first_rate": 0.3359375,
+            "last_rate": 0.1640625,
+            "win_rate_per_round": 0.26872839031886286,
+            "deal_in_rate_per_round": 0.11217825585862466
+          },
+          "parent": {
+            "matches": 512,
+            "mean_rank": 2.103515625,
+            "mean_score": 30841.9921875,
+            "rounds": 5206,
+            "wins": 1393,
+            "deal_ins": 511,
+            "rank_counts": {
+              "1": 175,
+              "2": 171,
+              "3": 104,
+              "4": 62
+            },
+            "first_rate": 0.341796875,
+            "last_rate": 0.12109375,
+            "win_rate_per_round": 0.2675758739915482,
+            "deal_in_rate_per_round": 0.09815597387629658
+          }
+        },
+        "by_table": {
+          "kobalab_manue": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 2.53125,
+              "mean_score": 25612.5,
+              "rounds": 1325,
+              "wins": 296,
+              "deal_ins": 164,
+              "rank_counts": {
+                "1": 32,
+                "2": 31,
+                "3": 30,
+                "4": 35
+              },
+              "first_rate": 0.25,
+              "last_rate": 0.2734375,
+              "win_rate_per_round": 0.22339622641509435,
+              "deal_in_rate_per_round": 0.12377358490566037
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.2734375,
+              "mean_score": 27610.15625,
+              "rounds": 1325,
+              "wins": 306,
+              "deal_ins": 135,
+              "rank_counts": {
+                "1": 36,
+                "2": 40,
+                "3": 33,
+                "4": 19
+              },
+              "first_rate": 0.28125,
+              "last_rate": 0.1484375,
+              "win_rate_per_round": 0.2309433962264151,
+              "deal_in_rate_per_round": 0.1018867924528302
+            }
+          },
+          "phoenix_mortal": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 1.9140625,
+              "mean_score": 34109.375,
+              "rounds": 1218,
+              "wins": 376,
+              "deal_ins": 115,
+              "rank_counts": {
+                "1": 54,
+                "2": 38,
+                "3": 29,
+                "4": 7
+              },
+              "first_rate": 0.421875,
+              "last_rate": 0.0546875,
+              "win_rate_per_round": 0.30870279146141216,
+              "deal_in_rate_per_round": 0.09441707717569786
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.0390625,
+              "mean_score": 31835.9375,
+              "rounds": 1218,
+              "wins": 356,
+              "deal_ins": 124,
+              "rank_counts": {
+                "1": 42,
+                "2": 46,
+                "3": 33,
+                "4": 7
+              },
+              "first_rate": 0.328125,
+              "last_rate": 0.0546875,
+              "win_rate_per_round": 0.2922824302134647,
+              "deal_in_rate_per_round": 0.10180623973727422
+            }
+          },
+          "two_mortal": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 2.5,
+              "mean_score": 25609.375,
+              "rounds": 1397,
+              "wins": 332,
+              "deal_ins": 193,
+              "rank_counts": {
+                "1": 29,
+                "2": 37,
+                "3": 31,
+                "4": 31
+              },
+              "first_rate": 0.2265625,
+              "last_rate": 0.2421875,
+              "win_rate_per_round": 0.2376521116678597,
+              "deal_in_rate_per_round": 0.1381531853972799
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 2.328125,
+              "mean_score": 27844.53125,
+              "rounds": 1397,
+              "wins": 328,
+              "deal_ins": 176,
+              "rank_counts": {
+                "1": 40,
+                "2": 38,
+                "3": 18,
+                "4": 32
+              },
+              "first_rate": 0.3125,
+              "last_rate": 0.25,
+              "win_rate_per_round": 0.23478883321403007,
+              "deal_in_rate_per_round": 0.12598425196850394
+            }
+          },
+          "cautious_calling": {
+            "candidate": {
+              "matches": 128,
+              "mean_rank": 1.875,
+              "mean_score": 34655.46875,
+              "rounds": 1266,
+              "wins": 395,
+              "deal_ins": 112,
+              "rank_counts": {
+                "1": 57,
+                "2": 41,
+                "3": 19,
+                "4": 11
+              },
+              "first_rate": 0.4453125,
+              "last_rate": 0.0859375,
+              "win_rate_per_round": 0.31200631911532384,
+              "deal_in_rate_per_round": 0.08846761453396525
+            },
+            "parent": {
+              "matches": 128,
+              "mean_rank": 1.7734375,
+              "mean_score": 36077.34375,
+              "rounds": 1266,
+              "wins": 403,
+              "deal_ins": 76,
+              "rank_counts": {
+                "1": 57,
+                "2": 47,
+                "3": 20,
+                "4": 4
+              },
+              "first_rate": 0.4453125,
+              "last_rate": 0.03125,
+              "win_rate_per_round": 0.3183254344391785,
+              "deal_in_rate_per_round": 0.06003159557661927
+            }
+          }
+        },
+        "candidate_minus_parent": {
+          "mean_rank": {
+            "delta": 0.1015625,
+            "ci95": [
+              -0.02734375,
+              0.23046875
+            ]
+          },
+          "mean_score": {
+            "delta": -845.3125,
+            "ci95": [
+              -2494.375,
+              824.0624999999966
+            ]
+          },
+          "first_rate": {
+            "delta": -0.005859375,
+            "ci95": [
+              -0.068359375,
+              0.05859375
+            ]
+          },
+          "last_rate": {
+            "delta": 0.04296875,
+            "ci95": [
+              0.0,
+              0.0859375
+            ]
+          }
+        },
+        "decision_audit": {
+          "all": {
+            "states": 10182,
+            "changed": 532,
+            "type_changed": 62,
+            "discard->discard": 470,
+            "pass->pon": 31,
+            "pass->chi": 19,
+            "pass->daiminkan": 1,
+            "discard->riichi": 4,
+            "pon->pass": 3,
+            "discard->kakan": 1,
+            "chi->pon": 1,
+            "chi->pass": 2
+          },
+          "south_chasing": {
+            "states": 2822,
+            "changed": 183,
+            "type_changed": 21,
+            "discard->discard": 162,
+            "pass->pon": 9,
+            "pass->chi": 6,
+            "pass->daiminkan": 1,
+            "discard->riichi": 3,
+            "pon->pass": 1,
+            "chi->pon": 1
+          },
+          "south_leading": {
+            "states": 1722,
+            "changed": 67,
+            "type_changed": 5,
+            "discard->discard": 62,
+            "pass->chi": 2,
+            "pass->pon": 1,
+            "chi->pass": 2
+          }
+        }
+      }
+    }
+  },
+  "head_to_head_pooled": {
+    "all": {
+      "n": 29862,
+      "beta_c_mean": 1.7905006868690283,
+      "beta_b_mean": 1.691085192489094,
+      "flips": 1291,
+      "flip_rate": 0.04323220146004956,
+      "paired_discard_ron": 1130,
+      "avoided_by_e7c": 10,
+      "added_by_e7c": 23
+    },
+    "kobalab_manue": {
+      "n": 7826,
+      "beta_c_mean": 1.795320343802172,
+      "beta_b_mean": 1.6920581557372631,
+      "flips": 359,
+      "flip_rate": 0.04587273191924355,
+      "paired_discard_ron": 316,
+      "avoided_by_e7c": 4,
+      "added_by_e7c": 6
+    },
+    "phoenix_mortal": {
+      "n": 6784,
+      "beta_c_mean": 1.808368139768476,
+      "beta_b_mean": 1.6941520952189095,
+      "flips": 265,
+      "flip_rate": 0.0390625,
+      "paired_discard_ron": 231,
+      "avoided_by_e7c": 2,
+      "added_by_e7c": 3
+    },
+    "two_mortal": {
+      "n": 7710,
+      "beta_c_mean": 1.7853640222595824,
+      "beta_b_mean": 1.680988347708174,
+      "flips": 371,
+      "flip_rate": 0.04811932555123217,
+      "paired_discard_ron": 330,
+      "avoided_by_e7c": 3,
+      "added_by_e7c": 10
+    },
+    "cautious_calling": {
+      "n": 7542,
+      "beta_c_mean": 1.774678921887616,
+      "beta_b_mean": 1.6976386789332267,
+      "flips": 296,
+      "flip_rate": 0.0392468841156192,
+      "paired_discard_ron": 253,
+      "avoided_by_e7c": 1,
+      "added_by_e7c": 4
+    },
+    "east": {
+      "n": 16694,
+      "beta_c_mean": 1.7886182287609962,
+      "beta_b_mean": 1.6902305595929343,
+      "flips": 710,
+      "flip_rate": 0.042530250389361444,
+      "paired_discard_ron": 620,
+      "avoided_by_e7c": 6,
+      "added_by_e7c": 13
+    },
+    "south": {
+      "n": 13122,
+      "beta_c_mean": 1.7932764593420405,
+      "beta_b_mean": 1.6930078604661587,
+      "flips": 578,
+      "flip_rate": 0.044048163389727175,
+      "paired_discard_ron": 508,
+      "avoided_by_e7c": 4,
+      "added_by_e7c": 10
+    },
+    "south4": {
+      "n": 2411,
+      "beta_c_mean": 1.7696652613774912,
+      "beta_b_mean": 1.6564752573123467,
+      "flips": 128,
+      "flip_rate": 0.05309000414765657,
+      "paired_discard_ron": 115,
+      "avoided_by_e7c": 1,
+      "added_by_e7c": 2
+    },
+    "west+": {
+      "n": 46,
+      "beta_c_mean": 1.6818500187086023,
+      "beta_b_mean": 1.4527806788682938,
+      "flips": 3,
+      "flip_rate": 0.06521739130434782,
+      "paired_discard_ron": 2,
+      "avoided_by_e7c": 0,
+      "added_by_e7c": 0
+    },
+    "south_leading": {
+      "n": 5208,
+      "beta_c_mean": 1.779472282988959,
+      "beta_b_mean": 1.7699546178719874,
+      "flips": 177,
+      "flip_rate": 0.03398617511520737,
+      "paired_discard_ron": 154,
+      "avoided_by_e7c": 1,
+      "added_by_e7c": 5
+    },
+    "south_chasing": {
+      "n": 7914,
+      "beta_c_mean": 1.8023606330148794,
+      "beta_b_mean": 1.6423711770482217,
+      "flips": 401,
+      "flip_rate": 0.05066969926712156,
+      "paired_discard_ron": 354,
+      "avoided_by_e7c": 3,
+      "added_by_e7c": 5
+    },
+    "threat": {
+      "n": 5542,
+      "beta_c_mean": 1.6837383490667495,
+      "beta_b_mean": 1.6302872379251612,
+      "flips": 310,
+      "flip_rate": 0.05593648502345724,
+      "paired_discard_ron": 280,
+      "avoided_by_e7c": 6,
+      "added_by_e7c": 11
+    },
+    "quiet": {
+      "n": 24320,
+      "beta_c_mean": 1.8148295057876231,
+      "beta_b_mean": 1.7049397263786217,
+      "flips": 981,
+      "flip_rate": 0.04033717105263158,
+      "paired_discard_ron": 850,
+      "avoided_by_e7c": 4,
+      "added_by_e7c": 12
+    },
+    "close": {
+      "n": 16420,
+      "beta_c_mean": 1.788928009809225,
+      "beta_b_mean": 1.6650001243137993,
+      "flips": 774,
+      "flip_rate": 0.047137637028014615,
+      "paired_discard_ron": 682,
+      "avoided_by_e7c": 8,
+      "added_by_e7c": 13
+    },
+    "far": {
+      "n": 13442,
+      "beta_c_mean": 1.792421781744937,
+      "beta_b_mean": 1.72294926178223,
+      "flips": 517,
+      "flip_rate": 0.038461538461538464,
+      "paired_discard_ron": 448,
+      "avoided_by_e7c": 2,
+      "added_by_e7c": 10
+    },
+    "rank_1": {
+      "n": 10998,
+      "beta_c_mean": 1.7853335212048325,
+      "beta_b_mean": 1.7474887221048996,
+      "flips": 383,
+      "flip_rate": 0.0348245135479178,
+      "paired_discard_ron": 335,
+      "avoided_by_e7c": 3,
+      "added_by_e7c": 6
+    },
+    "rank_2": {
+      "n": 8527,
+      "beta_c_mean": 1.7959202831685088,
+      "beta_b_mean": 1.6770739601913,
+      "flips": 385,
+      "flip_rate": 0.0451506977835112,
+      "paired_discard_ron": 337,
+      "avoided_by_e7c": 1,
+      "added_by_e7c": 4
+    },
+    "rank_3": {
+      "n": 6403,
+      "beta_c_mean": 1.7833742327277184,
+      "beta_b_mean": 1.6612994614735481,
+      "flips": 334,
+      "flip_rate": 0.052163048570982355,
+      "paired_discard_ron": 300,
+      "avoided_by_e7c": 6,
+      "added_by_e7c": 7
+    },
+    "rank_4": {
+      "n": 3934,
+      "beta_c_mean": 1.8047981642955562,
+      "beta_b_mean": 1.6122508749449138,
+      "flips": 189,
+      "flip_rate": 0.04804270462633452,
+      "paired_discard_ron": 158,
+      "avoided_by_e7c": 0,
+      "added_by_e7c": 6
+    },
+    "early_mid": {
+      "n": 27415,
+      "beta_c_mean": 1.8003825469921915,
+      "beta_b_mean": 1.6961989167722367,
+      "flips": 1161,
+      "flip_rate": 0.04234907897136604,
+      "paired_discard_ron": 1022,
+      "avoided_by_e7c": 9,
+      "added_by_e7c": 19
+    },
+    "late": {
+      "n": 2447,
+      "beta_c_mean": 1.6797891236174871,
+      "beta_b_mean": 1.6337935082952393,
+      "flips": 130,
+      "flip_rate": 0.05312627707396812,
+      "paired_discard_ron": 108,
+      "avoided_by_e7c": 1,
+      "added_by_e7c": 4
+    },
+    "tenpai": {
+      "n": 4460,
+      "beta_c_mean": 1.79916652056802,
+      "beta_b_mean": 1.723721050046752,
+      "flips": 152,
+      "flip_rate": 0.034080717488789235,
+      "paired_discard_ron": 118,
+      "avoided_by_e7c": 1,
+      "added_by_e7c": 10
+    },
+    "not_tenpai": {
+      "n": 25402,
+      "beta_c_mean": 1.7889791681580014,
+      "beta_b_mean": 1.6853550954610192,
+      "flips": 1139,
+      "flip_rate": 0.04483898905597984,
+      "paired_discard_ron": 1012,
+      "avoided_by_e7c": 9,
+      "added_by_e7c": 13
+    },
+    "margin_low": {
+      "n": 3327,
+      "beta_c_mean": 1.7979412545912754,
+      "beta_b_mean": 1.6452230464545032,
+      "flips": 945,
+      "flip_rate": 0.2840396753832281,
+      "paired_discard_ron": 839,
+      "avoided_by_e7c": 7,
+      "added_by_e7c": 12
+    },
+    "margin_mid": {
+      "n": 5604,
+      "beta_c_mean": 1.7846745748038295,
+      "beta_b_mean": 1.6502767986405926,
+      "flips": 298,
+      "flip_rate": 0.053176302640970737,
+      "paired_discard_ron": 252,
+      "avoided_by_e7c": 3,
+      "added_by_e7c": 6
+    },
+    "margin_high": {
+      "n": 20931,
+      "beta_c_mean": 1.7908778672809271,
+      "beta_b_mean": 1.7093009298635187,
+      "flips": 48,
+      "flip_rate": 0.0022932492475275907,
+      "paired_discard_ron": 39,
+      "avoided_by_e7c": 0,
+      "added_by_e7c": 5
+    }
+  },
+  "head_to_head_by_repeat": {
+    "r1": {
+      "repeat": 1,
+      "models": {
+        "E7C": "23841679cc75418a57ec4e67457d8b5a52c9e4f3b1e9cee0f651734839a13480",
+        "E7B": "335cf1085fa64a87f740473d35a08706404092cc0efd07b3fb6199f3b35d4a2d"
+      },
+      "games_analyzed": 64,
+      "states_analyzed": 10092,
+      "situational": {
+        "all": {
+          "n": 10092,
+          "beta_c_mean": 1.587812949002994,
+          "beta_c_std": 0.4660227965442666,
+          "beta_b_mean": 2.1480110877924763,
+          "beta_b_std": 0.25270294095480417,
+          "beta_diff_mean": -0.5601981387894823,
+          "flips": 260,
+          "flip_rate": 0.025762980578676178,
+          "paired_discard_ron": 230,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 230,
+            "pass->pon": 7,
+            "riichi->discard": 4,
+            "chi->pass": 3,
+            "pass->chi": 6,
+            "pon->pass": 6,
+            "pon->daiminkan": 1,
+            "ankan->discard": 2,
+            "kakan->discard": 1
+          }
+        },
+        "kobalab_manue": {
+          "n": 2588,
+          "beta_c_mean": 1.5914129913083552,
+          "beta_c_std": 0.4733576092505072,
+          "beta_b_mean": 2.14264064750863,
+          "beta_b_std": 0.25207262560459576,
+          "beta_diff_mean": -0.5512276562002748,
+          "flips": 65,
+          "flip_rate": 0.02511591962905719,
+          "paired_discard_ron": 54,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 54,
+            "pass->chi": 4,
+            "pon->pass": 2,
+            "pass->pon": 1,
+            "pon->daiminkan": 1,
+            "ankan->discard": 1,
+            "kakan->discard": 1,
+            "riichi->discard": 1
+          }
+        },
+        "phoenix_mortal": {
+          "n": 2301,
+          "beta_c_mean": 1.6465538108882465,
+          "beta_c_std": 0.41929786389055024,
+          "beta_b_mean": 2.1645333036450083,
+          "beta_b_std": 0.2594611043906664,
+          "beta_diff_mean": -0.5179794927567619,
+          "flips": 57,
+          "flip_rate": 0.024771838331160364,
+          "paired_discard_ron": 54,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 54,
+            "pon->pass": 1,
+            "chi->pass": 1,
+            "riichi->discard": 1
+          }
+        },
+        "two_mortal": {
+          "n": 2622,
+          "beta_c_mean": 1.5696431902598826,
+          "beta_c_std": 0.48884378665509065,
+          "beta_b_mean": 2.1366237407872735,
+          "beta_b_std": 0.24574175416482366,
+          "beta_diff_mean": -0.5669805505273908,
+          "flips": 84,
+          "flip_rate": 0.032036613272311214,
+          "paired_discard_ron": 76,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 1,
+          "transitions": {
+            "pon->pass": 3,
+            "discard->discard": 76,
+            "pass->chi": 2,
+            "ankan->discard": 1,
+            "pass->pon": 1,
+            "riichi->discard": 1
+          }
+        },
+        "cautious_calling": {
+          "n": 2581,
+          "beta_c_mean": 1.550293179433136,
+          "beta_c_std": 0.469231118088826,
+          "beta_b_mean": 2.150234530111562,
+          "beta_b_std": 0.25339285270089507,
+          "beta_diff_mean": -0.5999413506784258,
+          "flips": 54,
+          "flip_rate": 0.02092212320805889,
+          "paired_discard_ron": 46,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 46,
+            "pass->pon": 5,
+            "riichi->discard": 1,
+            "chi->pass": 2
+          }
+        },
+        "east": {
+          "n": 5607,
+          "beta_c_mean": 1.5894482487213681,
+          "beta_c_std": 0.46953483946552627,
+          "beta_b_mean": 2.1367983372853105,
+          "beta_b_std": 0.24374196989646507,
+          "beta_diff_mean": -0.5473500885639425,
+          "flips": 148,
+          "flip_rate": 0.02639557695737471,
+          "paired_discard_ron": 135,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 135,
+            "pass->pon": 2,
+            "chi->pass": 1,
+            "pon->pass": 4,
+            "pass->chi": 3,
+            "ankan->discard": 1,
+            "kakan->discard": 1,
+            "riichi->discard": 1
+          }
+        },
+        "south": {
+          "n": 4474,
+          "beta_c_mean": 1.5859646663023097,
+          "beta_c_std": 0.4611541665755922,
+          "beta_b_mean": 2.1619986147021524,
+          "beta_b_std": 0.26275552704166694,
+          "beta_diff_mean": -0.5760339483998426,
+          "flips": 112,
+          "flip_rate": 0.025033527045149755,
+          "paired_discard_ron": 95,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 95,
+            "riichi->discard": 3,
+            "pass->pon": 5,
+            "chi->pass": 2,
+            "pass->chi": 3,
+            "pon->daiminkan": 1,
+            "pon->pass": 2,
+            "ankan->discard": 1
+          }
+        },
+        "south4": {
+          "n": 767,
+          "beta_c_mean": 1.4997475575048578,
+          "beta_c_std": 0.4614557232913949,
+          "beta_b_mean": 2.2057645372181858,
+          "beta_b_std": 0.30494958359959495,
+          "beta_diff_mean": -0.706016979713328,
+          "flips": 26,
+          "flip_rate": 0.03389830508474576,
+          "paired_discard_ron": 22,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 22,
+            "pass->pon": 1,
+            "pass->chi": 2,
+            "pon->daiminkan": 1
+          }
+        },
+        "west+": {
+          "n": 11,
+          "beta_c_mean": 1.5060030655427412,
+          "beta_c_std": 0.6073808885043044,
+          "beta_b_mean": 2.174347151409496,
+          "beta_b_std": 0.28205520324243766,
+          "beta_diff_mean": -0.6683440858667548,
+          "flips": 0,
+          "flip_rate": 0.0,
+          "paired_discard_ron": 0,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {}
+        },
+        "south_leading": {
+          "n": 1982,
+          "beta_c_mean": 1.5475069105504862,
+          "beta_c_std": 0.47683826517885947,
+          "beta_b_mean": 2.22211400405189,
+          "beta_b_std": 0.2680072250734777,
+          "beta_diff_mean": -0.6746070935014038,
+          "flips": 46,
+          "flip_rate": 0.02320887991927346,
+          "paired_discard_ron": 36,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 36,
+            "riichi->discard": 3,
+            "pass->pon": 4,
+            "pon->pass": 1,
+            "chi->pass": 1,
+            "pass->chi": 1
+          }
+        },
+        "south_chasing": {
+          "n": 2492,
+          "beta_c_mean": 1.6165518540631902,
+          "beta_c_std": 0.44592656668076464,
+          "beta_b_mean": 2.114186134087714,
+          "beta_b_std": 0.24832079720137581,
+          "beta_diff_mean": -0.4976342800245239,
+          "flips": 66,
+          "flip_rate": 0.026484751203852328,
+          "paired_discard_ron": 59,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 59,
+            "chi->pass": 1,
+            "pass->chi": 2,
+            "pass->pon": 1,
+            "pon->daiminkan": 1,
+            "ankan->discard": 1,
+            "pon->pass": 1
+          }
+        },
+        "threat": {
+          "n": 1875,
+          "beta_c_mean": 1.2009603780905405,
+          "beta_c_std": 0.504610288124082,
+          "beta_b_mean": 2.087463355700175,
+          "beta_b_std": 0.20844345468267578,
+          "beta_diff_mean": -0.8865029776096344,
+          "flips": 55,
+          "flip_rate": 0.029333333333333333,
+          "paired_discard_ron": 46,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 46,
+            "riichi->discard": 2,
+            "pon->pass": 3,
+            "pass->chi": 2,
+            "ankan->discard": 2
+          }
+        },
+        "quiet": {
+          "n": 8217,
+          "beta_c_mean": 1.6760870843882745,
+          "beta_c_std": 0.40827603603665197,
+          "beta_b_mean": 2.161827200445886,
+          "beta_b_std": 0.2597857693187461,
+          "beta_diff_mean": -0.48574011605761125,
+          "flips": 205,
+          "flip_rate": 0.024948277960326153,
+          "paired_discard_ron": 184,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 184,
+            "pass->pon": 7,
+            "chi->pass": 3,
+            "pass->chi": 4,
+            "pon->daiminkan": 1,
+            "kakan->discard": 1,
+            "riichi->discard": 2,
+            "pon->pass": 3
+          }
+        },
+        "close": {
+          "n": 5370,
+          "beta_c_mean": 1.5753453078050188,
+          "beta_c_std": 0.47130647843893525,
+          "beta_b_mean": 2.1266580120145275,
+          "beta_b_std": 0.23968700886729175,
+          "beta_diff_mean": -0.5513127042095088,
+          "flips": 139,
+          "flip_rate": 0.025884543761638734,
+          "paired_discard_ron": 125,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 125,
+            "chi->pass": 1,
+            "pass->pon": 3,
+            "pass->chi": 3,
+            "pon->daiminkan": 1,
+            "ankan->discard": 2,
+            "pon->pass": 3,
+            "riichi->discard": 1
+          }
+        },
+        "far": {
+          "n": 4722,
+          "beta_c_mean": 1.6019915244441474,
+          "beta_c_std": 0.4595293825768279,
+          "beta_b_mean": 2.1722944458881104,
+          "beta_b_std": 0.2646487858572683,
+          "beta_diff_mean": -0.570302921443963,
+          "flips": 121,
+          "flip_rate": 0.025624735281660312,
+          "paired_discard_ron": 105,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 105,
+            "pass->pon": 4,
+            "riichi->discard": 3,
+            "chi->pass": 2,
+            "pon->pass": 3,
+            "pass->chi": 3,
+            "kakan->discard": 1
+          }
+        },
+        "rank_1": {
+          "n": 4032,
+          "beta_c_mean": 1.5690498730345142,
+          "beta_c_std": 0.47229940686794164,
+          "beta_b_mean": 2.190918561425947,
+          "beta_b_std": 0.26271468079564025,
+          "beta_diff_mean": -0.6218686883914328,
+          "flips": 96,
+          "flip_rate": 0.023809523809523808,
+          "paired_discard_ron": 81,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 81,
+            "pass->pon": 5,
+            "riichi->discard": 3,
+            "pon->pass": 4,
+            "kakan->discard": 1,
+            "chi->pass": 1,
+            "pass->chi": 1
+          }
+        },
+        "rank_2": {
+          "n": 2691,
+          "beta_c_mean": 1.5885459567724396,
+          "beta_c_std": 0.47384415625081233,
+          "beta_b_mean": 2.148418054444247,
+          "beta_b_std": 0.25544207570882876,
+          "beta_diff_mean": -0.5598720976718072,
+          "flips": 79,
+          "flip_rate": 0.029357116313638052,
+          "paired_discard_ron": 70,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 70,
+            "chi->pass": 1,
+            "pass->chi": 3,
+            "pass->pon": 2,
+            "ankan->discard": 2,
+            "riichi->discard": 1
+          }
+        },
+        "rank_3": {
+          "n": 2124,
+          "beta_c_mean": 1.5770676160852115,
+          "beta_c_std": 0.4571002118240618,
+          "beta_b_mean": 2.114928976627393,
+          "beta_b_std": 0.23634218246523633,
+          "beta_diff_mean": -0.5378613605421815,
+          "flips": 60,
+          "flip_rate": 0.02824858757062147,
+          "paired_discard_ron": 57,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 57,
+            "pon->daiminkan": 1,
+            "pass->chi": 1,
+            "pon->pass": 1
+          }
+        },
+        "rank_4": {
+          "n": 1245,
+          "beta_c_mean": 1.665325628131269,
+          "beta_c_std": 0.4346497204012802,
+          "beta_b_mean": 2.0646121505752624,
+          "beta_b_std": 0.20737305449034596,
+          "beta_diff_mean": -0.3992865224439935,
+          "flips": 25,
+          "flip_rate": 0.020080321285140562,
+          "paired_discard_ron": 22,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 22,
+            "chi->pass": 1,
+            "pass->chi": 1,
+            "pon->pass": 1
+          }
+        },
+        "early_mid": {
+          "n": 9239,
+          "beta_c_mean": 1.6195567845556305,
+          "beta_c_std": 0.44702584599399264,
+          "beta_b_mean": 2.1529892311556567,
+          "beta_b_std": 0.25661265478743117,
+          "beta_diff_mean": -0.533432446600026,
+          "flips": 240,
+          "flip_rate": 0.025976837320056283,
+          "paired_discard_ron": 214,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 214,
+            "pass->pon": 7,
+            "riichi->discard": 4,
+            "chi->pass": 3,
+            "pass->chi": 4,
+            "pon->pass": 5,
+            "pon->daiminkan": 1,
+            "kakan->discard": 1,
+            "ankan->discard": 1
+          }
+        },
+        "late": {
+          "n": 853,
+          "beta_c_mean": 1.2439896234803574,
+          "beta_c_std": 0.5252779259523371,
+          "beta_b_mean": 2.094091900767363,
+          "beta_b_std": 0.19777557781488228,
+          "beta_diff_mean": -0.8501022772870058,
+          "flips": 20,
+          "flip_rate": 0.023446658851113716,
+          "paired_discard_ron": 16,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 16,
+            "pass->chi": 2,
+            "ankan->discard": 1,
+            "pon->pass": 1
+          }
+        },
+        "tenpai": {
+          "n": 1516,
+          "beta_c_mean": 1.702689954838998,
+          "beta_c_std": 0.3930909809630278,
+          "beta_b_mean": 2.257000287321438,
+          "beta_b_std": 0.2506213905702518,
+          "beta_diff_mean": -0.5543103324824399,
+          "flips": 23,
+          "flip_rate": 0.015171503957783642,
+          "paired_discard_ron": 18,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 18,
+            "riichi->discard": 4,
+            "pon->pass": 1
+          }
+        },
+        "not_tenpai": {
+          "n": 8576,
+          "beta_c_mean": 1.5675058663482153,
+          "beta_c_std": 0.47487685962095205,
+          "beta_b_mean": 2.1287448067190264,
+          "beta_b_std": 0.24813902105072638,
+          "beta_diff_mean": -0.5612389403708112,
+          "flips": 237,
+          "flip_rate": 0.027635261194029852,
+          "paired_discard_ron": 212,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 212,
+            "pass->pon": 7,
+            "chi->pass": 3,
+            "pass->chi": 6,
+            "pon->pass": 5,
+            "pon->daiminkan": 1,
+            "ankan->discard": 2,
+            "kakan->discard": 1
+          }
+        },
+        "margin_low": {
+          "n": 1075,
+          "beta_c_mean": 1.584505168781724,
+          "beta_c_std": 0.4950072253324041,
+          "beta_b_mean": 2.1194483561848485,
+          "beta_b_std": 0.2637289679649738,
+          "beta_diff_mean": -0.5349431874031244,
+          "flips": 226,
+          "flip_rate": 0.2102325581395349,
+          "paired_discard_ron": 204,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 204,
+            "pass->pon": 6,
+            "chi->pass": 2,
+            "pon->pass": 4,
+            "pass->chi": 5,
+            "pon->daiminkan": 1,
+            "ankan->discard": 2,
+            "riichi->discard": 2
+          }
+        },
+        "margin_mid": {
+          "n": 1853,
+          "beta_c_mean": 1.5529486079892787,
+          "beta_c_std": 0.5052399549916915,
+          "beta_b_mean": 2.116465685821776,
+          "beta_b_std": 0.2593575195645495,
+          "beta_diff_mean": -0.5635170778324974,
+          "flips": 33,
+          "flip_rate": 0.017808958445763627,
+          "paired_discard_ron": 25,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "pass->pon": 1,
+            "riichi->discard": 2,
+            "chi->pass": 1,
+            "discard->discard": 25,
+            "pass->chi": 1,
+            "kakan->discard": 1,
+            "pon->pass": 2
+          }
+        },
+        "margin_high": {
+          "n": 7164,
+          "beta_c_mean": 1.5973271153397164,
+          "beta_c_std": 0.4502651509509772,
+          "beta_b_mean": 2.1604564488100513,
+          "beta_b_std": 0.24816981194070575,
+          "beta_diff_mean": -0.563129333470335,
+          "flips": 1,
+          "flip_rate": 0.00013958682300390843,
+          "paired_discard_ron": 1,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 1
+          }
+        }
+      }
+    },
+    "r2": {
+      "repeat": 2,
+      "models": {
+        "E7C": "c68a1f22a9f1717526cdc48598a8cf11b795caeae6157e1af3ddafe45564330b",
+        "E7B": "2baa994997f186c6d08aabe822d6aa344e22f67e4f4b3e74ebb48e119ee3ddd6"
+      },
+      "games_analyzed": 64,
+      "states_analyzed": 9588,
+      "situational": {
+        "all": {
+          "n": 9588,
+          "beta_c_mean": 1.8026497183825305,
+          "beta_c_std": 0.18395408796376994,
+          "beta_b_mean": 1.4931319660422053,
+          "beta_b_std": 0.3975003580110101,
+          "beta_diff_mean": 0.3095177523403253,
+          "flips": 499,
+          "flip_rate": 0.05204422194409679,
+          "paired_discard_ron": 430,
+          "avoided_by_e7c": 3,
+          "added_by_e7c": 9,
+          "transitions": {
+            "discard->discard": 430,
+            "chi->pass": 8,
+            "pass->pon": 33,
+            "pass->chi": 11,
+            "discard->kakan": 3,
+            "discard->riichi": 9,
+            "pon->pass": 4,
+            "riichi->discard": 1
+          }
+        },
+        "kobalab_manue": {
+          "n": 2605,
+          "beta_c_mean": 1.8088526520298904,
+          "beta_c_std": 0.17754132339019532,
+          "beta_b_mean": 1.5180490406369522,
+          "beta_b_std": 0.39284260547285693,
+          "beta_diff_mean": 0.29080361139293825,
+          "flips": 150,
+          "flip_rate": 0.05758157389635317,
+          "paired_discard_ron": 133,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 133,
+            "pass->chi": 4,
+            "pass->pon": 6,
+            "chi->pass": 1,
+            "discard->riichi": 5,
+            "discard->kakan": 1
+          }
+        },
+        "phoenix_mortal": {
+          "n": 2170,
+          "beta_c_mean": 1.7983770517709619,
+          "beta_c_std": 0.18962794791468207,
+          "beta_b_mean": 1.4769060480155154,
+          "beta_b_std": 0.4073184652406084,
+          "beta_diff_mean": 0.3214710037554464,
+          "flips": 100,
+          "flip_rate": 0.04608294930875576,
+          "paired_discard_ron": 85,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 85,
+            "pass->pon": 10,
+            "discard->riichi": 2,
+            "discard->kakan": 1,
+            "chi->pass": 1,
+            "pon->pass": 1
+          }
+        },
+        "two_mortal": {
+          "n": 2332,
+          "beta_c_mean": 1.8005674483692258,
+          "beta_c_std": 0.17719461170651496,
+          "beta_b_mean": 1.5004744780206762,
+          "beta_b_std": 0.3823315546988875,
+          "beta_diff_mean": 0.30009297034854954,
+          "flips": 121,
+          "flip_rate": 0.05188679245283019,
+          "paired_discard_ron": 102,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 102,
+            "pass->pon": 11,
+            "pass->chi": 1,
+            "pon->pass": 1,
+            "chi->pass": 4,
+            "discard->riichi": 1,
+            "riichi->discard": 1
+          }
+        },
+        "cautious_calling": {
+          "n": 2481,
+          "beta_c_mean": 1.8018310557734047,
+          "beta_c_std": 0.19144884767040463,
+          "beta_b_mean": 1.474259948655993,
+          "beta_b_std": 0.4059435471582092,
+          "beta_diff_mean": 0.3275711071174119,
+          "flips": 128,
+          "flip_rate": 0.051592099959693674,
+          "paired_discard_ron": 110,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 2,
+          "transitions": {
+            "discard->discard": 110,
+            "chi->pass": 2,
+            "pass->pon": 6,
+            "pass->chi": 6,
+            "discard->kakan": 1,
+            "discard->riichi": 1,
+            "pon->pass": 2
+          }
+        },
+        "east": {
+          "n": 5449,
+          "beta_c_mean": 1.7958499399166103,
+          "beta_c_std": 0.1870513551134723,
+          "beta_b_mean": 1.495334947835548,
+          "beta_b_std": 0.4024185540760957,
+          "beta_diff_mean": 0.3005149920810623,
+          "flips": 280,
+          "flip_rate": 0.05138557533492384,
+          "paired_discard_ron": 239,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 5,
+          "transitions": {
+            "discard->discard": 239,
+            "chi->pass": 4,
+            "pass->pon": 22,
+            "pass->chi": 7,
+            "discard->kakan": 1,
+            "discard->riichi": 6,
+            "pon->pass": 1
+          }
+        },
+        "south": {
+          "n": 4104,
+          "beta_c_mean": 1.8122368689343247,
+          "beta_c_std": 0.17975355482375868,
+          "beta_b_mean": 1.4924851528007617,
+          "beta_b_std": 0.38981185359304826,
+          "beta_diff_mean": 0.3197517161335629,
+          "flips": 216,
+          "flip_rate": 0.05263157894736842,
+          "paired_discard_ron": 189,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 4,
+          "transitions": {
+            "discard->discard": 189,
+            "pass->chi": 4,
+            "pon->pass": 2,
+            "chi->pass": 4,
+            "pass->pon": 11,
+            "discard->riichi": 3,
+            "discard->kakan": 2,
+            "riichi->discard": 1
+          }
+        },
+        "south4": {
+          "n": 726,
+          "beta_c_mean": 1.7983872816582356,
+          "beta_c_std": 0.2037250066712868,
+          "beta_b_mean": 1.4624555699178339,
+          "beta_b_std": 0.37006391871665995,
+          "beta_diff_mean": 0.3359317117404018,
+          "flips": 41,
+          "flip_rate": 0.05647382920110193,
+          "paired_discard_ron": 36,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 0,
+          "transitions": {
+            "discard->discard": 36,
+            "pass->pon": 2,
+            "discard->riichi": 2,
+            "chi->pass": 1
+          }
+        },
+        "west+": {
+          "n": 35,
+          "beta_c_mean": 1.7371162039893013,
+          "beta_c_std": 0.10867878100184494,
+          "beta_b_mean": 1.2260026446410588,
+          "beta_b_std": 0.42794723518540423,
+          "beta_diff_mean": 0.5111135593482427,
+          "flips": 3,
+          "flip_rate": 0.08571428571428572,
+          "paired_discard_ron": 2,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 0,
+          "transitions": {
+            "pon->pass": 1,
+            "discard->discard": 2
+          }
+        },
+        "south_leading": {
+          "n": 1504,
+          "beta_c_mean": 1.8529400690755946,
+          "beta_c_std": 0.16136219930547868,
+          "beta_b_mean": 1.5147980840163344,
+          "beta_b_std": 0.3979569867257736,
+          "beta_diff_mean": 0.3381419850592601,
+          "flips": 64,
+          "flip_rate": 0.0425531914893617,
+          "paired_discard_ron": 56,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 2,
+          "transitions": {
+            "discard->discard": 56,
+            "pass->chi": 3,
+            "pon->pass": 2,
+            "discard->riichi": 2,
+            "chi->pass": 1
+          }
+        },
+        "south_chasing": {
+          "n": 2600,
+          "beta_c_mean": 1.7886916331602978,
+          "beta_c_std": 0.18554681694629765,
+          "beta_b_mean": 1.4795779802822149,
+          "beta_b_std": 0.3844307494853201,
+          "beta_diff_mean": 0.30911365287808273,
+          "flips": 152,
+          "flip_rate": 0.05846153846153846,
+          "paired_discard_ron": 133,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 2,
+          "transitions": {
+            "discard->discard": 133,
+            "chi->pass": 3,
+            "pass->pon": 11,
+            "pass->chi": 1,
+            "discard->kakan": 2,
+            "discard->riichi": 1,
+            "riichi->discard": 1
+          }
+        },
+        "threat": {
+          "n": 1726,
+          "beta_c_mean": 1.8716344392727866,
+          "beta_c_std": 0.13105759492852934,
+          "beta_b_mean": 1.4405495939325208,
+          "beta_b_std": 0.445928959900652,
+          "beta_diff_mean": 0.43108484534026575,
+          "flips": 117,
+          "flip_rate": 0.06778679026651217,
+          "paired_discard_ron": 109,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 109,
+            "pass->chi": 2,
+            "discard->riichi": 2,
+            "pass->pon": 3,
+            "discard->kakan": 1
+          }
+        },
+        "quiet": {
+          "n": 7862,
+          "beta_c_mean": 1.787505018782355,
+          "beta_c_std": 0.19032377636820355,
+          "beta_b_mean": 1.5046757429769948,
+          "beta_b_std": 0.3850961506798298,
+          "beta_diff_mean": 0.28282927580536005,
+          "flips": 382,
+          "flip_rate": 0.048588145510048336,
+          "paired_discard_ron": 321,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 6,
+          "transitions": {
+            "discard->discard": 321,
+            "chi->pass": 8,
+            "pass->pon": 30,
+            "pass->chi": 9,
+            "discard->kakan": 2,
+            "pon->pass": 4,
+            "discard->riichi": 7,
+            "riichi->discard": 1
+          }
+        },
+        "close": {
+          "n": 5224,
+          "beta_c_mean": 1.7957872286051009,
+          "beta_c_std": 0.18559064393892902,
+          "beta_b_mean": 1.491472245323804,
+          "beta_b_std": 0.39704184706680423,
+          "beta_diff_mean": 0.3043149832812969,
+          "flips": 288,
+          "flip_rate": 0.055130168453292494,
+          "paired_discard_ron": 254,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 4,
+          "transitions": {
+            "discard->discard": 254,
+            "pass->chi": 4,
+            "discard->riichi": 6,
+            "pass->pon": 15,
+            "chi->pass": 6,
+            "discard->kakan": 1,
+            "pon->pass": 2
+          }
+        },
+        "far": {
+          "n": 4364,
+          "beta_c_mean": 1.81086457782279,
+          "beta_c_std": 0.1816350331915947,
+          "beta_b_mean": 1.4951187627958553,
+          "beta_b_std": 0.39803943114098783,
+          "beta_diff_mean": 0.31574581502693494,
+          "flips": 211,
+          "flip_rate": 0.048350137488542624,
+          "paired_discard_ron": 176,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 5,
+          "transitions": {
+            "discard->discard": 176,
+            "chi->pass": 2,
+            "pass->pon": 18,
+            "pass->chi": 7,
+            "discard->kakan": 2,
+            "pon->pass": 2,
+            "discard->riichi": 3,
+            "riichi->discard": 1
+          }
+        },
+        "rank_1": {
+          "n": 3303,
+          "beta_c_mean": 1.8312656091012416,
+          "beta_c_std": 0.1715536695528324,
+          "beta_b_mean": 1.5048461885496303,
+          "beta_b_std": 0.40582225754802614,
+          "beta_diff_mean": 0.3264194205516113,
+          "flips": 142,
+          "flip_rate": 0.042991220102936725,
+          "paired_discard_ron": 123,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 2,
+          "transitions": {
+            "chi->pass": 2,
+            "discard->discard": 123,
+            "pass->chi": 5,
+            "discard->riichi": 5,
+            "pon->pass": 2,
+            "pass->pon": 5
+          }
+        },
+        "rank_2": {
+          "n": 3034,
+          "beta_c_mean": 1.8077009193152287,
+          "beta_c_std": 0.17928579070690462,
+          "beta_b_mean": 1.4822289990451514,
+          "beta_b_std": 0.3938769614605813,
+          "beta_diff_mean": 0.3254719202700774,
+          "flips": 161,
+          "flip_rate": 0.05306526038233355,
+          "paired_discard_ron": 142,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 142,
+            "pass->chi": 2,
+            "chi->pass": 4,
+            "pass->pon": 7,
+            "discard->riichi": 3,
+            "discard->kakan": 1,
+            "pon->pass": 2
+          }
+        },
+        "rank_3": {
+          "n": 2041,
+          "beta_c_mean": 1.7874573150842228,
+          "beta_c_std": 0.18686083925389313,
+          "beta_b_mean": 1.4851504176022783,
+          "beta_b_std": 0.3898119624661824,
+          "beta_diff_mean": 0.3023068974819445,
+          "flips": 121,
+          "flip_rate": 0.059284664380205784,
+          "paired_discard_ron": 108,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 108,
+            "pass->pon": 9,
+            "pass->chi": 2,
+            "discard->kakan": 1,
+            "chi->pass": 1
+          }
+        },
+        "rank_4": {
+          "n": 1210,
+          "beta_c_mean": 1.7374960526454548,
+          "beta_c_std": 0.20340410421211416,
+          "beta_b_mean": 1.5019566481024766,
+          "beta_b_std": 0.3953480090254079,
+          "beta_diff_mean": 0.23553940454297814,
+          "flips": 75,
+          "flip_rate": 0.06198347107438017,
+          "paired_discard_ron": 57,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 3,
+          "transitions": {
+            "pass->pon": 12,
+            "discard->discard": 57,
+            "pass->chi": 2,
+            "discard->kakan": 1,
+            "discard->riichi": 1,
+            "chi->pass": 1,
+            "riichi->discard": 1
+          }
+        },
+        "early_mid": {
+          "n": 8814,
+          "beta_c_mean": 1.7999738186144736,
+          "beta_c_std": 0.18664047237642784,
+          "beta_b_mean": 1.509829652320914,
+          "beta_b_std": 0.38562099062148775,
+          "beta_diff_mean": 0.2901441662935597,
+          "flips": 447,
+          "flip_rate": 0.050714771953710006,
+          "paired_discard_ron": 388,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 8,
+          "transitions": {
+            "discard->discard": 388,
+            "pass->pon": 30,
+            "pass->chi": 9,
+            "discard->riichi": 8,
+            "pon->pass": 4,
+            "chi->pass": 7,
+            "riichi->discard": 1
+          }
+        },
+        "late": {
+          "n": 774,
+          "beta_c_mean": 1.8331217862838922,
+          "beta_c_std": 0.1466014653664192,
+          "beta_b_mean": 1.3029854455505538,
+          "beta_b_std": 0.4739351066837847,
+          "beta_diff_mean": 0.5301363407333384,
+          "flips": 52,
+          "flip_rate": 0.06718346253229975,
+          "paired_discard_ron": 42,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 42,
+            "chi->pass": 1,
+            "pass->chi": 2,
+            "discard->kakan": 3,
+            "pass->pon": 3,
+            "discard->riichi": 1
+          }
+        },
+        "tenpai": {
+          "n": 1445,
+          "beta_c_mean": 1.745795949602622,
+          "beta_c_std": 0.1550501083464369,
+          "beta_b_mean": 0.9697110059145825,
+          "beta_b_std": 0.3466310210350702,
+          "beta_diff_mean": 0.7760849436880396,
+          "flips": 56,
+          "flip_rate": 0.03875432525951557,
+          "paired_discard_ron": 40,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 3,
+          "transitions": {
+            "chi->pass": 1,
+            "discard->discard": 40,
+            "pass->chi": 2,
+            "discard->kakan": 2,
+            "discard->riichi": 9,
+            "pass->pon": 1,
+            "riichi->discard": 1
+          }
+        },
+        "not_tenpai": {
+          "n": 8143,
+          "beta_c_mean": 1.812738591756836,
+          "beta_c_std": 0.18682215236470665,
+          "beta_b_mean": 1.5860145998853117,
+          "beta_b_std": 0.32784119079363105,
+          "beta_diff_mean": 0.22672399187152426,
+          "flips": 443,
+          "flip_rate": 0.05440255434115191,
+          "paired_discard_ron": 390,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 6,
+          "transitions": {
+            "discard->discard": 390,
+            "pass->pon": 32,
+            "pass->chi": 9,
+            "pon->pass": 4,
+            "chi->pass": 7,
+            "discard->kakan": 1
+          }
+        },
+        "margin_low": {
+          "n": 1088,
+          "beta_c_mean": 1.8128697027945344,
+          "beta_c_std": 0.181740503031296,
+          "beta_b_mean": 1.5369493468007183,
+          "beta_b_std": 0.3531952827614746,
+          "beta_diff_mean": 0.2759203559938161,
+          "flips": 324,
+          "flip_rate": 0.2977941176470588,
+          "paired_discard_ron": 284,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 4,
+          "transitions": {
+            "discard->discard": 284,
+            "chi->pass": 4,
+            "pass->pon": 22,
+            "pass->chi": 5,
+            "pon->pass": 3,
+            "discard->riichi": 6
+          }
+        },
+        "margin_mid": {
+          "n": 1817,
+          "beta_c_mean": 1.811423875633412,
+          "beta_c_std": 0.1896566658952672,
+          "beta_b_mean": 1.5408795316040877,
+          "beta_b_std": 0.3653935003904525,
+          "beta_diff_mean": 0.2705443440293242,
+          "flips": 152,
+          "flip_rate": 0.08365437534397359,
+          "paired_discard_ron": 128,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 4,
+          "transitions": {
+            "discard->discard": 128,
+            "pass->chi": 5,
+            "discard->kakan": 3,
+            "discard->riichi": 3,
+            "pon->pass": 1,
+            "pass->pon": 9,
+            "chi->pass": 2,
+            "riichi->discard": 1
+          }
+        },
+        "margin_high": {
+          "n": 6683,
+          "beta_c_mean": 1.7986003413415144,
+          "beta_c_std": 0.18258504792742775,
+          "beta_b_mean": 1.473016653025416,
+          "beta_b_std": 0.4107843113027671,
+          "beta_diff_mean": 0.32558368831609835,
+          "flips": 23,
+          "flip_rate": 0.0034415681580128683,
+          "paired_discard_ron": 18,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 1,
+          "transitions": {
+            "discard->discard": 18,
+            "pass->chi": 1,
+            "chi->pass": 2,
+            "pass->pon": 2
+          }
+        }
+      }
+    },
+    "r3": {
+      "repeat": 3,
+      "models": {
+        "E7C": "ee67567a7447e4d7e84cc48c374688b99955a4ac8da8f8dd3a65da1af2a9e587",
+        "E7B": "cb06052cb5da625c6014e7eeb40a0baa5045187df7e17b98240d8300041764ec"
+      },
+      "games_analyzed": 64,
+      "states_analyzed": 10182,
+      "situational": {
+        "all": {
+          "n": 10182,
+          "beta_c_mean": 1.9799565635526422,
+          "beta_c_std": 0.061613150848218376,
+          "beta_b_mean": 1.4246031064324285,
+          "beta_b_std": 0.4661706521434482,
+          "beta_diff_mean": 0.5553534571202137,
+          "flips": 532,
+          "flip_rate": 0.05224906698094677,
+          "paired_discard_ron": 470,
+          "avoided_by_e7c": 5,
+          "added_by_e7c": 13,
+          "transitions": {
+            "discard->discard": 470,
+            "pass->chi": 19,
+            "pass->daiminkan": 1,
+            "pon->pass": 3,
+            "pass->pon": 31,
+            "chi->pass": 2,
+            "discard->kakan": 1,
+            "discard->riichi": 4,
+            "chi->pon": 1
+          }
+        },
+        "kobalab_manue": {
+          "n": 2633,
+          "beta_c_mean": 1.982354360255188,
+          "beta_c_std": 0.05912749856900564,
+          "beta_b_mean": 1.4213351235048335,
+          "beta_b_std": 0.4603385594153144,
+          "beta_diff_mean": 0.5610192367503546,
+          "flips": 144,
+          "flip_rate": 0.05469046714774022,
+          "paired_discard_ron": 129,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 129,
+            "pass->pon": 10,
+            "pass->chi": 3,
+            "pon->pass": 1,
+            "discard->kakan": 1
+          }
+        },
+        "phoenix_mortal": {
+          "n": 2313,
+          "beta_c_mean": 1.9787163592704282,
+          "beta_c_std": 0.061122174523830265,
+          "beta_b_mean": 1.430026181618785,
+          "beta_b_std": 0.47663255743149213,
+          "beta_diff_mean": 0.5486901776516432,
+          "flips": 108,
+          "flip_rate": 0.04669260700389105,
+          "paired_discard_ron": 92,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 2,
+          "transitions": {
+            "discard->discard": 92,
+            "pass->pon": 10,
+            "discard->riichi": 4,
+            "pass->chi": 2
+          }
+        },
+        "two_mortal": {
+          "n": 2756,
+          "beta_c_mean": 1.9777318131940977,
+          "beta_c_std": 0.06385756656954909,
+          "beta_b_mean": 1.4002489948264054,
+          "beta_b_std": 0.47170776755980137,
+          "beta_diff_mean": 0.5774828183676923,
+          "flips": 166,
+          "flip_rate": 0.0602322206095791,
+          "paired_discard_ron": 152,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 6,
+          "transitions": {
+            "pass->pon": 5,
+            "discard->discard": 152,
+            "pass->chi": 6,
+            "pon->pass": 1,
+            "chi->pon": 1,
+            "chi->pass": 1
+          }
+        },
+        "cautious_calling": {
+          "n": 2480,
+          "beta_c_mean": 1.9810398723329268,
+          "beta_c_std": 0.061998838973869735,
+          "beta_b_mean": 1.4500792990648939,
+          "beta_b_std": 0.45468074545443216,
+          "beta_diff_mean": 0.5309605732680328,
+          "flips": 114,
+          "flip_rate": 0.04596774193548387,
+          "paired_discard_ron": 97,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 2,
+          "transitions": {
+            "discard->discard": 97,
+            "pass->chi": 8,
+            "pass->daiminkan": 1,
+            "pon->pass": 1,
+            "pass->pon": 6,
+            "chi->pass": 1
+          }
+        },
+        "east": {
+          "n": 5638,
+          "beta_c_mean": 1.9797038059151735,
+          "beta_c_std": 0.06378130498668176,
+          "beta_b_mean": 1.43448041041678,
+          "beta_b_std": 0.4630448952622938,
+          "beta_diff_mean": 0.5452233954983935,
+          "flips": 282,
+          "flip_rate": 0.050017736786094356,
+          "paired_discard_ron": 246,
+          "avoided_by_e7c": 4,
+          "added_by_e7c": 7,
+          "transitions": {
+            "discard->discard": 246,
+            "pass->chi": 11,
+            "pon->pass": 2,
+            "pass->pon": 21,
+            "discard->kakan": 1,
+            "discard->riichi": 1
+          }
+        },
+        "south": {
+          "n": 4544,
+          "beta_c_mean": 1.9802701743713147,
+          "beta_c_std": 0.05881047974055911,
+          "beta_b_mean": 1.4123477719553654,
+          "beta_b_std": 0.4697314288065156,
+          "beta_diff_mean": 0.5679224024159493,
+          "flips": 250,
+          "flip_rate": 0.05501760563380282,
+          "paired_discard_ron": 224,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 6,
+          "transitions": {
+            "discard->discard": 224,
+            "pass->chi": 8,
+            "pass->daiminkan": 1,
+            "pass->pon": 10,
+            "chi->pass": 2,
+            "discard->riichi": 3,
+            "pon->pass": 1,
+            "chi->pon": 1
+          }
+        },
+        "south4": {
+          "n": 918,
+          "beta_c_mean": 1.9724699369183294,
+          "beta_c_std": 0.06436437668266994,
+          "beta_b_mean": 1.3509778884241523,
+          "beta_b_std": 0.48992419645515756,
+          "beta_diff_mean": 0.6214920484941769,
+          "flips": 61,
+          "flip_rate": 0.0664488017429194,
+          "paired_discard_ron": 57,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 2,
+          "transitions": {
+            "discard->discard": 57,
+            "pass->chi": 1,
+            "pass->pon": 2,
+            "pon->pass": 1
+          }
+        },
+        "west+": {
+          "n": 0
+        },
+        "south_leading": {
+          "n": 1722,
+          "beta_c_mean": 1.9822944768906747,
+          "beta_c_std": 0.05950997229139607,
+          "beta_b_mean": 1.4723794282728786,
+          "beta_b_std": 0.46344339643187227,
+          "beta_diff_mean": 0.509915048617796,
+          "flips": 67,
+          "flip_rate": 0.038908246225319396,
+          "paired_discard_ron": 62,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 62,
+            "pass->chi": 2,
+            "chi->pass": 2,
+            "pass->pon": 1
+          }
+        },
+        "south_chasing": {
+          "n": 2822,
+          "beta_c_mean": 1.9790349337836683,
+          "beta_c_std": 0.058345033973453676,
+          "beta_b_mean": 1.375716123415763,
+          "beta_b_std": 0.46977363000169003,
+          "beta_diff_mean": 0.6033188103679052,
+          "flips": 183,
+          "flip_rate": 0.06484762579730688,
+          "paired_discard_ron": 162,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 162,
+            "pass->chi": 6,
+            "pass->daiminkan": 1,
+            "pass->pon": 9,
+            "discard->riichi": 3,
+            "pon->pass": 1,
+            "chi->pon": 1
+          }
+        },
+        "threat": {
+          "n": 1941,
+          "beta_c_mean": 1.9830170939842,
+          "beta_c_std": 0.06186680805786812,
+          "beta_b_mean": 1.3573773732693892,
+          "beta_b_std": 0.489902752632588,
+          "beta_diff_mean": 0.6256397207148108,
+          "flips": 138,
+          "flip_rate": 0.07109737248840804,
+          "paired_discard_ron": 125,
+          "avoided_by_e7c": 3,
+          "added_by_e7c": 7,
+          "transitions": {
+            "discard->discard": 125,
+            "pass->chi": 5,
+            "pass->pon": 5,
+            "discard->kakan": 1,
+            "discard->riichi": 1,
+            "chi->pon": 1
+          }
+        },
+        "quiet": {
+          "n": 8241,
+          "beta_c_mean": 1.9792357178339608,
+          "beta_c_std": 0.061531109260646755,
+          "beta_b_mean": 1.4404367610944184,
+          "beta_b_std": 0.45897261594947564,
+          "beta_diff_mean": 0.5387989567395423,
+          "flips": 394,
+          "flip_rate": 0.04780973182866157,
+          "paired_discard_ron": 345,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 6,
+          "transitions": {
+            "discard->discard": 345,
+            "pass->chi": 14,
+            "pass->daiminkan": 1,
+            "pon->pass": 3,
+            "pass->pon": 26,
+            "chi->pass": 2,
+            "discard->riichi": 3
+          }
+        },
+        "close": {
+          "n": 5826,
+          "beta_c_mean": 1.9796431747204735,
+          "beta_c_std": 0.06040474396930835,
+          "beta_b_mean": 1.3950733791869243,
+          "beta_b_std": 0.46325481535232677,
+          "beta_diff_mean": 0.5845697955335492,
+          "flips": 347,
+          "flip_rate": 0.05956059045657398,
+          "paired_discard_ron": 303,
+          "avoided_by_e7c": 4,
+          "added_by_e7c": 8,
+          "transitions": {
+            "discard->discard": 303,
+            "pass->chi": 13,
+            "pass->daiminkan": 1,
+            "pass->pon": 26,
+            "chi->pass": 1,
+            "discard->riichi": 2,
+            "chi->pon": 1
+          }
+        },
+        "far": {
+          "n": 4356,
+          "beta_c_mean": 1.9803757103240414,
+          "beta_c_std": 0.06319081384970626,
+          "beta_b_mean": 1.4640980997594044,
+          "beta_b_std": 0.4671333306145939,
+          "beta_diff_mean": 0.516277610564637,
+          "flips": 185,
+          "flip_rate": 0.04247015610651974,
+          "paired_discard_ron": 167,
+          "avoided_by_e7c": 1,
+          "added_by_e7c": 5,
+          "transitions": {
+            "discard->discard": 167,
+            "pass->chi": 6,
+            "pon->pass": 3,
+            "pass->pon": 5,
+            "discard->kakan": 1,
+            "discard->riichi": 2,
+            "chi->pass": 1
+          }
+        },
+        "rank_1": {
+          "n": 3663,
+          "beta_c_mean": 1.981987079244932,
+          "beta_c_std": 0.0618733153622814,
+          "beta_b_mean": 1.4781846479008571,
+          "beta_b_std": 0.46301971900846095,
+          "beta_diff_mean": 0.5038024313440748,
+          "flips": 145,
+          "flip_rate": 0.03958503958503958,
+          "paired_discard_ron": 131,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 4,
+          "transitions": {
+            "discard->discard": 131,
+            "pass->chi": 4,
+            "pon->pass": 2,
+            "pass->pon": 6,
+            "chi->pass": 2
+          }
+        },
+        "rank_2": {
+          "n": 2802,
+          "beta_c_mean": 1.982323517380741,
+          "beta_c_std": 0.06067911636823427,
+          "beta_b_mean": 1.4353796898425264,
+          "beta_b_std": 0.4639903554823828,
+          "beta_diff_mean": 0.5469438275382146,
+          "flips": 145,
+          "flip_rate": 0.05174875089221984,
+          "paired_discard_ron": 125,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 125,
+            "pass->chi": 6,
+            "pass->pon": 12,
+            "discard->kakan": 1,
+            "discard->riichi": 1
+          }
+        },
+        "rank_3": {
+          "n": 2238,
+          "beta_c_mean": 1.9754482643001308,
+          "beta_c_std": 0.06093753746266456,
+          "beta_b_mean": 1.3914206001484788,
+          "beta_b_std": 0.46923412595509767,
+          "beta_diff_mean": 0.584027664151652,
+          "flips": 153,
+          "flip_rate": 0.06836461126005362,
+          "paired_discard_ron": 135,
+          "avoided_by_e7c": 3,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 135,
+            "pass->chi": 4,
+            "pass->daiminkan": 1,
+            "pass->pon": 9,
+            "discard->riichi": 2,
+            "pon->pass": 1,
+            "chi->pon": 1
+          }
+        },
+        "rank_4": {
+          "n": 1479,
+          "beta_c_mean": 1.9772652789819394,
+          "beta_c_std": 0.06324143096049982,
+          "beta_b_mean": 1.3216938947688253,
+          "beta_b_std": 0.4522005733246996,
+          "beta_diff_mean": 0.6555713842131142,
+          "flips": 89,
+          "flip_rate": 0.06017579445571332,
+          "paired_discard_ron": 79,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 3,
+          "transitions": {
+            "discard->discard": 79,
+            "pass->chi": 5,
+            "pass->pon": 4,
+            "discard->riichi": 1
+          }
+        },
+        "early_mid": {
+          "n": 9362,
+          "beta_c_mean": 1.9792173847482897,
+          "beta_c_std": 0.06145136540971157,
+          "beta_b_mean": 1.4208702457922693,
+          "beta_b_std": 0.46035113355347984,
+          "beta_diff_mean": 0.5583471389560204,
+          "flips": 474,
+          "flip_rate": 0.05063020722067934,
+          "paired_discard_ron": 420,
+          "avoided_by_e7c": 5,
+          "added_by_e7c": 10,
+          "transitions": {
+            "discard->discard": 420,
+            "pass->chi": 16,
+            "pass->daiminkan": 1,
+            "pon->pass": 3,
+            "pass->pon": 29,
+            "discard->riichi": 4,
+            "chi->pon": 1
+          }
+        },
+        "late": {
+          "n": 820,
+          "beta_c_mean": 1.9883958220481872,
+          "beta_c_std": 0.06281747856135213,
+          "beta_b_mean": 1.4672214494972695,
+          "beta_b_std": 0.5262124143810634,
+          "beta_diff_mean": 0.5211743725509178,
+          "flips": 58,
+          "flip_rate": 0.07073170731707316,
+          "paired_discard_ron": 50,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 3,
+          "transitions": {
+            "pass->chi": 3,
+            "discard->discard": 50,
+            "chi->pass": 2,
+            "discard->kakan": 1,
+            "pass->pon": 2
+          }
+        },
+        "tenpai": {
+          "n": 1499,
+          "beta_c_mean": 1.9481851654580786,
+          "beta_c_std": 0.0641500531392332,
+          "beta_b_mean": 1.9112415237375862,
+          "beta_b_std": 0.29370249598336035,
+          "beta_diff_mean": 0.03694364172049249,
+          "flips": 73,
+          "flip_rate": 0.04869913275517011,
+          "paired_discard_ron": 60,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 7,
+          "transitions": {
+            "discard->discard": 60,
+            "pass->chi": 4,
+            "chi->pass": 2,
+            "pon->pass": 1,
+            "discard->kakan": 1,
+            "pass->pon": 1,
+            "discard->riichi": 4
+          }
+        },
+        "not_tenpai": {
+          "n": 8683,
+          "beta_c_mean": 1.9854414565324592,
+          "beta_c_std": 0.05947061621113362,
+          "beta_b_mean": 1.3405917062780541,
+          "beta_b_std": 0.4381764892756992,
+          "beta_diff_mean": 0.6448497502544049,
+          "flips": 459,
+          "flip_rate": 0.05286191408499367,
+          "paired_discard_ron": 410,
+          "avoided_by_e7c": 5,
+          "added_by_e7c": 6,
+          "transitions": {
+            "discard->discard": 410,
+            "pass->chi": 15,
+            "pass->daiminkan": 1,
+            "pon->pass": 2,
+            "pass->pon": 30,
+            "chi->pon": 1
+          }
+        },
+        "margin_low": {
+          "n": 1164,
+          "beta_c_mean": 1.9811041760690433,
+          "beta_c_std": 0.0612063377652854,
+          "beta_b_mean": 1.308461514893676,
+          "beta_b_std": 0.4417973117563533,
+          "beta_diff_mean": 0.6726426611753673,
+          "flips": 395,
+          "flip_rate": 0.3393470790378007,
+          "paired_discard_ron": 351,
+          "avoided_by_e7c": 3,
+          "added_by_e7c": 7,
+          "transitions": {
+            "discard->discard": 351,
+            "pass->chi": 13,
+            "pon->pass": 2,
+            "pass->pon": 22,
+            "chi->pass": 2,
+            "discard->kakan": 1,
+            "discard->riichi": 3,
+            "chi->pon": 1
+          }
+        },
+        "margin_mid": {
+          "n": 1934,
+          "beta_c_mean": 1.9815643043281375,
+          "beta_c_std": 0.059979480272779384,
+          "beta_b_mean": 1.306392013872545,
+          "beta_b_std": 0.44765919410191,
+          "beta_diff_mean": 0.6751722904555923,
+          "flips": 113,
+          "flip_rate": 0.05842812823164426,
+          "paired_discard_ron": 99,
+          "avoided_by_e7c": 2,
+          "added_by_e7c": 2,
+          "transitions": {
+            "pass->chi": 5,
+            "discard->discard": 99,
+            "pass->daiminkan": 1,
+            "pass->pon": 6,
+            "pon->pass": 1,
+            "discard->riichi": 1
+          }
+        },
+        "margin_high": {
+          "n": 7084,
+          "beta_c_mean": 1.9793290661459653,
+          "beta_c_std": 0.062107210928091086,
+          "beta_b_mean": 1.4759595527285778,
+          "beta_b_std": 0.46572610562469446,
+          "beta_diff_mean": 0.5033695134173874,
+          "flips": 24,
+          "flip_rate": 0.0033879164313946925,
+          "paired_discard_ron": 20,
+          "avoided_by_e7c": 0,
+          "added_by_e7c": 4,
+          "transitions": {
+            "discard->discard": 20,
+            "pass->pon": 3,
+            "pass->chi": 1
+          }
+        }
+      }
+    }
+  }
+}

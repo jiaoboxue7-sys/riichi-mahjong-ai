@@ -67,7 +67,8 @@ python evaluate_external_mortal.py --help
 
 ## 实验数据
 
-[实验结果与统计数据](research_data/2026-12-06/README.md)包含初次评估、重复实验、固定模型对照、回放消融和权重分布。
+- [2026-12-06 实验结果与统计数据](research_data/2026-12-06/README.md)：初次评估、独立牌山重复实验、固定模型对照、回放消融和权重分布。
+- [2026-12-09 实验结果与统计数据](research_data/2026-12-09/README.md)：P0 margin/南场诊断、E7 自适应融合强度配对评估、E7C vs E7B 共享牌山聚类汇总，以及同 checkpoint 离线/在线边际输入消融。
 
 ## 更多资料
 
