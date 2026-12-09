@@ -1,0 +1,30 @@
+P0   |   Frozen E5 Dynamic versus E5 Prior
+
+Run in C:\pytorch_majang with the existing PyTorch, RiichiEnv, Node and Mortal
+environment. The archive contains the entry points only. The project, models,
+historical reports and opponent assets must already be present.
+
+Launch or resume after the previous process has exited
+    python -B -u .\evaluate_p0.py --workers 4
+Read progress or verify final rank totals in a second terminal
+    python -B .\p0_status.py
+
+The optional --check switch on both commands selects 96 separate test games.
+Formal results live under diagnostics/p0_e5_dynamic_prior_6144_v1.
+Keep the source, checkpoints and parameters fixed during a run. A folder lock
+prevents concurrent writers. Completed four-seat blocks are checked by SHA256.
+Uncommitted blocks may be repeated after interruption. On restart the progress
+counter reflects groups scanned so far. Wait for completed and intervals.json.
+
+A = beta 2, B = beta 1. r1 through r3 are paired training repeats.
+Dynamic is candidate. Prior is parent and shares all parameters with Dynamic.
+Each job uses 256 walls x 4 seats and four equally represented opponent tables.
+The primary endpoint within each beta is Dynamic minus Prior mean rank.
+Negative favors Dynamic. Report both comparisons, their three training repeats,
+and the 95% paired wall bootstrap intervals stratified by repeat and table.
+Intervals are marginal, conditional on the three trained policies and opponents.
+Use secondary outcomes descriptively. Do not pool test games with formal games.
+
+The manifest pins the prior confirmation and policy hashes and records current
+runtime sources. Historical action parity is checked on one trace per model.
+The check does not establish byte identity of all prior training scripts.

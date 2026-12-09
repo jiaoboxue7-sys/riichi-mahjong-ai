@@ -238,3 +238,10 @@ __marimo__/
 /context_reader_verify_*/
 /diagnostics/context_reader_smoke_*/
 /v6_action_prediction_prep_20261030/
+
+# Runtime locks, queue status files, and generated diagnostic figures/archives
+*.lock
+/diagnostics/**/queue_status.txt
+/diagnostics/e7_followup_queue_status.txt
+/diagnostics/p0_weight_figures/
+/P0_E5_6144_v1.zip

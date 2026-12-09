@@ -1,0 +1,19 @@
+{
+  "title": "State-Dependent Outcome Weighting in Four-Player Riichi Mahjong (Code Repository)",
+  "upload_type": "software",
+  "description": "Training, paired full-match tournament evaluation, within-checkpoint replay and match ablations, adaptive fusion strength experiments (E4, E5, P0, E7A-E7C), and statistical analysis scripts for four-player Riichi Mahjong.",
+  "creators": [
+    {
+      "name": "Jiao, Boxue",
+      "affiliation": "University of Dundee"
+    }
+  ],
+  "keywords": [
+    "Riichi Mahjong",
+    "Reinforcement Learning",
+    "Imperfect-Information Games",
+    "Policy Optimization",
+    "PyTorch"
+  ],
+  "access_right": "open"
+}
