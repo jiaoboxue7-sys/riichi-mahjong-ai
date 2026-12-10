@@ -245,3 +245,8 @@ __marimo__/
 /diagnostics/e7_followup_queue_status.txt
 /diagnostics/p0_weight_figures/
 /P0_E5_6144_v1.zip
+
+# Private local V7/V8 datasets and generated experiment output.
+/v7_data/
+/v7_runs/
+/v8_runs/
