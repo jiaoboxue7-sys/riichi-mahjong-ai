@@ -1,79 +1,56 @@
 # Riichi Mahjong AI
 
-**基于 PyTorch 的立直麻将决策与强化学习研究项目**
+PyTorch research code for four-player riichi mahjong. Train decision policies from Tenhou logs, combine score and placement rewards with PPO, and measure policy changes in complete matches. The repository includes a public-information Transformer, belief search over hidden tiles, and evaluators that share wall seeds across policies.
 
-本项目探索如何让模型从人类牌谱中学习决策，并通过强化学习和完整对局评估改进策略。项目不仅关注模型是否能预测牌谱中的选择，也关注这些决策能否转化为更好的实战顺位和得点。
+## Experimental results
 
-> 项目结合监督学习、强化学习和完整对局评估，研究立直麻将中的策略决策。
+**Paired replication.** The initial evaluation used **1,536 matched games per comparison**. The independent replication covered **12,288 matched games** across two conditions, **6,144 each**. See the [initial intervals](research_data/2026-12-06/initial_intervals.json) and [replication report](research_data/2026-12-06/replication_report.json).
 
-## 项目内容
+**Policy sensitivity.** The fixed `β = 2` P0 analysis produced a **2.32%** overall flip rate (1,322 of 56,995 decisions). In the separate `E7A` Phoenix Mortal subgroup, the learned policy changed **2.37%** of actions relative to fixed `β = 2`. The median prior logit margin was **2.721** across 6,602 states and **0.129** among the 152 decisions that flipped. At `β = 2` in the South round, the flip rate was **2.80%** when chasing and **1.89%** when leading. See the [margin summary](research_data/2026-12-09/p0_margins_summary.json) and [South-round analysis](research_data/2026-12-09/p0_south_bootstrap.json).
 
-- **监督学习**：基于天凤牌谱训练模型，从合法候选行动中学习出牌等决策。
-- **Transformer 策略网络**：使用 v6 模型处理麻将状态并对候选行动评分，探索公共信息的利用。
-- **强化学习**：在预训练策略的基础上研究价值网络、最终排名奖励、局间奖励及混合奖励。
-- **对局评估**：支持与规则对手、混合对手以及外部模型 Mortal 对局，统计顺位、得点、和牌与放铳等指标。
-- **实验分析**：保留多随机种子、对照评估和训练过程记录，辅助比较不同策略和检查退步。
+**State-dependent fusion.** The table reports paired differences against `E5` with fixed `β = 2`. Negative `Δ mean rank` indicates better placement; negative `Δ deal-in` indicates fewer deal-ins. Brackets give 95% paired confidence intervals.
 
-## 项目结构
+| Variant | Δ mean rank | Δ points per match | Δ deal-in (percentage points) |
+| --- | ---: | ---: | ---: |
+| `E7A` | −0.0202 [−0.0872, +0.0462] | +670.9 [−258.1, +1,596.6] | −0.457 [−1.089, +0.173] |
+| `E7B` | 0.0000 [−0.0716, +0.0710] | +13.5 [−965.5, +998.5] | −0.919 [−1.534, −0.314] |
+| `E7C` | −0.0221 [−0.0924, +0.0456] | −113.9 [−1,128.5, +898.6] | +0.791 [+0.168, +1.411] |
 
-| 文件 | 用途 |
+The three placement intervals include zero. `E7B` and `E7C` move deal-in rates in opposite directions. See the [paired evaluation](research_data/2026-12-09/table2_paired_summary.json) and [direct E7C–E7B comparison](research_data/2026-12-09/e7c_vs_e7b_summary.json).
+
+**Median-margin intervention.** In the online same-checkpoint comparison, intact `E7C` minus median-substituted `E7C` gives **−0.0033** mean rank (95% CI [−0.0091, +0.0026]). Median substitution changes **0.007%** of actions in the separate offline probe. See the [online intervention](research_data/2026-12-09/e7c_margin_median_online_summary.json) and [offline probe](research_data/2026-12-09/e7_offline_behavior_margin_summary.json).
+
+**Discard safety.** The counterfactual discard-safety head records **71.77%** within-state pairwise ranking accuracy and a **0.0199** calibrated Brier score on local validation. The [training script](train_e1b.py) defines the ranking and calibration metrics.
+
+## Experimental scope
+
+- Each `E7` repeat uses **640 PPO training matches** across 40 updates, with a **0.01** target KL for guarded updates. The `E7C` gate uses **318 inputs** to set the fusion strength `β_φ(o)`.
+- The `E7` comparison uses **1,536 matched games per variant** against `E5` across four opponent lineups: `two_mortal`, `phoenix_mortal`, `kobalab_manue`, and `cautious_calling`.
+- Paired evaluation holds wall seeds and seat rotation fixed. The [replication intervals](research_data/2026-12-06/replication_intervals.json) use **20,000 paired bootstrap draws** over shared-wall seed clusters.
+
+## Repository structure
+
+| Component | Entry points |
 | --- | --- |
-| `v6_policy.py`、`v6_public_policy.py` | v6 策略模型与公共信息模型 |
-| `train_v6.py`、`evaluate_v6.py` | 监督学习训练和评估 |
-| `train_v6_external_timed.py` | 限时强化学习，支持不同优势估计方式和续训 |
-| `v6_value_update.py`、`v6_round_reward_update.py` | 价值网络和局间奖励相关更新 |
-| `evaluate_v6_general.py` | 模型对局与奖励方案对照评估 |
-| `evaluate_external_mortal.py`、`mortal_bridge.py` | 与 Mortal 的对局评估及接口 |
-| `run_reward_study.ps1` | 奖励方案实验的 PowerShell 入口 |
-| `tests/` | 模型、训练和评估相关测试 |
+| V6 public-information policy | [Policy](v6_policy.py), [public context](v6_public_context.py), [trainer](train_v6.py), and [held-out evaluator](evaluate_v6.py) |
+| Reward fusion and PPO | [Timed PPO trainer](train_v6_external_timed.py), [adaptive fusion trainer](train_adaptive_beta.py), [E7 evaluation](evaluate_e7.py), and [median-margin intervention](evaluate_e7c_margin_ablation.py) |
+| V7 belief search | [Belief sampler](v7_belief_sampler.py), [MIBS agent](v7_mibs.py), and [shared-wall Pareto evaluator](evaluate_v7_pareto.py) |
+| V8 inference and search | [Fast inference](v8_fast_inference.py), [sequential search](v8_sequential_mibs.py), [resumable arena](evaluate_v8_arena.py), and [counterfactual evaluator](evaluate_v8_ablation_cf.py) |
+| External opponents | [Mortal adapter](mortal_bridge.py) and [opponent adapters](external_opponents.py) |
+| Verification | [Tests](tests/) |
 
-## 环境准备
+## Quick start
 
-项目使用 Python 和 PyTorch。部分完整对局功能依赖 `riichienv`；外部对手评估还需要分别准备对应的第三方程序、模型及运行环境。
+Use Python with NumPy and a PyTorch build for your CPU or CUDA runtime. The [match requirements](requirements-match.txt) pin the simulator to `riichienv==0.4.10`.
 
 ```powershell
-# 在项目根目录执行
-python -m pip install -r requirements-match.txt
-```
-
-上述依赖文件包含 `riichienv`，**不负责安装 PyTorch**。请根据自己的操作系统和硬件另行安装合适的 PyTorch 版本。部分外部对手还需要 Node.js 或其他依赖，具体取决于所运行的实验。
-
-训练数据、模型权重、对局记录和第三方模型不包含在仓库中。运行具体实验前，请准备相应文件并检查脚本中的路径和默认配置。Mortal 是独立的第三方项目，本仓库只包含连接与评估代码。
-
-## 常用入口
-
-在项目根目录使用以下命令查看各脚本的参数：
-
-```powershell
-# 监督学习
+python -m pip install numpy -r requirements-match.txt
 python train_v6.py --help
 python evaluate_v6.py --help
-
-# 强化学习和对局评估
 python train_v6_external_timed.py --help
-python evaluate_v6_general.py --help
-python evaluate_external_mortal.py --help
+python evaluate_v7_pareto.py --help
+python evaluate_v8_arena.py --help
 ```
 
-强化学习脚本提供 `terminal`、`mixed` 和 `adaptive` 三种优势估计选项；各选项的具体计算方式以代码和实验配置为准。续训时可使用 `--resume`，但必须指向包含对应训练状态的输出目录。
-
-## 评估原则
-
-对比模型时，应尽量固定对手、规则、初始权重和训练预算，并使用独立的评估随机种子。除平均顺位外，也应结合平均得点、各名次分布、和牌和放铳等指标，避免根据少量对局判断模型强弱。牌谱预测准确率与完整对局表现衡量的是不同能力，需要分别报告。
-
-## 引用
-
-如需引用本项目的研究快照，请使用 [v0.1.0 的 DOI](https://doi.org/10.5281/zenodo.24950260)。
-
-## 实验数据
-
-- [2026-12-06 实验结果与统计数据](research_data/2026-12-06/README.md)：初次评估、独立牌山重复实验、固定模型对照、回放消融和权重分布。
-- [2026-12-09 实验结果与统计数据](research_data/2026-12-09/README.md)：P0 margin/南场诊断、E7 自适应融合强度配对评估、E7C vs E7B 共享牌山聚类汇总，以及同 checkpoint 离线/在线边际输入消融。
-
-## 更多资料
-
-- [v6 监督学习说明](v6_20261030/README.md) 和 [实现与验证记录](v6_20261030/IMPLEMENTATION_REPORT.md)
-- [v6 Dropout 实验说明](v6_20261030/DROPOUT_README.md)
-- [公共信息模型说明](v6_20261030/PUBLIC_CONTEXT_README.md)
-- [训练数据扩展说明](TRAINING_EXPANSION_README.md)
+Provide the datasets, checkpoints, and external opponent assets required by the chosen entry point. The timed PPO trainer selects `mixed`, `terminal`, or `adaptive` actor targets with `--advantage`. The V8 arena selects opponents with `--table` and policy arms with `--arms`; `--resume` reads the saved run configuration and skips completed wall seeds.
 
