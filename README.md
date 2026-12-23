@@ -54,3 +54,6 @@ python evaluate_v8_arena.py --help
 
 Provide the datasets, checkpoints, and external opponent assets required by the chosen entry point. The timed PPO trainer selects `mixed`, `terminal`, or `adaptive` actor targets with `--advantage`. The V8 arena selects opponents with `--table` and policy arms with `--arms`; `--resume` reads the saved run configuration and skips completed wall seeds.
 
+## Reproducibility
+
+See the [experiment evidence and reproduction index](REPRODUCIBILITY.md) for the versioned protocols, available result summaries, exact reproduction prerequisites, and data/checkpoint limitations.
