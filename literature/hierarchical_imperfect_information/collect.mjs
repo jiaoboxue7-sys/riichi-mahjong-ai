@@ -2,7 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {spawn} from 'node:child_process';
 const root = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/,'$1'));
-const cli = 'C:/Users/焦博学/.codex/skills/nature-downloader/scripts/batch_download.mjs';
+// The optional literature-downloader is not bundled with this repository.
+const configuredCli = process.env.NATURE_DOWNLOADER_CLI;
+if (!configuredCli || !fs.existsSync(configuredCli)) {
+  throw new Error('Set NATURE_DOWNLOADER_CLI to the path of batch_download.mjs before running this optional collector.');
+}
+const cli = path.resolve(configuredCli);
 const papers = [
  ['01_HDCFR','Hierarchical Deep Counterfactual Regret Minimization','https://arxiv.org/pdf/2305.17327v4','https://arxiv.org/abs/2305.17327'],
  ['02_SC2_2022','On Efficient Reinforcement Learning for Full-length Game of StarCraft II','https://arxiv.org/pdf/2209.11553','https://arxiv.org/abs/2209.11553'],
